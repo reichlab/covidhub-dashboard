@@ -52,7 +52,7 @@
 "55",2024-11-09,"wk inc covid hosp","quantile",158,NA
 "56",2024-11-09,"wk inc covid hosp","quantile",61,NA
 "72",2024-11-09,"wk inc covid hosp","quantile",42,NA
-"US",2024-11-16,"wk inc covid hosp","quantile",7856,NA
+"US",2024-11-16,"wk inc covid hosp","quantile",7854,NA
 "01",2024-11-16,"wk inc covid hosp","quantile",82,NA
 "02",2024-11-16,"wk inc covid hosp","quantile",11,NA
 "04",2024-11-16,"wk inc covid hosp","quantile",687,NA
@@ -88,7 +88,7 @@
 "36",2024-11-16,"wk inc covid hosp","quantile",389,NA
 "37",2024-11-16,"wk inc covid hosp","quantile",188,NA
 "38",2024-11-16,"wk inc covid hosp","quantile",10,NA
-"39",2024-11-16,"wk inc covid hosp","quantile",339,NA
+"39",2024-11-16,"wk inc covid hosp","quantile",337,NA
 "40",2024-11-16,"wk inc covid hosp","quantile",73,NA
 "41",2024-11-16,"wk inc covid hosp","quantile",76,NA
 "42",2024-11-16,"wk inc covid hosp","quantile",1021,NA
@@ -158,7 +158,7 @@
 "55",2024-11-23,"wk inc covid hosp","quantile",154,NA
 "56",2024-11-23,"wk inc covid hosp","quantile",33,NA
 "72",2024-11-23,"wk inc covid hosp","quantile",58,NA
-"US",2024-11-30,"wk inc covid hosp","quantile",7900,NA
+"US",2024-11-30,"wk inc covid hosp","quantile",7899,NA
 "01",2024-11-30,"wk inc covid hosp","quantile",90,NA
 "02",2024-11-30,"wk inc covid hosp","quantile",6,NA
 "04",2024-11-30,"wk inc covid hosp","quantile",757,NA
@@ -194,7 +194,7 @@
 "36",2024-11-30,"wk inc covid hosp","quantile",382,NA
 "37",2024-11-30,"wk inc covid hosp","quantile",149,NA
 "38",2024-11-30,"wk inc covid hosp","quantile",24,NA
-"39",2024-11-30,"wk inc covid hosp","quantile",341,NA
+"39",2024-11-30,"wk inc covid hosp","quantile",340,NA
 "40",2024-11-30,"wk inc covid hosp","quantile",105,NA
 "41",2024-11-30,"wk inc covid hosp","quantile",54,NA
 "42",2024-11-30,"wk inc covid hosp","quantile",657,NA
@@ -450,7 +450,7 @@
 "30",2024-11-30,"wk inc covid prop ed visits","quantile",0.0097,NA
 "31",2024-11-30,"wk inc covid prop ed visits","quantile",0.0069,NA
 "32",2024-11-30,"wk inc covid prop ed visits","quantile",0.0045,NA
-"33",2024-11-30,"wk inc covid prop ed visits","quantile",0.0075,NA
+"33",2024-11-30,"wk inc covid prop ed visits","quantile",0.0074,NA
 "34",2024-11-30,"wk inc covid prop ed visits","quantile",0.0044,NA
 "35",2024-11-30,"wk inc covid prop ed visits","quantile",0.0223,NA
 "36",2024-11-30,"wk inc covid prop ed visits","quantile",0.0038,NA
@@ -478,7 +478,7 @@
 "04",2024-12-07,"wk inc covid prop ed visits","quantile",0.0163,NA
 "05",2024-12-07,"wk inc covid prop ed visits","quantile",0.0072,NA
 "06",2024-12-07,"wk inc covid prop ed visits","quantile",0.0043,NA
-"08",2024-12-07,"wk inc covid prop ed visits","quantile",0.0104,NA
+"08",2024-12-07,"wk inc covid prop ed visits","quantile",0.0105,NA
 "09",2024-12-07,"wk inc covid prop ed visits","quantile",0.0087,NA
 "10",2024-12-07,"wk inc covid prop ed visits","quantile",0.0091,NA
 "11",2024-12-07,"wk inc covid prop ed visits","quantile",0.0042,NA
@@ -577,7 +577,7 @@
 "55",2024-11-09,"wk inc covid hosp","sample",158,NA
 "56",2024-11-09,"wk inc covid hosp","sample",61,NA
 "72",2024-11-09,"wk inc covid hosp","sample",42,NA
-"US",2024-11-16,"wk inc covid hosp","sample",7856,NA
+"US",2024-11-16,"wk inc covid hosp","sample",7854,NA
 "01",2024-11-16,"wk inc covid hosp","sample",82,NA
 "02",2024-11-16,"wk inc covid hosp","sample",11,NA
 "04",2024-11-16,"wk inc covid hosp","sample",687,NA
@@ -613,7 +613,7 @@
 "36",2024-11-16,"wk inc covid hosp","sample",389,NA
 "37",2024-11-16,"wk inc covid hosp","sample",188,NA
 "38",2024-11-16,"wk inc covid hosp","sample",10,NA
-"39",2024-11-16,"wk inc covid hosp","sample",339,NA
+"39",2024-11-16,"wk inc covid hosp","sample",337,NA
 "40",2024-11-16,"wk inc covid hosp","sample",73,NA
 "41",2024-11-16,"wk inc covid hosp","sample",76,NA
 "42",2024-11-16,"wk inc covid hosp","sample",1021,NA
@@ -683,7 +683,7 @@
 "55",2024-11-23,"wk inc covid hosp","sample",154,NA
 "56",2024-11-23,"wk inc covid hosp","sample",33,NA
 "72",2024-11-23,"wk inc covid hosp","sample",58,NA
-"US",2024-11-30,"wk inc covid hosp","sample",7900,NA
+"US",2024-11-30,"wk inc covid hosp","sample",7899,NA
 "01",2024-11-30,"wk inc covid hosp","sample",90,NA
 "02",2024-11-30,"wk inc covid hosp","sample",6,NA
 "04",2024-11-30,"wk inc covid hosp","sample",757,NA
@@ -719,7 +719,7 @@
 "36",2024-11-30,"wk inc covid hosp","sample",382,NA
 "37",2024-11-30,"wk inc covid hosp","sample",149,NA
 "38",2024-11-30,"wk inc covid hosp","sample",24,NA
-"39",2024-11-30,"wk inc covid hosp","sample",341,NA
+"39",2024-11-30,"wk inc covid hosp","sample",340,NA
 "40",2024-11-30,"wk inc covid hosp","sample",105,NA
 "41",2024-11-30,"wk inc covid hosp","sample",54,NA
 "42",2024-11-30,"wk inc covid hosp","sample",657,NA
@@ -975,7 +975,7 @@
 "30",2024-11-30,"wk inc covid prop ed visits","sample",0.0097,NA
 "31",2024-11-30,"wk inc covid prop ed visits","sample",0.0069,NA
 "32",2024-11-30,"wk inc covid prop ed visits","sample",0.0045,NA
-"33",2024-11-30,"wk inc covid prop ed visits","sample",0.0075,NA
+"33",2024-11-30,"wk inc covid prop ed visits","sample",0.0074,NA
 "34",2024-11-30,"wk inc covid prop ed visits","sample",0.0044,NA
 "35",2024-11-30,"wk inc covid prop ed visits","sample",0.0223,NA
 "36",2024-11-30,"wk inc covid prop ed visits","sample",0.0038,NA
@@ -1003,7 +1003,7 @@
 "04",2024-12-07,"wk inc covid prop ed visits","sample",0.0163,NA
 "05",2024-12-07,"wk inc covid prop ed visits","sample",0.0072,NA
 "06",2024-12-07,"wk inc covid prop ed visits","sample",0.0043,NA
-"08",2024-12-07,"wk inc covid prop ed visits","sample",0.0104,NA
+"08",2024-12-07,"wk inc covid prop ed visits","sample",0.0105,NA
 "09",2024-12-07,"wk inc covid prop ed visits","sample",0.0087,NA
 "10",2024-12-07,"wk inc covid prop ed visits","sample",0.0091,NA
 "11",2024-12-07,"wk inc covid prop ed visits","sample",0.0042,NA
@@ -1049,7 +1049,7 @@
 "54",2024-12-07,"wk inc covid prop ed visits","sample",0.0095,NA
 "55",2024-12-07,"wk inc covid prop ed visits","sample",0.01,NA
 "56",2024-12-07,"wk inc covid prop ed visits","sample",0.015,NA
-"US",2024-12-14,"wk inc covid hosp","quantile",10207,NA
+"US",2024-12-14,"wk inc covid hosp","quantile",10206,NA
 "01",2024-12-14,"wk inc covid hosp","quantile",111,NA
 "02",2024-12-14,"wk inc covid hosp","quantile",10,NA
 "04",2024-12-14,"wk inc covid hosp","quantile",763,NA
@@ -1085,7 +1085,7 @@
 "36",2024-12-14,"wk inc covid hosp","quantile",506,NA
 "37",2024-12-14,"wk inc covid hosp","quantile",232,NA
 "38",2024-12-14,"wk inc covid hosp","quantile",17,NA
-"39",2024-12-14,"wk inc covid hosp","quantile",530,NA
+"39",2024-12-14,"wk inc covid hosp","quantile",529,NA
 "40",2024-12-14,"wk inc covid hosp","quantile",158,NA
 "41",2024-12-14,"wk inc covid hosp","quantile",72,NA
 "42",2024-12-14,"wk inc covid hosp","quantile",779,NA
@@ -1154,7 +1154,7 @@
 "54",2024-12-14,"wk inc covid prop ed visits","quantile",0.012,NA
 "55",2024-12-14,"wk inc covid prop ed visits","quantile",0.0114,NA
 "56",2024-12-14,"wk inc covid prop ed visits","quantile",0.0144,NA
-"US",2024-12-14,"wk inc covid hosp","sample",10207,NA
+"US",2024-12-14,"wk inc covid hosp","sample",10206,NA
 "01",2024-12-14,"wk inc covid hosp","sample",111,NA
 "02",2024-12-14,"wk inc covid hosp","sample",10,NA
 "04",2024-12-14,"wk inc covid hosp","sample",763,NA
@@ -1190,7 +1190,7 @@
 "36",2024-12-14,"wk inc covid hosp","sample",506,NA
 "37",2024-12-14,"wk inc covid hosp","sample",232,NA
 "38",2024-12-14,"wk inc covid hosp","sample",17,NA
-"39",2024-12-14,"wk inc covid hosp","sample",530,NA
+"39",2024-12-14,"wk inc covid hosp","sample",529,NA
 "40",2024-12-14,"wk inc covid hosp","sample",158,NA
 "41",2024-12-14,"wk inc covid hosp","sample",72,NA
 "42",2024-12-14,"wk inc covid hosp","sample",779,NA
@@ -1259,7 +1259,7 @@
 "54",2024-12-14,"wk inc covid prop ed visits","sample",0.012,NA
 "55",2024-12-14,"wk inc covid prop ed visits","sample",0.0114,NA
 "56",2024-12-14,"wk inc covid prop ed visits","sample",0.0144,NA
-"US",2024-12-21,"wk inc covid hosp","quantile",11460,NA
+"US",2024-12-21,"wk inc covid hosp","quantile",11457,NA
 "01",2024-12-21,"wk inc covid hosp","quantile",149,NA
 "02",2024-12-21,"wk inc covid hosp","quantile",12,NA
 "04",2024-12-21,"wk inc covid hosp","quantile",771,NA
@@ -1295,7 +1295,7 @@
 "36",2024-12-21,"wk inc covid hosp","quantile",632,NA
 "37",2024-12-21,"wk inc covid hosp","quantile",257,NA
 "38",2024-12-21,"wk inc covid hosp","quantile",25,NA
-"39",2024-12-21,"wk inc covid hosp","quantile",705,NA
+"39",2024-12-21,"wk inc covid hosp","quantile",702,NA
 "40",2024-12-21,"wk inc covid hosp","quantile",169,NA
 "41",2024-12-21,"wk inc covid hosp","quantile",74,NA
 "42",2024-12-21,"wk inc covid hosp","quantile",1071,NA
@@ -1364,7 +1364,7 @@
 "54",2024-12-21,"wk inc covid prop ed visits","quantile",0.0158,NA
 "55",2024-12-21,"wk inc covid prop ed visits","quantile",0.0155,NA
 "56",2024-12-21,"wk inc covid prop ed visits","quantile",0.0134,NA
-"US",2024-12-21,"wk inc covid hosp","sample",11460,NA
+"US",2024-12-21,"wk inc covid hosp","sample",11457,NA
 "01",2024-12-21,"wk inc covid hosp","sample",149,NA
 "02",2024-12-21,"wk inc covid hosp","sample",12,NA
 "04",2024-12-21,"wk inc covid hosp","sample",771,NA
@@ -1400,7 +1400,7 @@
 "36",2024-12-21,"wk inc covid hosp","sample",632,NA
 "37",2024-12-21,"wk inc covid hosp","sample",257,NA
 "38",2024-12-21,"wk inc covid hosp","sample",25,NA
-"39",2024-12-21,"wk inc covid hosp","sample",705,NA
+"39",2024-12-21,"wk inc covid hosp","sample",702,NA
 "40",2024-12-21,"wk inc covid hosp","sample",169,NA
 "41",2024-12-21,"wk inc covid hosp","sample",74,NA
 "42",2024-12-21,"wk inc covid hosp","sample",1071,NA
@@ -1469,7 +1469,7 @@
 "54",2024-12-21,"wk inc covid prop ed visits","sample",0.0158,NA
 "55",2024-12-21,"wk inc covid prop ed visits","sample",0.0155,NA
 "56",2024-12-21,"wk inc covid prop ed visits","sample",0.0134,NA
-"US",2024-12-28,"wk inc covid hosp","quantile",14510,NA
+"US",2024-12-28,"wk inc covid hosp","quantile",14507,NA
 "01",2024-12-28,"wk inc covid hosp","quantile",215,NA
 "02",2024-12-28,"wk inc covid hosp","quantile",18,NA
 "04",2024-12-28,"wk inc covid hosp","quantile",795,NA
@@ -1505,7 +1505,7 @@
 "36",2024-12-28,"wk inc covid hosp","quantile",721,NA
 "37",2024-12-28,"wk inc covid hosp","quantile",364,NA
 "38",2024-12-28,"wk inc covid hosp","quantile",29,NA
-"39",2024-12-28,"wk inc covid hosp","quantile",887,NA
+"39",2024-12-28,"wk inc covid hosp","quantile",884,NA
 "40",2024-12-28,"wk inc covid hosp","quantile",238,NA
 "41",2024-12-28,"wk inc covid hosp","quantile",86,NA
 "42",2024-12-28,"wk inc covid hosp","quantile",1160,NA
@@ -1574,7 +1574,7 @@
 "54",2024-12-28,"wk inc covid prop ed visits","quantile",0.026,NA
 "55",2024-12-28,"wk inc covid prop ed visits","quantile",0.02,NA
 "56",2024-12-28,"wk inc covid prop ed visits","quantile",0.0125,NA
-"US",2024-12-28,"wk inc covid hosp","sample",14510,NA
+"US",2024-12-28,"wk inc covid hosp","sample",14507,NA
 "01",2024-12-28,"wk inc covid hosp","sample",215,NA
 "02",2024-12-28,"wk inc covid hosp","sample",18,NA
 "04",2024-12-28,"wk inc covid hosp","sample",795,NA
@@ -1610,7 +1610,7 @@
 "36",2024-12-28,"wk inc covid hosp","sample",721,NA
 "37",2024-12-28,"wk inc covid hosp","sample",364,NA
 "38",2024-12-28,"wk inc covid hosp","sample",29,NA
-"39",2024-12-28,"wk inc covid hosp","sample",887,NA
+"39",2024-12-28,"wk inc covid hosp","sample",884,NA
 "40",2024-12-28,"wk inc covid hosp","sample",238,NA
 "41",2024-12-28,"wk inc covid hosp","sample",86,NA
 "42",2024-12-28,"wk inc covid hosp","sample",1160,NA
@@ -1679,7 +1679,7 @@
 "54",2024-12-28,"wk inc covid prop ed visits","sample",0.026,NA
 "55",2024-12-28,"wk inc covid prop ed visits","sample",0.02,NA
 "56",2024-12-28,"wk inc covid prop ed visits","sample",0.0125,NA
-"US",2025-01-04,"wk inc covid hosp","quantile",18793,NA
+"US",2025-01-04,"wk inc covid hosp","quantile",18790,NA
 "01",2025-01-04,"wk inc covid hosp","quantile",220,NA
 "02",2025-01-04,"wk inc covid hosp","quantile",8,NA
 "04",2025-01-04,"wk inc covid hosp","quantile",727,NA
@@ -1715,7 +1715,7 @@
 "36",2025-01-04,"wk inc covid hosp","quantile",1070,NA
 "37",2025-01-04,"wk inc covid hosp","quantile",492,NA
 "38",2025-01-04,"wk inc covid hosp","quantile",37,NA
-"39",2025-01-04,"wk inc covid hosp","quantile",1350,NA
+"39",2025-01-04,"wk inc covid hosp","quantile",1347,NA
 "40",2025-01-04,"wk inc covid hosp","quantile",270,NA
 "41",2025-01-04,"wk inc covid hosp","quantile",122,NA
 "42",2025-01-04,"wk inc covid hosp","quantile",1341,NA
@@ -1784,7 +1784,7 @@
 "54",2025-01-04,"wk inc covid prop ed visits","quantile",0.0253,NA
 "55",2025-01-04,"wk inc covid prop ed visits","quantile",0.0209,NA
 "56",2025-01-04,"wk inc covid prop ed visits","quantile",0.016,NA
-"US",2025-01-04,"wk inc covid hosp","sample",18793,NA
+"US",2025-01-04,"wk inc covid hosp","sample",18790,NA
 "01",2025-01-04,"wk inc covid hosp","sample",220,NA
 "02",2025-01-04,"wk inc covid hosp","sample",8,NA
 "04",2025-01-04,"wk inc covid hosp","sample",727,NA
@@ -1820,7 +1820,7 @@
 "36",2025-01-04,"wk inc covid hosp","sample",1070,NA
 "37",2025-01-04,"wk inc covid hosp","sample",492,NA
 "38",2025-01-04,"wk inc covid hosp","sample",37,NA
-"39",2025-01-04,"wk inc covid hosp","sample",1350,NA
+"39",2025-01-04,"wk inc covid hosp","sample",1347,NA
 "40",2025-01-04,"wk inc covid hosp","sample",270,NA
 "41",2025-01-04,"wk inc covid hosp","sample",122,NA
 "42",2025-01-04,"wk inc covid hosp","sample",1341,NA
@@ -2099,7 +2099,7 @@
 "54",2025-01-11,"wk inc covid prop ed visits","sample",0.0184,NA
 "55",2025-01-11,"wk inc covid prop ed visits","sample",0.0198,NA
 "56",2025-01-11,"wk inc covid prop ed visits","sample",0.0111,NA
-"US",2025-01-18,"wk inc covid hosp","quantile",14425,NA
+"US",2025-01-18,"wk inc covid hosp","quantile",14423,NA
 "01",2025-01-18,"wk inc covid hosp","quantile",192,NA
 "02",2025-01-18,"wk inc covid hosp","quantile",8,NA
 "04",2025-01-18,"wk inc covid hosp","quantile",451,NA
@@ -2135,7 +2135,7 @@
 "36",2025-01-18,"wk inc covid hosp","quantile",873,NA
 "37",2025-01-18,"wk inc covid hosp","quantile",433,NA
 "38",2025-01-18,"wk inc covid hosp","quantile",26,NA
-"39",2025-01-18,"wk inc covid hosp","quantile",852,NA
+"39",2025-01-18,"wk inc covid hosp","quantile",850,NA
 "40",2025-01-18,"wk inc covid hosp","quantile",205,NA
 "41",2025-01-18,"wk inc covid hosp","quantile",82,NA
 "42",2025-01-18,"wk inc covid hosp","quantile",1661,NA
@@ -2204,7 +2204,7 @@
 "54",2025-01-18,"wk inc covid prop ed visits","quantile",0.012,NA
 "55",2025-01-18,"wk inc covid prop ed visits","quantile",0.017,NA
 "56",2025-01-18,"wk inc covid prop ed visits","quantile",0.0095,NA
-"US",2025-01-18,"wk inc covid hosp","sample",14425,NA
+"US",2025-01-18,"wk inc covid hosp","sample",14423,NA
 "01",2025-01-18,"wk inc covid hosp","sample",192,NA
 "02",2025-01-18,"wk inc covid hosp","sample",8,NA
 "04",2025-01-18,"wk inc covid hosp","sample",451,NA
@@ -2240,7 +2240,7 @@
 "36",2025-01-18,"wk inc covid hosp","sample",873,NA
 "37",2025-01-18,"wk inc covid hosp","sample",433,NA
 "38",2025-01-18,"wk inc covid hosp","sample",26,NA
-"39",2025-01-18,"wk inc covid hosp","sample",852,NA
+"39",2025-01-18,"wk inc covid hosp","sample",850,NA
 "40",2025-01-18,"wk inc covid hosp","sample",205,NA
 "41",2025-01-18,"wk inc covid hosp","sample",82,NA
 "42",2025-01-18,"wk inc covid hosp","sample",1661,NA
@@ -2309,7 +2309,7 @@
 "54",2025-01-18,"wk inc covid prop ed visits","sample",0.012,NA
 "55",2025-01-18,"wk inc covid prop ed visits","sample",0.017,NA
 "56",2025-01-18,"wk inc covid prop ed visits","sample",0.0095,NA
-"US",2025-01-25,"wk inc covid hosp","quantile",13366,NA
+"US",2025-01-25,"wk inc covid hosp","quantile",13365,NA
 "01",2025-01-25,"wk inc covid hosp","quantile",178,NA
 "02",2025-01-25,"wk inc covid hosp","quantile",9,NA
 "04",2025-01-25,"wk inc covid hosp","quantile",311,NA
@@ -2345,7 +2345,7 @@
 "36",2025-01-25,"wk inc covid hosp","quantile",805,NA
 "37",2025-01-25,"wk inc covid hosp","quantile",433,NA
 "38",2025-01-25,"wk inc covid hosp","quantile",24,NA
-"39",2025-01-25,"wk inc covid hosp","quantile",688,NA
+"39",2025-01-25,"wk inc covid hosp","quantile",687,NA
 "40",2025-01-25,"wk inc covid hosp","quantile",192,NA
 "41",2025-01-25,"wk inc covid hosp","quantile",54,NA
 "42",2025-01-25,"wk inc covid hosp","quantile",1510,NA
@@ -2398,7 +2398,7 @@
 "36",2025-01-25,"wk inc covid prop ed visits","quantile",0.0095,NA
 "37",2025-01-25,"wk inc covid prop ed visits","quantile",0.0126,NA
 "38",2025-01-25,"wk inc covid prop ed visits","quantile",0.0076,NA
-"39",2025-01-25,"wk inc covid prop ed visits","quantile",0.0128,NA
+"39",2025-01-25,"wk inc covid prop ed visits","quantile",0.0127,NA
 "40",2025-01-25,"wk inc covid prop ed visits","quantile",0.0105,NA
 "41",2025-01-25,"wk inc covid prop ed visits","quantile",0.0046,NA
 "42",2025-01-25,"wk inc covid prop ed visits","quantile",0.0108,NA
@@ -2414,7 +2414,7 @@
 "54",2025-01-25,"wk inc covid prop ed visits","quantile",0.0127,NA
 "55",2025-01-25,"wk inc covid prop ed visits","quantile",0.0169,NA
 "56",2025-01-25,"wk inc covid prop ed visits","quantile",0.0088,NA
-"US",2025-01-25,"wk inc covid hosp","sample",13366,NA
+"US",2025-01-25,"wk inc covid hosp","sample",13365,NA
 "01",2025-01-25,"wk inc covid hosp","sample",178,NA
 "02",2025-01-25,"wk inc covid hosp","sample",9,NA
 "04",2025-01-25,"wk inc covid hosp","sample",311,NA
@@ -2450,7 +2450,7 @@
 "36",2025-01-25,"wk inc covid hosp","sample",805,NA
 "37",2025-01-25,"wk inc covid hosp","sample",433,NA
 "38",2025-01-25,"wk inc covid hosp","sample",24,NA
-"39",2025-01-25,"wk inc covid hosp","sample",688,NA
+"39",2025-01-25,"wk inc covid hosp","sample",687,NA
 "40",2025-01-25,"wk inc covid hosp","sample",192,NA
 "41",2025-01-25,"wk inc covid hosp","sample",54,NA
 "42",2025-01-25,"wk inc covid hosp","sample",1510,NA
@@ -2503,7 +2503,7 @@
 "36",2025-01-25,"wk inc covid prop ed visits","sample",0.0095,NA
 "37",2025-01-25,"wk inc covid prop ed visits","sample",0.0126,NA
 "38",2025-01-25,"wk inc covid prop ed visits","sample",0.0076,NA
-"39",2025-01-25,"wk inc covid prop ed visits","sample",0.0128,NA
+"39",2025-01-25,"wk inc covid prop ed visits","sample",0.0127,NA
 "40",2025-01-25,"wk inc covid prop ed visits","sample",0.0105,NA
 "41",2025-01-25,"wk inc covid prop ed visits","sample",0.0046,NA
 "42",2025-01-25,"wk inc covid prop ed visits","sample",0.0108,NA
@@ -2519,7 +2519,7 @@
 "54",2025-01-25,"wk inc covid prop ed visits","sample",0.0127,NA
 "55",2025-01-25,"wk inc covid prop ed visits","sample",0.0169,NA
 "56",2025-01-25,"wk inc covid prop ed visits","sample",0.0088,NA
-"US",2025-02-01,"wk inc covid hosp","quantile",13639,NA
+"US",2025-02-01,"wk inc covid hosp","quantile",13638,NA
 "01",2025-02-01,"wk inc covid hosp","quantile",212,NA
 "02",2025-02-01,"wk inc covid hosp","quantile",10,NA
 "04",2025-02-01,"wk inc covid hosp","quantile",410,NA
@@ -2555,7 +2555,7 @@
 "36",2025-02-01,"wk inc covid hosp","quantile",835,NA
 "37",2025-02-01,"wk inc covid hosp","quantile",428,NA
 "38",2025-02-01,"wk inc covid hosp","quantile",20,NA
-"39",2025-02-01,"wk inc covid hosp","quantile",686,NA
+"39",2025-02-01,"wk inc covid hosp","quantile",685,NA
 "40",2025-02-01,"wk inc covid hosp","quantile",198,NA
 "41",2025-02-01,"wk inc covid hosp","quantile",65,NA
 "42",2025-02-01,"wk inc covid hosp","quantile",1513,NA
@@ -2624,7 +2624,7 @@
 "54",2025-02-01,"wk inc covid prop ed visits","quantile",0.0125,NA
 "55",2025-02-01,"wk inc covid prop ed visits","quantile",0.0139,NA
 "56",2025-02-01,"wk inc covid prop ed visits","quantile",0.0037,NA
-"US",2025-02-01,"wk inc covid hosp","sample",13639,NA
+"US",2025-02-01,"wk inc covid hosp","sample",13638,NA
 "01",2025-02-01,"wk inc covid hosp","sample",212,NA
 "02",2025-02-01,"wk inc covid hosp","sample",10,NA
 "04",2025-02-01,"wk inc covid hosp","sample",410,NA
@@ -2660,7 +2660,7 @@
 "36",2025-02-01,"wk inc covid hosp","sample",835,NA
 "37",2025-02-01,"wk inc covid hosp","sample",428,NA
 "38",2025-02-01,"wk inc covid hosp","sample",20,NA
-"39",2025-02-01,"wk inc covid hosp","sample",686,NA
+"39",2025-02-01,"wk inc covid hosp","sample",685,NA
 "40",2025-02-01,"wk inc covid hosp","sample",198,NA
 "41",2025-02-01,"wk inc covid hosp","sample",65,NA
 "42",2025-02-01,"wk inc covid hosp","sample",1513,NA
@@ -2729,7 +2729,7 @@
 "54",2025-02-01,"wk inc covid prop ed visits","sample",0.0125,NA
 "55",2025-02-01,"wk inc covid prop ed visits","sample",0.0139,NA
 "56",2025-02-01,"wk inc covid prop ed visits","sample",0.0037,NA
-"US",2025-02-08,"wk inc covid hosp","quantile",13537,NA
+"US",2025-02-08,"wk inc covid hosp","quantile",13534,NA
 "01",2025-02-08,"wk inc covid hosp","quantile",227,NA
 "02",2025-02-08,"wk inc covid hosp","quantile",10,NA
 "04",2025-02-08,"wk inc covid hosp","quantile",317,NA
@@ -2765,7 +2765,7 @@
 "36",2025-02-08,"wk inc covid hosp","quantile",811,NA
 "37",2025-02-08,"wk inc covid hosp","quantile",463,NA
 "38",2025-02-08,"wk inc covid hosp","quantile",38,NA
-"39",2025-02-08,"wk inc covid hosp","quantile",659,NA
+"39",2025-02-08,"wk inc covid hosp","quantile",656,NA
 "40",2025-02-08,"wk inc covid hosp","quantile",160,NA
 "41",2025-02-08,"wk inc covid hosp","quantile",69,NA
 "42",2025-02-08,"wk inc covid hosp","quantile",1342,NA
@@ -2834,7 +2834,7 @@
 "54",2025-02-08,"wk inc covid prop ed visits","quantile",0.0135,NA
 "55",2025-02-08,"wk inc covid prop ed visits","quantile",0.0135,NA
 "56",2025-02-08,"wk inc covid prop ed visits","quantile",0.005,NA
-"US",2025-02-08,"wk inc covid hosp","sample",13537,NA
+"US",2025-02-08,"wk inc covid hosp","sample",13534,NA
 "01",2025-02-08,"wk inc covid hosp","sample",227,NA
 "02",2025-02-08,"wk inc covid hosp","sample",10,NA
 "04",2025-02-08,"wk inc covid hosp","sample",317,NA
@@ -2870,7 +2870,7 @@
 "36",2025-02-08,"wk inc covid hosp","sample",811,NA
 "37",2025-02-08,"wk inc covid hosp","sample",463,NA
 "38",2025-02-08,"wk inc covid hosp","sample",38,NA
-"39",2025-02-08,"wk inc covid hosp","sample",659,NA
+"39",2025-02-08,"wk inc covid hosp","sample",656,NA
 "40",2025-02-08,"wk inc covid hosp","sample",160,NA
 "41",2025-02-08,"wk inc covid hosp","sample",69,NA
 "42",2025-02-08,"wk inc covid hosp","sample",1342,NA
@@ -3149,7 +3149,7 @@
 "54",2025-02-15,"wk inc covid prop ed visits","sample",0.0143,NA
 "55",2025-02-15,"wk inc covid prop ed visits","sample",0.0118,NA
 "56",2025-02-15,"wk inc covid prop ed visits","sample",0.0086,NA
-"US",2025-02-22,"wk inc covid hosp","quantile",10917,NA
+"US",2025-02-22,"wk inc covid hosp","quantile",10916,NA
 "01",2025-02-22,"wk inc covid hosp","quantile",186,NA
 "02",2025-02-22,"wk inc covid hosp","quantile",12,NA
 "04",2025-02-22,"wk inc covid hosp","quantile",271,NA
@@ -3185,7 +3185,7 @@
 "36",2025-02-22,"wk inc covid hosp","quantile",712,NA
 "37",2025-02-22,"wk inc covid hosp","quantile",368,NA
 "38",2025-02-22,"wk inc covid hosp","quantile",33,NA
-"39",2025-02-22,"wk inc covid hosp","quantile",541,NA
+"39",2025-02-22,"wk inc covid hosp","quantile",540,NA
 "40",2025-02-22,"wk inc covid hosp","quantile",117,NA
 "41",2025-02-22,"wk inc covid hosp","quantile",69,NA
 "42",2025-02-22,"wk inc covid hosp","quantile",1102,NA
@@ -3254,7 +3254,7 @@
 "54",2025-02-22,"wk inc covid prop ed visits","quantile",0.0133,NA
 "55",2025-02-22,"wk inc covid prop ed visits","quantile",0.0098,NA
 "56",2025-02-22,"wk inc covid prop ed visits","quantile",0.0052,NA
-"US",2025-02-22,"wk inc covid hosp","sample",10917,NA
+"US",2025-02-22,"wk inc covid hosp","sample",10916,NA
 "01",2025-02-22,"wk inc covid hosp","sample",186,NA
 "02",2025-02-22,"wk inc covid hosp","sample",12,NA
 "04",2025-02-22,"wk inc covid hosp","sample",271,NA
@@ -3290,7 +3290,7 @@
 "36",2025-02-22,"wk inc covid hosp","sample",712,NA
 "37",2025-02-22,"wk inc covid hosp","sample",368,NA
 "38",2025-02-22,"wk inc covid hosp","sample",33,NA
-"39",2025-02-22,"wk inc covid hosp","sample",541,NA
+"39",2025-02-22,"wk inc covid hosp","sample",540,NA
 "40",2025-02-22,"wk inc covid hosp","sample",117,NA
 "41",2025-02-22,"wk inc covid hosp","sample",69,NA
 "42",2025-02-22,"wk inc covid hosp","sample",1102,NA
@@ -3569,7 +3569,7 @@
 "54",2025-03-01,"wk inc covid prop ed visits","sample",0.0113,NA
 "55",2025-03-01,"wk inc covid prop ed visits","sample",0.0088,NA
 "56",2025-03-01,"wk inc covid prop ed visits","sample",0.0043,NA
-"US",2025-03-08,"wk inc covid hosp","quantile",9989,NA
+"US",2025-03-08,"wk inc covid hosp","quantile",9987,NA
 "01",2025-03-08,"wk inc covid hosp","quantile",238,NA
 "02",2025-03-08,"wk inc covid hosp","quantile",19,NA
 "04",2025-03-08,"wk inc covid hosp","quantile",227,NA
@@ -3605,7 +3605,7 @@
 "36",2025-03-08,"wk inc covid hosp","quantile",744,NA
 "37",2025-03-08,"wk inc covid hosp","quantile",392,NA
 "38",2025-03-08,"wk inc covid hosp","quantile",30,NA
-"39",2025-03-08,"wk inc covid hosp","quantile",458,NA
+"39",2025-03-08,"wk inc covid hosp","quantile",456,NA
 "40",2025-03-08,"wk inc covid hosp","quantile",87,NA
 "41",2025-03-08,"wk inc covid hosp","quantile",53,NA
 "42",2025-03-08,"wk inc covid hosp","quantile",852,NA
@@ -3674,7 +3674,7 @@
 "54",2025-03-08,"wk inc covid prop ed visits","quantile",0.0102,NA
 "55",2025-03-08,"wk inc covid prop ed visits","quantile",0.0075,NA
 "56",2025-03-08,"wk inc covid prop ed visits","quantile",0.0069,NA
-"US",2025-03-08,"wk inc covid hosp","sample",9989,NA
+"US",2025-03-08,"wk inc covid hosp","sample",9987,NA
 "01",2025-03-08,"wk inc covid hosp","sample",238,NA
 "02",2025-03-08,"wk inc covid hosp","sample",19,NA
 "04",2025-03-08,"wk inc covid hosp","sample",227,NA
@@ -3710,7 +3710,7 @@
 "36",2025-03-08,"wk inc covid hosp","sample",744,NA
 "37",2025-03-08,"wk inc covid hosp","sample",392,NA
 "38",2025-03-08,"wk inc covid hosp","sample",30,NA
-"39",2025-03-08,"wk inc covid hosp","sample",458,NA
+"39",2025-03-08,"wk inc covid hosp","sample",456,NA
 "40",2025-03-08,"wk inc covid hosp","sample",87,NA
 "41",2025-03-08,"wk inc covid hosp","sample",53,NA
 "42",2025-03-08,"wk inc covid hosp","sample",852,NA
@@ -3779,7 +3779,7 @@
 "54",2025-03-08,"wk inc covid prop ed visits","sample",0.0102,NA
 "55",2025-03-08,"wk inc covid prop ed visits","sample",0.0075,NA
 "56",2025-03-08,"wk inc covid prop ed visits","sample",0.0069,NA
-"US",2025-03-15,"wk inc covid hosp","quantile",9385,NA
+"US",2025-03-15,"wk inc covid hosp","quantile",9383,NA
 "01",2025-03-15,"wk inc covid hosp","quantile",245,NA
 "02",2025-03-15,"wk inc covid hosp","quantile",20,NA
 "04",2025-03-15,"wk inc covid hosp","quantile",179,NA
@@ -3815,7 +3815,7 @@
 "36",2025-03-15,"wk inc covid hosp","quantile",727,NA
 "37",2025-03-15,"wk inc covid hosp","quantile",386,NA
 "38",2025-03-15,"wk inc covid hosp","quantile",30,NA
-"39",2025-03-15,"wk inc covid hosp","quantile",402,NA
+"39",2025-03-15,"wk inc covid hosp","quantile",400,NA
 "40",2025-03-15,"wk inc covid hosp","quantile",112,NA
 "41",2025-03-15,"wk inc covid hosp","quantile",46,NA
 "42",2025-03-15,"wk inc covid hosp","quantile",749,NA
@@ -3884,7 +3884,7 @@
 "54",2025-03-15,"wk inc covid prop ed visits","quantile",0.0096,NA
 "55",2025-03-15,"wk inc covid prop ed visits","quantile",0.0059,NA
 "56",2025-03-15,"wk inc covid prop ed visits","quantile",0.0053,NA
-"US",2025-03-15,"wk inc covid hosp","sample",9385,NA
+"US",2025-03-15,"wk inc covid hosp","sample",9383,NA
 "01",2025-03-15,"wk inc covid hosp","sample",245,NA
 "02",2025-03-15,"wk inc covid hosp","sample",20,NA
 "04",2025-03-15,"wk inc covid hosp","sample",179,NA
@@ -3920,7 +3920,7 @@
 "36",2025-03-15,"wk inc covid hosp","sample",727,NA
 "37",2025-03-15,"wk inc covid hosp","sample",386,NA
 "38",2025-03-15,"wk inc covid hosp","sample",30,NA
-"39",2025-03-15,"wk inc covid hosp","sample",402,NA
+"39",2025-03-15,"wk inc covid hosp","sample",400,NA
 "40",2025-03-15,"wk inc covid hosp","sample",112,NA
 "41",2025-03-15,"wk inc covid hosp","sample",46,NA
 "42",2025-03-15,"wk inc covid hosp","sample",749,NA
@@ -3989,7 +3989,7 @@
 "54",2025-03-15,"wk inc covid prop ed visits","sample",0.0096,NA
 "55",2025-03-15,"wk inc covid prop ed visits","sample",0.0059,NA
 "56",2025-03-15,"wk inc covid prop ed visits","sample",0.0053,NA
-"US",2025-03-22,"wk inc covid hosp","quantile",8751,NA
+"US",2025-03-22,"wk inc covid hosp","quantile",8749,NA
 "01",2025-03-22,"wk inc covid hosp","quantile",232,NA
 "02",2025-03-22,"wk inc covid hosp","quantile",13,NA
 "04",2025-03-22,"wk inc covid hosp","quantile",199,NA
@@ -4025,7 +4025,7 @@
 "36",2025-03-22,"wk inc covid hosp","quantile",783,NA
 "37",2025-03-22,"wk inc covid hosp","quantile",376,NA
 "38",2025-03-22,"wk inc covid hosp","quantile",20,NA
-"39",2025-03-22,"wk inc covid hosp","quantile",350,NA
+"39",2025-03-22,"wk inc covid hosp","quantile",348,NA
 "40",2025-03-22,"wk inc covid hosp","quantile",96,NA
 "41",2025-03-22,"wk inc covid hosp","quantile",38,NA
 "42",2025-03-22,"wk inc covid hosp","quantile",650,NA
@@ -4094,7 +4094,7 @@
 "54",2025-03-22,"wk inc covid prop ed visits","quantile",0.0089,NA
 "55",2025-03-22,"wk inc covid prop ed visits","quantile",0.0059,NA
 "56",2025-03-22,"wk inc covid prop ed visits","quantile",0.0032,NA
-"US",2025-03-22,"wk inc covid hosp","sample",8751,NA
+"US",2025-03-22,"wk inc covid hosp","sample",8749,NA
 "01",2025-03-22,"wk inc covid hosp","sample",232,NA
 "02",2025-03-22,"wk inc covid hosp","sample",13,NA
 "04",2025-03-22,"wk inc covid hosp","sample",199,NA
@@ -4130,7 +4130,7 @@
 "36",2025-03-22,"wk inc covid hosp","sample",783,NA
 "37",2025-03-22,"wk inc covid hosp","sample",376,NA
 "38",2025-03-22,"wk inc covid hosp","sample",20,NA
-"39",2025-03-22,"wk inc covid hosp","sample",350,NA
+"39",2025-03-22,"wk inc covid hosp","sample",348,NA
 "40",2025-03-22,"wk inc covid hosp","sample",96,NA
 "41",2025-03-22,"wk inc covid hosp","sample",38,NA
 "42",2025-03-22,"wk inc covid hosp","sample",650,NA
@@ -4199,7 +4199,7 @@
 "54",2025-03-22,"wk inc covid prop ed visits","sample",0.0089,NA
 "55",2025-03-22,"wk inc covid prop ed visits","sample",0.0059,NA
 "56",2025-03-22,"wk inc covid prop ed visits","sample",0.0032,NA
-"US",2025-03-29,"wk inc covid hosp","quantile",8186,NA
+"US",2025-03-29,"wk inc covid hosp","quantile",8185,NA
 "01",2025-03-29,"wk inc covid hosp","quantile",195,NA
 "02",2025-03-29,"wk inc covid hosp","quantile",12,NA
 "04",2025-03-29,"wk inc covid hosp","quantile",191,NA
@@ -4235,7 +4235,7 @@
 "36",2025-03-29,"wk inc covid hosp","quantile",832,NA
 "37",2025-03-29,"wk inc covid hosp","quantile",291,NA
 "38",2025-03-29,"wk inc covid hosp","quantile",13,NA
-"39",2025-03-29,"wk inc covid hosp","quantile",286,NA
+"39",2025-03-29,"wk inc covid hosp","quantile",285,NA
 "40",2025-03-29,"wk inc covid hosp","quantile",106,NA
 "41",2025-03-29,"wk inc covid hosp","quantile",41,NA
 "42",2025-03-29,"wk inc covid hosp","quantile",632,NA
@@ -4304,7 +4304,7 @@
 "54",2025-03-29,"wk inc covid prop ed visits","quantile",0.0061,NA
 "55",2025-03-29,"wk inc covid prop ed visits","quantile",0.0056,NA
 "56",2025-03-29,"wk inc covid prop ed visits","quantile",0.0039,NA
-"US",2025-03-29,"wk inc covid hosp","sample",8186,NA
+"US",2025-03-29,"wk inc covid hosp","sample",8185,NA
 "01",2025-03-29,"wk inc covid hosp","sample",195,NA
 "02",2025-03-29,"wk inc covid hosp","sample",12,NA
 "04",2025-03-29,"wk inc covid hosp","sample",191,NA
@@ -4340,7 +4340,7 @@
 "36",2025-03-29,"wk inc covid hosp","sample",832,NA
 "37",2025-03-29,"wk inc covid hosp","sample",291,NA
 "38",2025-03-29,"wk inc covid hosp","sample",13,NA
-"39",2025-03-29,"wk inc covid hosp","sample",286,NA
+"39",2025-03-29,"wk inc covid hosp","sample",285,NA
 "40",2025-03-29,"wk inc covid hosp","sample",106,NA
 "41",2025-03-29,"wk inc covid hosp","sample",41,NA
 "42",2025-03-29,"wk inc covid hosp","sample",632,NA
@@ -4702,7 +4702,7 @@
 "30",2025-04-12,"wk inc covid prop ed visits","quantile",0.0041,NA
 "31",2025-04-12,"wk inc covid prop ed visits","quantile",0.003,NA
 "32",2025-04-12,"wk inc covid prop ed visits","quantile",0.0038,NA
-"33",2025-04-12,"wk inc covid prop ed visits","quantile",0.0052,NA
+"33",2025-04-12,"wk inc covid prop ed visits","quantile",0.0051,NA
 "34",2025-04-12,"wk inc covid prop ed visits","quantile",0.0076,NA
 "35",2025-04-12,"wk inc covid prop ed visits","quantile",0.0046,NA
 "36",2025-04-12,"wk inc covid prop ed visits","quantile",0.0079,NA
@@ -4807,7 +4807,7 @@
 "30",2025-04-12,"wk inc covid prop ed visits","sample",0.0041,NA
 "31",2025-04-12,"wk inc covid prop ed visits","sample",0.003,NA
 "32",2025-04-12,"wk inc covid prop ed visits","sample",0.0038,NA
-"33",2025-04-12,"wk inc covid prop ed visits","sample",0.0052,NA
+"33",2025-04-12,"wk inc covid prop ed visits","sample",0.0051,NA
 "34",2025-04-12,"wk inc covid prop ed visits","sample",0.0076,NA
 "35",2025-04-12,"wk inc covid prop ed visits","sample",0.0046,NA
 "36",2025-04-12,"wk inc covid prop ed visits","sample",0.0079,NA
@@ -5249,7 +5249,7 @@
 "54",2025-04-26,"wk inc covid prop ed visits","sample",0.004,NA
 "55",2025-04-26,"wk inc covid prop ed visits","sample",0.0044,NA
 "56",2025-04-26,"wk inc covid prop ed visits","sample",0.0031,NA
-"US",2025-05-03,"wk inc covid hosp","quantile",4716,NA
+"US",2025-05-03,"wk inc covid hosp","quantile",4715,NA
 "01",2025-05-03,"wk inc covid hosp","quantile",87,NA
 "02",2025-05-03,"wk inc covid hosp","quantile",10,NA
 "04",2025-05-03,"wk inc covid hosp","quantile",77,NA
@@ -5285,7 +5285,7 @@
 "36",2025-05-03,"wk inc covid hosp","quantile",590,NA
 "37",2025-05-03,"wk inc covid hosp","quantile",158,NA
 "38",2025-05-03,"wk inc covid hosp","quantile",7,NA
-"39",2025-05-03,"wk inc covid hosp","quantile",183,NA
+"39",2025-05-03,"wk inc covid hosp","quantile",182,NA
 "40",2025-05-03,"wk inc covid hosp","quantile",56,NA
 "41",2025-05-03,"wk inc covid hosp","quantile",56,NA
 "42",2025-05-03,"wk inc covid hosp","quantile",262,NA
@@ -5354,7 +5354,7 @@
 "54",2025-05-03,"wk inc covid prop ed visits","quantile",0.0015,NA
 "55",2025-05-03,"wk inc covid prop ed visits","quantile",0.0036,NA
 "56",2025-05-03,"wk inc covid prop ed visits","quantile",0.002,NA
-"US",2025-05-03,"wk inc covid hosp","sample",4716,NA
+"US",2025-05-03,"wk inc covid hosp","sample",4715,NA
 "01",2025-05-03,"wk inc covid hosp","sample",87,NA
 "02",2025-05-03,"wk inc covid hosp","sample",10,NA
 "04",2025-05-03,"wk inc covid hosp","sample",77,NA
@@ -5390,7 +5390,7 @@
 "36",2025-05-03,"wk inc covid hosp","sample",590,NA
 "37",2025-05-03,"wk inc covid hosp","sample",158,NA
 "38",2025-05-03,"wk inc covid hosp","sample",7,NA
-"39",2025-05-03,"wk inc covid hosp","sample",183,NA
+"39",2025-05-03,"wk inc covid hosp","sample",182,NA
 "40",2025-05-03,"wk inc covid hosp","sample",56,NA
 "41",2025-05-03,"wk inc covid hosp","sample",56,NA
 "42",2025-05-03,"wk inc covid hosp","sample",262,NA
@@ -5459,7 +5459,7 @@
 "54",2025-05-03,"wk inc covid prop ed visits","sample",0.0015,NA
 "55",2025-05-03,"wk inc covid prop ed visits","sample",0.0036,NA
 "56",2025-05-03,"wk inc covid prop ed visits","sample",0.002,NA
-"US",2025-05-10,"wk inc covid hosp","quantile",4161,NA
+"US",2025-05-10,"wk inc covid hosp","quantile",4160,NA
 "01",2025-05-10,"wk inc covid hosp","quantile",65,NA
 "02",2025-05-10,"wk inc covid hosp","quantile",9,NA
 "04",2025-05-10,"wk inc covid hosp","quantile",77,NA
@@ -5495,7 +5495,7 @@
 "36",2025-05-10,"wk inc covid hosp","quantile",425,NA
 "37",2025-05-10,"wk inc covid hosp","quantile",125,NA
 "38",2025-05-10,"wk inc covid hosp","quantile",8,NA
-"39",2025-05-10,"wk inc covid hosp","quantile",131,NA
+"39",2025-05-10,"wk inc covid hosp","quantile",130,NA
 "40",2025-05-10,"wk inc covid hosp","quantile",52,NA
 "41",2025-05-10,"wk inc covid hosp","quantile",32,NA
 "42",2025-05-10,"wk inc covid hosp","quantile",222,NA
@@ -5564,7 +5564,7 @@
 "54",2025-05-10,"wk inc covid prop ed visits","quantile",0.0019,NA
 "55",2025-05-10,"wk inc covid prop ed visits","quantile",0.0028,NA
 "56",2025-05-10,"wk inc covid prop ed visits","quantile",0.0024,NA
-"US",2025-05-10,"wk inc covid hosp","sample",4161,NA
+"US",2025-05-10,"wk inc covid hosp","sample",4160,NA
 "01",2025-05-10,"wk inc covid hosp","sample",65,NA
 "02",2025-05-10,"wk inc covid hosp","sample",9,NA
 "04",2025-05-10,"wk inc covid hosp","sample",77,NA
@@ -5600,7 +5600,7 @@
 "36",2025-05-10,"wk inc covid hosp","sample",425,NA
 "37",2025-05-10,"wk inc covid hosp","sample",125,NA
 "38",2025-05-10,"wk inc covid hosp","sample",8,NA
-"39",2025-05-10,"wk inc covid hosp","sample",131,NA
+"39",2025-05-10,"wk inc covid hosp","sample",130,NA
 "40",2025-05-10,"wk inc covid hosp","sample",52,NA
 "41",2025-05-10,"wk inc covid hosp","sample",32,NA
 "42",2025-05-10,"wk inc covid hosp","sample",222,NA
@@ -5669,7 +5669,7 @@
 "54",2025-05-10,"wk inc covid prop ed visits","sample",0.0019,NA
 "55",2025-05-10,"wk inc covid prop ed visits","sample",0.0028,NA
 "56",2025-05-10,"wk inc covid prop ed visits","sample",0.0024,NA
-"US",2025-05-17,"wk inc covid hosp","quantile",3962,NA
+"US",2025-05-17,"wk inc covid hosp","quantile",3961,NA
 "01",2025-05-17,"wk inc covid hosp","quantile",83,NA
 "02",2025-05-17,"wk inc covid hosp","quantile",7,NA
 "04",2025-05-17,"wk inc covid hosp","quantile",88,NA
@@ -5705,7 +5705,7 @@
 "36",2025-05-17,"wk inc covid hosp","quantile",391,NA
 "37",2025-05-17,"wk inc covid hosp","quantile",123,NA
 "38",2025-05-17,"wk inc covid hosp","quantile",9,NA
-"39",2025-05-17,"wk inc covid hosp","quantile",98,NA
+"39",2025-05-17,"wk inc covid hosp","quantile",97,NA
 "40",2025-05-17,"wk inc covid hosp","quantile",51,NA
 "41",2025-05-17,"wk inc covid hosp","quantile",54,NA
 "42",2025-05-17,"wk inc covid hosp","quantile",153,NA
@@ -5774,7 +5774,7 @@
 "54",2025-05-17,"wk inc covid prop ed visits","quantile",0.0016,NA
 "55",2025-05-17,"wk inc covid prop ed visits","quantile",0.0023,NA
 "56",2025-05-17,"wk inc covid prop ed visits","quantile",0.0044,NA
-"US",2025-05-17,"wk inc covid hosp","sample",3962,NA
+"US",2025-05-17,"wk inc covid hosp","sample",3961,NA
 "01",2025-05-17,"wk inc covid hosp","sample",83,NA
 "02",2025-05-17,"wk inc covid hosp","sample",7,NA
 "04",2025-05-17,"wk inc covid hosp","sample",88,NA
@@ -5810,7 +5810,7 @@
 "36",2025-05-17,"wk inc covid hosp","sample",391,NA
 "37",2025-05-17,"wk inc covid hosp","sample",123,NA
 "38",2025-05-17,"wk inc covid hosp","sample",9,NA
-"39",2025-05-17,"wk inc covid hosp","sample",98,NA
+"39",2025-05-17,"wk inc covid hosp","sample",97,NA
 "40",2025-05-17,"wk inc covid hosp","sample",51,NA
 "41",2025-05-17,"wk inc covid hosp","sample",54,NA
 "42",2025-05-17,"wk inc covid hosp","sample",153,NA
@@ -5879,7 +5879,7 @@
 "54",2025-05-17,"wk inc covid prop ed visits","sample",0.0016,NA
 "55",2025-05-17,"wk inc covid prop ed visits","sample",0.0023,NA
 "56",2025-05-17,"wk inc covid prop ed visits","sample",0.0044,NA
-"US",2025-05-24,"wk inc covid hosp","quantile",3698,NA
+"US",2025-05-24,"wk inc covid hosp","quantile",3697,NA
 "01",2025-05-24,"wk inc covid hosp","quantile",66,NA
 "02",2025-05-24,"wk inc covid hosp","quantile",11,NA
 "04",2025-05-24,"wk inc covid hosp","quantile",78,NA
@@ -5915,7 +5915,7 @@
 "36",2025-05-24,"wk inc covid hosp","quantile",291,NA
 "37",2025-05-24,"wk inc covid hosp","quantile",108,NA
 "38",2025-05-24,"wk inc covid hosp","quantile",6,NA
-"39",2025-05-24,"wk inc covid hosp","quantile",80,NA
+"39",2025-05-24,"wk inc covid hosp","quantile",79,NA
 "40",2025-05-24,"wk inc covid hosp","quantile",50,NA
 "41",2025-05-24,"wk inc covid hosp","quantile",43,NA
 "42",2025-05-24,"wk inc covid hosp","quantile",149,NA
@@ -5984,7 +5984,7 @@
 "54",2025-05-24,"wk inc covid prop ed visits","quantile",0.0022,NA
 "55",2025-05-24,"wk inc covid prop ed visits","quantile",0.0019,NA
 "56",2025-05-24,"wk inc covid prop ed visits","quantile",0.0011,NA
-"US",2025-05-24,"wk inc covid hosp","sample",3698,NA
+"US",2025-05-24,"wk inc covid hosp","sample",3697,NA
 "01",2025-05-24,"wk inc covid hosp","sample",66,NA
 "02",2025-05-24,"wk inc covid hosp","sample",11,NA
 "04",2025-05-24,"wk inc covid hosp","sample",78,NA
@@ -6020,7 +6020,7 @@
 "36",2025-05-24,"wk inc covid hosp","sample",291,NA
 "37",2025-05-24,"wk inc covid hosp","sample",108,NA
 "38",2025-05-24,"wk inc covid hosp","sample",6,NA
-"39",2025-05-24,"wk inc covid hosp","sample",80,NA
+"39",2025-05-24,"wk inc covid hosp","sample",79,NA
 "40",2025-05-24,"wk inc covid hosp","sample",50,NA
 "41",2025-05-24,"wk inc covid hosp","sample",43,NA
 "42",2025-05-24,"wk inc covid hosp","sample",149,NA
@@ -7769,7 +7769,7 @@
 "54",2025-07-19,"wk inc covid prop ed visits","sample",0.0023,NA
 "55",2025-07-19,"wk inc covid prop ed visits","sample",0.0018,NA
 "56",2025-07-19,"wk inc covid prop ed visits","sample",0.0027,NA
-"US",2025-07-26,"wk inc covid hosp","quantile",5243,NA
+"US",2025-07-26,"wk inc covid hosp","quantile",5242,NA
 "01",2025-07-26,"wk inc covid hosp","quantile",70,NA
 "02",2025-07-26,"wk inc covid hosp","quantile",11,NA
 "04",2025-07-26,"wk inc covid hosp","quantile",79,NA
@@ -7805,7 +7805,7 @@
 "36",2025-07-26,"wk inc covid hosp","quantile",291,NA
 "37",2025-07-26,"wk inc covid hosp","quantile",141,NA
 "38",2025-07-26,"wk inc covid hosp","quantile",8,NA
-"39",2025-07-26,"wk inc covid hosp","quantile",89,NA
+"39",2025-07-26,"wk inc covid hosp","quantile",88,NA
 "40",2025-07-26,"wk inc covid hosp","quantile",42,NA
 "41",2025-07-26,"wk inc covid hosp","quantile",68,NA
 "42",2025-07-26,"wk inc covid hosp","quantile",206,NA
@@ -7874,7 +7874,7 @@
 "54",2025-07-26,"wk inc covid prop ed visits","quantile",0.0033,NA
 "55",2025-07-26,"wk inc covid prop ed visits","quantile",0.0029,NA
 "56",2025-07-26,"wk inc covid prop ed visits","quantile",0.0047,NA
-"US",2025-07-26,"wk inc covid hosp","sample",5243,NA
+"US",2025-07-26,"wk inc covid hosp","sample",5242,NA
 "01",2025-07-26,"wk inc covid hosp","sample",70,NA
 "02",2025-07-26,"wk inc covid hosp","sample",11,NA
 "04",2025-07-26,"wk inc covid hosp","sample",79,NA
@@ -7910,7 +7910,7 @@
 "36",2025-07-26,"wk inc covid hosp","sample",291,NA
 "37",2025-07-26,"wk inc covid hosp","sample",141,NA
 "38",2025-07-26,"wk inc covid hosp","sample",8,NA
-"39",2025-07-26,"wk inc covid hosp","sample",89,NA
+"39",2025-07-26,"wk inc covid hosp","sample",88,NA
 "40",2025-07-26,"wk inc covid hosp","sample",42,NA
 "41",2025-07-26,"wk inc covid hosp","sample",68,NA
 "42",2025-07-26,"wk inc covid hosp","sample",206,NA
@@ -8399,7 +8399,7 @@
 "54",2025-08-09,"wk inc covid prop ed visits","sample",0.0055,NA
 "55",2025-08-09,"wk inc covid prop ed visits","sample",0.0045,NA
 "56",2025-08-09,"wk inc covid prop ed visits","sample",0.0074,NA
-"US",2025-08-16,"wk inc covid hosp","quantile",8182,NA
+"US",2025-08-16,"wk inc covid hosp","quantile",8181,NA
 "01",2025-08-16,"wk inc covid hosp","quantile",142,NA
 "02",2025-08-16,"wk inc covid hosp","quantile",10,NA
 "04",2025-08-16,"wk inc covid hosp","quantile",131,NA
@@ -8435,7 +8435,7 @@
 "36",2025-08-16,"wk inc covid hosp","quantile",419,NA
 "37",2025-08-16,"wk inc covid hosp","quantile",266,NA
 "38",2025-08-16,"wk inc covid hosp","quantile",9,NA
-"39",2025-08-16,"wk inc covid hosp","quantile",162,NA
+"39",2025-08-16,"wk inc covid hosp","quantile",161,NA
 "40",2025-08-16,"wk inc covid hosp","quantile",39,NA
 "41",2025-08-16,"wk inc covid hosp","quantile",102,NA
 "42",2025-08-16,"wk inc covid hosp","quantile",317,NA
@@ -8504,7 +8504,7 @@
 "54",2025-08-16,"wk inc covid prop ed visits","quantile",0.007,NA
 "55",2025-08-16,"wk inc covid prop ed visits","quantile",0.0045,NA
 "56",2025-08-16,"wk inc covid prop ed visits","quantile",0.0071,NA
-"US",2025-08-16,"wk inc covid hosp","sample",8182,NA
+"US",2025-08-16,"wk inc covid hosp","sample",8181,NA
 "01",2025-08-16,"wk inc covid hosp","sample",142,NA
 "02",2025-08-16,"wk inc covid hosp","sample",10,NA
 "04",2025-08-16,"wk inc covid hosp","sample",131,NA
@@ -8540,7 +8540,7 @@
 "36",2025-08-16,"wk inc covid hosp","sample",419,NA
 "37",2025-08-16,"wk inc covid hosp","sample",266,NA
 "38",2025-08-16,"wk inc covid hosp","sample",9,NA
-"39",2025-08-16,"wk inc covid hosp","sample",162,NA
+"39",2025-08-16,"wk inc covid hosp","sample",161,NA
 "40",2025-08-16,"wk inc covid hosp","sample",39,NA
 "41",2025-08-16,"wk inc covid hosp","sample",102,NA
 "42",2025-08-16,"wk inc covid hosp","sample",317,NA
@@ -8609,7 +8609,7 @@
 "54",2025-08-16,"wk inc covid prop ed visits","sample",0.007,NA
 "55",2025-08-16,"wk inc covid prop ed visits","sample",0.0045,NA
 "56",2025-08-16,"wk inc covid prop ed visits","sample",0.0071,NA
-"US",2025-08-23,"wk inc covid hosp","quantile",9615,NA
+"US",2025-08-23,"wk inc covid hosp","quantile",9613,NA
 "01",2025-08-23,"wk inc covid hosp","quantile",208,NA
 "02",2025-08-23,"wk inc covid hosp","quantile",14,NA
 "04",2025-08-23,"wk inc covid hosp","quantile",167,NA
@@ -8645,7 +8645,7 @@
 "36",2025-08-23,"wk inc covid hosp","quantile",430,NA
 "37",2025-08-23,"wk inc covid hosp","quantile",383,NA
 "38",2025-08-23,"wk inc covid hosp","quantile",12,NA
-"39",2025-08-23,"wk inc covid hosp","quantile",202,NA
+"39",2025-08-23,"wk inc covid hosp","quantile",200,NA
 "40",2025-08-23,"wk inc covid hosp","quantile",34,NA
 "41",2025-08-23,"wk inc covid hosp","quantile",110,NA
 "42",2025-08-23,"wk inc covid hosp","quantile",373,NA
@@ -8714,7 +8714,7 @@
 "54",2025-08-23,"wk inc covid prop ed visits","quantile",0.0093,NA
 "55",2025-08-23,"wk inc covid prop ed visits","quantile",0.0063,NA
 "56",2025-08-23,"wk inc covid prop ed visits","quantile",0.0069,NA
-"US",2025-08-23,"wk inc covid hosp","sample",9615,NA
+"US",2025-08-23,"wk inc covid hosp","sample",9613,NA
 "01",2025-08-23,"wk inc covid hosp","sample",208,NA
 "02",2025-08-23,"wk inc covid hosp","sample",14,NA
 "04",2025-08-23,"wk inc covid hosp","sample",167,NA
@@ -8750,7 +8750,7 @@
 "36",2025-08-23,"wk inc covid hosp","sample",430,NA
 "37",2025-08-23,"wk inc covid hosp","sample",383,NA
 "38",2025-08-23,"wk inc covid hosp","sample",12,NA
-"39",2025-08-23,"wk inc covid hosp","sample",202,NA
+"39",2025-08-23,"wk inc covid hosp","sample",200,NA
 "40",2025-08-23,"wk inc covid hosp","sample",34,NA
 "41",2025-08-23,"wk inc covid hosp","sample",110,NA
 "42",2025-08-23,"wk inc covid hosp","sample",373,NA
@@ -9239,7 +9239,7 @@
 "54",2025-09-06,"wk inc covid prop ed visits","sample",0.0143,NA
 "55",2025-09-06,"wk inc covid prop ed visits","sample",0.009,NA
 "56",2025-09-06,"wk inc covid prop ed visits","sample",0.0126,NA
-"US",2025-09-13,"wk inc covid hosp","quantile",10504,NA
+"US",2025-09-13,"wk inc covid hosp","quantile",10502,NA
 "01",2025-09-13,"wk inc covid hosp","quantile",198,NA
 "02",2025-09-13,"wk inc covid hosp","quantile",20,NA
 "04",2025-09-13,"wk inc covid hosp","quantile",142,NA
@@ -9275,7 +9275,7 @@
 "36",2025-09-13,"wk inc covid hosp","quantile",461,NA
 "37",2025-09-13,"wk inc covid hosp","quantile",522,NA
 "38",2025-09-13,"wk inc covid hosp","quantile",10,NA
-"39",2025-09-13,"wk inc covid hosp","quantile",325,NA
+"39",2025-09-13,"wk inc covid hosp","quantile",323,NA
 "40",2025-09-13,"wk inc covid hosp","quantile",84,NA
 "41",2025-09-13,"wk inc covid hosp","quantile",146,NA
 "42",2025-09-13,"wk inc covid hosp","quantile",453,NA
@@ -9344,7 +9344,7 @@
 "54",2025-09-13,"wk inc covid prop ed visits","quantile",0.0154,NA
 "55",2025-09-13,"wk inc covid prop ed visits","quantile",0.0105,NA
 "56",2025-09-13,"wk inc covid prop ed visits","quantile",0.0127,NA
-"US",2025-09-13,"wk inc covid hosp","sample",10504,NA
+"US",2025-09-13,"wk inc covid hosp","sample",10502,NA
 "01",2025-09-13,"wk inc covid hosp","sample",198,NA
 "02",2025-09-13,"wk inc covid hosp","sample",20,NA
 "04",2025-09-13,"wk inc covid hosp","sample",142,NA
@@ -9380,7 +9380,7 @@
 "36",2025-09-13,"wk inc covid hosp","sample",461,NA
 "37",2025-09-13,"wk inc covid hosp","sample",522,NA
 "38",2025-09-13,"wk inc covid hosp","sample",10,NA
-"39",2025-09-13,"wk inc covid hosp","sample",325,NA
+"39",2025-09-13,"wk inc covid hosp","sample",323,NA
 "40",2025-09-13,"wk inc covid hosp","sample",84,NA
 "41",2025-09-13,"wk inc covid hosp","sample",146,NA
 "42",2025-09-13,"wk inc covid hosp","sample",453,NA
@@ -10382,7 +10382,7 @@
 "40",2025-10-18,"wk inc covid prop ed visits","quantile",0.0027,NA
 "41",2025-10-18,"wk inc covid prop ed visits","quantile",0.0066,NA
 "42",2025-10-18,"wk inc covid prop ed visits","quantile",0.0031,NA
-"44",2025-10-18,"wk inc covid prop ed visits","quantile",0.0043,NA
+"44",2025-10-18,"wk inc covid prop ed visits","quantile",0.0044,NA
 "45",2025-10-18,"wk inc covid prop ed visits","quantile",0.004,NA
 "46",2025-10-18,"wk inc covid prop ed visits","quantile",0.0039,NA
 "47",2025-10-18,"wk inc covid prop ed visits","quantile",0.0042,NA
@@ -10487,7 +10487,7 @@
 "40",2025-10-18,"wk inc covid prop ed visits","sample",0.0027,NA
 "41",2025-10-18,"wk inc covid prop ed visits","sample",0.0066,NA
 "42",2025-10-18,"wk inc covid prop ed visits","sample",0.0031,NA
-"44",2025-10-18,"wk inc covid prop ed visits","sample",0.0043,NA
+"44",2025-10-18,"wk inc covid prop ed visits","sample",0.0044,NA
 "45",2025-10-18,"wk inc covid prop ed visits","sample",0.004,NA
 "46",2025-10-18,"wk inc covid prop ed visits","sample",0.0039,NA
 "47",2025-10-18,"wk inc covid prop ed visits","sample",0.0042,NA
@@ -11339,7 +11339,7 @@
 "54",2025-11-15,"wk inc covid prop ed visits","sample",0.0062,NA
 "55",2025-11-15,"wk inc covid prop ed visits","sample",0.0032,NA
 "56",2025-11-15,"wk inc covid prop ed visits","sample",0.0021,NA
-"US",2025-11-22,"wk inc covid hosp","quantile",3483,NA
+"US",2025-11-22,"wk inc covid hosp","quantile",3482,NA
 "01",2025-11-22,"wk inc covid hosp","quantile",60,NA
 "02",2025-11-22,"wk inc covid hosp","quantile",5,NA
 "04",2025-11-22,"wk inc covid hosp","quantile",93,NA
@@ -11375,7 +11375,7 @@
 "36",2025-11-22,"wk inc covid hosp","quantile",242,NA
 "37",2025-11-22,"wk inc covid hosp","quantile",109,NA
 "38",2025-11-22,"wk inc covid hosp","quantile",3,NA
-"39",2025-11-22,"wk inc covid hosp","quantile",188,NA
+"39",2025-11-22,"wk inc covid hosp","quantile",187,NA
 "40",2025-11-22,"wk inc covid hosp","quantile",47,NA
 "41",2025-11-22,"wk inc covid hosp","quantile",40,NA
 "42",2025-11-22,"wk inc covid hosp","quantile",275,NA
@@ -11444,7 +11444,7 @@
 "54",2025-11-22,"wk inc covid prop ed visits","quantile",0.0072,NA
 "55",2025-11-22,"wk inc covid prop ed visits","quantile",0.0034,NA
 "56",2025-11-22,"wk inc covid prop ed visits","quantile",0.0055,NA
-"US",2025-11-22,"wk inc covid hosp","sample",3483,NA
+"US",2025-11-22,"wk inc covid hosp","sample",3482,NA
 "01",2025-11-22,"wk inc covid hosp","sample",60,NA
 "02",2025-11-22,"wk inc covid hosp","sample",5,NA
 "04",2025-11-22,"wk inc covid hosp","sample",93,NA
@@ -11480,7 +11480,7 @@
 "36",2025-11-22,"wk inc covid hosp","sample",242,NA
 "37",2025-11-22,"wk inc covid hosp","sample",109,NA
 "38",2025-11-22,"wk inc covid hosp","sample",3,NA
-"39",2025-11-22,"wk inc covid hosp","sample",188,NA
+"39",2025-11-22,"wk inc covid hosp","sample",187,NA
 "40",2025-11-22,"wk inc covid hosp","sample",47,NA
 "41",2025-11-22,"wk inc covid hosp","sample",40,NA
 "42",2025-11-22,"wk inc covid hosp","sample",275,NA
@@ -11969,7 +11969,7 @@
 "54",2025-12-06,"wk inc covid prop ed visits","sample",0.0104,NA
 "55",2025-12-06,"wk inc covid prop ed visits","sample",0.0048,NA
 "56",2025-12-06,"wk inc covid prop ed visits","sample",0.0069,NA
-"US",2025-12-13,"wk inc covid hosp","quantile",4708,NA
+"US",2025-12-13,"wk inc covid hosp","quantile",4707,NA
 "01",2025-12-13,"wk inc covid hosp","quantile",74,NA
 "02",2025-12-13,"wk inc covid hosp","quantile",9,NA
 "04",2025-12-13,"wk inc covid hosp","quantile",72,NA
@@ -12005,7 +12005,7 @@
 "36",2025-12-13,"wk inc covid hosp","quantile",339,NA
 "37",2025-12-13,"wk inc covid hosp","quantile",94,NA
 "38",2025-12-13,"wk inc covid hosp","quantile",16,NA
-"39",2025-12-13,"wk inc covid hosp","quantile",356,NA
+"39",2025-12-13,"wk inc covid hosp","quantile",355,NA
 "40",2025-12-13,"wk inc covid hosp","quantile",64,NA
 "41",2025-12-13,"wk inc covid hosp","quantile",26,NA
 "42",2025-12-13,"wk inc covid hosp","quantile",419,NA
@@ -12037,7 +12037,7 @@
 "15",2025-12-13,"wk inc covid prop ed visits","quantile",0.0012,NA
 "16",2025-12-13,"wk inc covid prop ed visits","quantile",0.0053,NA
 "17",2025-12-13,"wk inc covid prop ed visits","quantile",0.0091,NA
-"18",2025-12-13,"wk inc covid prop ed visits","quantile",0.0101,NA
+"18",2025-12-13,"wk inc covid prop ed visits","quantile",0.01,NA
 "19",2025-12-13,"wk inc covid prop ed visits","quantile",0.0064,NA
 "20",2025-12-13,"wk inc covid prop ed visits","quantile",0.0062,NA
 "21",2025-12-13,"wk inc covid prop ed visits","quantile",0.0084,NA
@@ -12074,7 +12074,7 @@
 "54",2025-12-13,"wk inc covid prop ed visits","quantile",0.0099,NA
 "55",2025-12-13,"wk inc covid prop ed visits","quantile",0.0066,NA
 "56",2025-12-13,"wk inc covid prop ed visits","quantile",0.0064,NA
-"US",2025-12-13,"wk inc covid hosp","sample",4708,NA
+"US",2025-12-13,"wk inc covid hosp","sample",4707,NA
 "01",2025-12-13,"wk inc covid hosp","sample",74,NA
 "02",2025-12-13,"wk inc covid hosp","sample",9,NA
 "04",2025-12-13,"wk inc covid hosp","sample",72,NA
@@ -12110,7 +12110,7 @@
 "36",2025-12-13,"wk inc covid hosp","sample",339,NA
 "37",2025-12-13,"wk inc covid hosp","sample",94,NA
 "38",2025-12-13,"wk inc covid hosp","sample",16,NA
-"39",2025-12-13,"wk inc covid hosp","sample",356,NA
+"39",2025-12-13,"wk inc covid hosp","sample",355,NA
 "40",2025-12-13,"wk inc covid hosp","sample",64,NA
 "41",2025-12-13,"wk inc covid hosp","sample",26,NA
 "42",2025-12-13,"wk inc covid hosp","sample",419,NA
@@ -12142,7 +12142,7 @@
 "15",2025-12-13,"wk inc covid prop ed visits","sample",0.0012,NA
 "16",2025-12-13,"wk inc covid prop ed visits","sample",0.0053,NA
 "17",2025-12-13,"wk inc covid prop ed visits","sample",0.0091,NA
-"18",2025-12-13,"wk inc covid prop ed visits","sample",0.0101,NA
+"18",2025-12-13,"wk inc covid prop ed visits","sample",0.01,NA
 "19",2025-12-13,"wk inc covid prop ed visits","sample",0.0064,NA
 "20",2025-12-13,"wk inc covid prop ed visits","sample",0.0062,NA
 "21",2025-12-13,"wk inc covid prop ed visits","sample",0.0084,NA
@@ -12179,7 +12179,7 @@
 "54",2025-12-13,"wk inc covid prop ed visits","sample",0.0099,NA
 "55",2025-12-13,"wk inc covid prop ed visits","sample",0.0066,NA
 "56",2025-12-13,"wk inc covid prop ed visits","sample",0.0064,NA
-"US",2025-12-20,"wk inc covid hosp","quantile",5886,NA
+"US",2025-12-20,"wk inc covid hosp","quantile",5885,NA
 "01",2025-12-20,"wk inc covid hosp","quantile",92,NA
 "02",2025-12-20,"wk inc covid hosp","quantile",4,NA
 "04",2025-12-20,"wk inc covid hosp","quantile",82,NA
@@ -12215,7 +12215,7 @@
 "36",2025-12-20,"wk inc covid hosp","quantile",372,NA
 "37",2025-12-20,"wk inc covid hosp","quantile",140,NA
 "38",2025-12-20,"wk inc covid hosp","quantile",19,NA
-"39",2025-12-20,"wk inc covid hosp","quantile",447,NA
+"39",2025-12-20,"wk inc covid hosp","quantile",446,NA
 "40",2025-12-20,"wk inc covid hosp","quantile",90,NA
 "41",2025-12-20,"wk inc covid hosp","quantile",27,NA
 "42",2025-12-20,"wk inc covid hosp","quantile",493,NA
@@ -12284,7 +12284,7 @@
 "54",2025-12-20,"wk inc covid prop ed visits","quantile",0.0157,NA
 "55",2025-12-20,"wk inc covid prop ed visits","quantile",0.009,NA
 "56",2025-12-20,"wk inc covid prop ed visits","quantile",0.0062,NA
-"US",2025-12-20,"wk inc covid hosp","sample",5886,NA
+"US",2025-12-20,"wk inc covid hosp","sample",5885,NA
 "01",2025-12-20,"wk inc covid hosp","sample",92,NA
 "02",2025-12-20,"wk inc covid hosp","sample",4,NA
 "04",2025-12-20,"wk inc covid hosp","sample",82,NA
@@ -12320,7 +12320,7 @@
 "36",2025-12-20,"wk inc covid hosp","sample",372,NA
 "37",2025-12-20,"wk inc covid hosp","sample",140,NA
 "38",2025-12-20,"wk inc covid hosp","sample",19,NA
-"39",2025-12-20,"wk inc covid hosp","sample",447,NA
+"39",2025-12-20,"wk inc covid hosp","sample",446,NA
 "40",2025-12-20,"wk inc covid hosp","sample",90,NA
 "41",2025-12-20,"wk inc covid hosp","sample",27,NA
 "42",2025-12-20,"wk inc covid hosp","sample",493,NA
@@ -12389,7 +12389,7 @@
 "54",2025-12-20,"wk inc covid prop ed visits","sample",0.0157,NA
 "55",2025-12-20,"wk inc covid prop ed visits","sample",0.009,NA
 "56",2025-12-20,"wk inc covid prop ed visits","sample",0.0062,NA
-"US",2025-12-27,"wk inc covid hosp","quantile",7850,NA
+"US",2025-12-27,"wk inc covid hosp","quantile",7846,NA
 "01",2025-12-27,"wk inc covid hosp","quantile",107,NA
 "02",2025-12-27,"wk inc covid hosp","quantile",8,NA
 "04",2025-12-27,"wk inc covid hosp","quantile",96,NA
@@ -12425,7 +12425,7 @@
 "36",2025-12-27,"wk inc covid hosp","quantile",438,NA
 "37",2025-12-27,"wk inc covid hosp","quantile",191,NA
 "38",2025-12-27,"wk inc covid hosp","quantile",43,NA
-"39",2025-12-27,"wk inc covid hosp","quantile",662,NA
+"39",2025-12-27,"wk inc covid hosp","quantile",658,NA
 "40",2025-12-27,"wk inc covid hosp","quantile",133,NA
 "41",2025-12-27,"wk inc covid hosp","quantile",24,NA
 "42",2025-12-27,"wk inc covid hosp","quantile",676,NA
@@ -12494,7 +12494,7 @@
 "54",2025-12-27,"wk inc covid prop ed visits","quantile",0.0255,NA
 "55",2025-12-27,"wk inc covid prop ed visits","quantile",0.0139,NA
 "56",2025-12-27,"wk inc covid prop ed visits","quantile",0.0101,NA
-"US",2025-12-27,"wk inc covid hosp","sample",7850,NA
+"US",2025-12-27,"wk inc covid hosp","sample",7846,NA
 "01",2025-12-27,"wk inc covid hosp","sample",107,NA
 "02",2025-12-27,"wk inc covid hosp","sample",8,NA
 "04",2025-12-27,"wk inc covid hosp","sample",96,NA
@@ -12530,7 +12530,7 @@
 "36",2025-12-27,"wk inc covid hosp","sample",438,NA
 "37",2025-12-27,"wk inc covid hosp","sample",191,NA
 "38",2025-12-27,"wk inc covid hosp","sample",43,NA
-"39",2025-12-27,"wk inc covid hosp","sample",662,NA
+"39",2025-12-27,"wk inc covid hosp","sample",658,NA
 "40",2025-12-27,"wk inc covid hosp","sample",133,NA
 "41",2025-12-27,"wk inc covid hosp","sample",24,NA
 "42",2025-12-27,"wk inc covid hosp","sample",676,NA
@@ -12599,7 +12599,7 @@
 "54",2025-12-27,"wk inc covid prop ed visits","sample",0.0255,NA
 "55",2025-12-27,"wk inc covid prop ed visits","sample",0.0139,NA
 "56",2025-12-27,"wk inc covid prop ed visits","sample",0.0101,NA
-"US",2026-01-03,"wk inc covid hosp","quantile",9750,NA
+"US",2026-01-03,"wk inc covid hosp","quantile",9747,NA
 "01",2026-01-03,"wk inc covid hosp","quantile",145,NA
 "02",2026-01-03,"wk inc covid hosp","quantile",9,NA
 "04",2026-01-03,"wk inc covid hosp","quantile",82,NA
@@ -12635,7 +12635,7 @@
 "36",2026-01-03,"wk inc covid hosp","quantile",515,NA
 "37",2026-01-03,"wk inc covid hosp","quantile",226,NA
 "38",2026-01-03,"wk inc covid hosp","quantile",63,NA
-"39",2026-01-03,"wk inc covid hosp","quantile",857,NA
+"39",2026-01-03,"wk inc covid hosp","quantile",854,NA
 "40",2026-01-03,"wk inc covid hosp","quantile",158,NA
 "41",2026-01-03,"wk inc covid hosp","quantile",30,NA
 "42",2026-01-03,"wk inc covid hosp","quantile",922,NA
@@ -12658,7 +12658,7 @@
 "04",2026-01-03,"wk inc covid prop ed visits","quantile",0.0052,NA
 "05",2026-01-03,"wk inc covid prop ed visits","quantile",0.01,NA
 "06",2026-01-03,"wk inc covid prop ed visits","quantile",0.0018,NA
-"08",2026-01-03,"wk inc covid prop ed visits","quantile",0.0097,NA
+"08",2026-01-03,"wk inc covid prop ed visits","quantile",0.0096,NA
 "09",2026-01-03,"wk inc covid prop ed visits","quantile",0.0132,NA
 "10",2026-01-03,"wk inc covid prop ed visits","quantile",0.0112,NA
 "11",2026-01-03,"wk inc covid prop ed visits","quantile",0.0043,NA
@@ -12704,7 +12704,7 @@
 "54",2026-01-03,"wk inc covid prop ed visits","quantile",0.0296,NA
 "55",2026-01-03,"wk inc covid prop ed visits","quantile",0.0166,NA
 "56",2026-01-03,"wk inc covid prop ed visits","quantile",0.0091,NA
-"US",2026-01-03,"wk inc covid hosp","sample",9750,NA
+"US",2026-01-03,"wk inc covid hosp","sample",9747,NA
 "01",2026-01-03,"wk inc covid hosp","sample",145,NA
 "02",2026-01-03,"wk inc covid hosp","sample",9,NA
 "04",2026-01-03,"wk inc covid hosp","sample",82,NA
@@ -12740,7 +12740,7 @@
 "36",2026-01-03,"wk inc covid hosp","sample",515,NA
 "37",2026-01-03,"wk inc covid hosp","sample",226,NA
 "38",2026-01-03,"wk inc covid hosp","sample",63,NA
-"39",2026-01-03,"wk inc covid hosp","sample",857,NA
+"39",2026-01-03,"wk inc covid hosp","sample",854,NA
 "40",2026-01-03,"wk inc covid hosp","sample",158,NA
 "41",2026-01-03,"wk inc covid hosp","sample",30,NA
 "42",2026-01-03,"wk inc covid hosp","sample",922,NA
@@ -12763,7 +12763,7 @@
 "04",2026-01-03,"wk inc covid prop ed visits","sample",0.0052,NA
 "05",2026-01-03,"wk inc covid prop ed visits","sample",0.01,NA
 "06",2026-01-03,"wk inc covid prop ed visits","sample",0.0018,NA
-"08",2026-01-03,"wk inc covid prop ed visits","sample",0.0097,NA
+"08",2026-01-03,"wk inc covid prop ed visits","sample",0.0096,NA
 "09",2026-01-03,"wk inc covid prop ed visits","sample",0.0132,NA
 "10",2026-01-03,"wk inc covid prop ed visits","sample",0.0112,NA
 "11",2026-01-03,"wk inc covid prop ed visits","sample",0.0043,NA
@@ -13087,7 +13087,7 @@
 "15",2026-01-17,"wk inc covid prop ed visits","quantile",0.0021,NA
 "16",2026-01-17,"wk inc covid prop ed visits","quantile",0.0041,NA
 "17",2026-01-17,"wk inc covid prop ed visits","quantile",0.0158,NA
-"18",2026-01-17,"wk inc covid prop ed visits","quantile",0.0141,NA
+"18",2026-01-17,"wk inc covid prop ed visits","quantile",0.014,NA
 "19",2026-01-17,"wk inc covid prop ed visits","quantile",0.0158,NA
 "20",2026-01-17,"wk inc covid prop ed visits","quantile",0.0101,NA
 "21",2026-01-17,"wk inc covid prop ed visits","quantile",0.0115,NA
@@ -13192,7 +13192,7 @@
 "15",2026-01-17,"wk inc covid prop ed visits","sample",0.0021,NA
 "16",2026-01-17,"wk inc covid prop ed visits","sample",0.0041,NA
 "17",2026-01-17,"wk inc covid prop ed visits","sample",0.0158,NA
-"18",2026-01-17,"wk inc covid prop ed visits","sample",0.0141,NA
+"18",2026-01-17,"wk inc covid prop ed visits","sample",0.014,NA
 "19",2026-01-17,"wk inc covid prop ed visits","sample",0.0158,NA
 "20",2026-01-17,"wk inc covid prop ed visits","sample",0.0101,NA
 "21",2026-01-17,"wk inc covid prop ed visits","sample",0.0115,NA
@@ -13229,7 +13229,7 @@
 "54",2026-01-17,"wk inc covid prop ed visits","sample",0.0178,NA
 "55",2026-01-17,"wk inc covid prop ed visits","sample",0.0144,NA
 "56",2026-01-17,"wk inc covid prop ed visits","sample",0.0095,NA
-"US",2026-01-24,"wk inc covid hosp","quantile",6959,NA
+"US",2026-01-24,"wk inc covid hosp","quantile",6956,NA
 "01",2026-01-24,"wk inc covid hosp","quantile",105,NA
 "02",2026-01-24,"wk inc covid hosp","quantile",3,NA
 "04",2026-01-24,"wk inc covid hosp","quantile",56,NA
@@ -13265,7 +13265,7 @@
 "36",2026-01-24,"wk inc covid hosp","quantile",328,NA
 "37",2026-01-24,"wk inc covid hosp","quantile",170,NA
 "38",2026-01-24,"wk inc covid hosp","quantile",54,NA
-"39",2026-01-24,"wk inc covid hosp","quantile",525,NA
+"39",2026-01-24,"wk inc covid hosp","quantile",522,NA
 "40",2026-01-24,"wk inc covid hosp","quantile",141,NA
 "41",2026-01-24,"wk inc covid hosp","quantile",21,NA
 "42",2026-01-24,"wk inc covid hosp","quantile",734,NA
@@ -13295,7 +13295,7 @@
 "12",2026-01-24,"wk inc covid prop ed visits","quantile",0.0029,NA
 "13",2026-01-24,"wk inc covid prop ed visits","quantile",0.0041,NA
 "15",2026-01-24,"wk inc covid prop ed visits","quantile",0.0014,NA
-"16",2026-01-24,"wk inc covid prop ed visits","quantile",0.0062,NA
+"16",2026-01-24,"wk inc covid prop ed visits","quantile",0.0063,NA
 "17",2026-01-24,"wk inc covid prop ed visits","quantile",0.0152,NA
 "18",2026-01-24,"wk inc covid prop ed visits","quantile",0.0126,NA
 "19",2026-01-24,"wk inc covid prop ed visits","quantile",0.0162,NA
@@ -13334,7 +13334,7 @@
 "54",2026-01-24,"wk inc covid prop ed visits","quantile",0.0199,NA
 "55",2026-01-24,"wk inc covid prop ed visits","quantile",0.0154,NA
 "56",2026-01-24,"wk inc covid prop ed visits","quantile",0.0084,NA
-"US",2026-01-24,"wk inc covid hosp","sample",6959,NA
+"US",2026-01-24,"wk inc covid hosp","sample",6956,NA
 "01",2026-01-24,"wk inc covid hosp","sample",105,NA
 "02",2026-01-24,"wk inc covid hosp","sample",3,NA
 "04",2026-01-24,"wk inc covid hosp","sample",56,NA
@@ -13370,7 +13370,7 @@
 "36",2026-01-24,"wk inc covid hosp","sample",328,NA
 "37",2026-01-24,"wk inc covid hosp","sample",170,NA
 "38",2026-01-24,"wk inc covid hosp","sample",54,NA
-"39",2026-01-24,"wk inc covid hosp","sample",525,NA
+"39",2026-01-24,"wk inc covid hosp","sample",522,NA
 "40",2026-01-24,"wk inc covid hosp","sample",141,NA
 "41",2026-01-24,"wk inc covid hosp","sample",21,NA
 "42",2026-01-24,"wk inc covid hosp","sample",734,NA
@@ -13400,7 +13400,7 @@
 "12",2026-01-24,"wk inc covid prop ed visits","sample",0.0029,NA
 "13",2026-01-24,"wk inc covid prop ed visits","sample",0.0041,NA
 "15",2026-01-24,"wk inc covid prop ed visits","sample",0.0014,NA
-"16",2026-01-24,"wk inc covid prop ed visits","sample",0.0062,NA
+"16",2026-01-24,"wk inc covid prop ed visits","sample",0.0063,NA
 "17",2026-01-24,"wk inc covid prop ed visits","sample",0.0152,NA
 "18",2026-01-24,"wk inc covid prop ed visits","sample",0.0126,NA
 "19",2026-01-24,"wk inc covid prop ed visits","sample",0.0162,NA
@@ -13439,7 +13439,7 @@
 "54",2026-01-24,"wk inc covid prop ed visits","sample",0.0199,NA
 "55",2026-01-24,"wk inc covid prop ed visits","sample",0.0154,NA
 "56",2026-01-24,"wk inc covid prop ed visits","sample",0.0084,NA
-"US",2026-01-31,"wk inc covid hosp","quantile",6591,NA
+"US",2026-01-31,"wk inc covid hosp","quantile",6589,NA
 "01",2026-01-31,"wk inc covid hosp","quantile",110,NA
 "02",2026-01-31,"wk inc covid hosp","quantile",8,NA
 "04",2026-01-31,"wk inc covid hosp","quantile",49,NA
@@ -13475,7 +13475,7 @@
 "36",2026-01-31,"wk inc covid hosp","quantile",345,NA
 "37",2026-01-31,"wk inc covid hosp","quantile",168,NA
 "38",2026-01-31,"wk inc covid hosp","quantile",32,NA
-"39",2026-01-31,"wk inc covid hosp","quantile",481,NA
+"39",2026-01-31,"wk inc covid hosp","quantile",479,NA
 "40",2026-01-31,"wk inc covid hosp","quantile",155,NA
 "41",2026-01-31,"wk inc covid hosp","quantile",26,NA
 "42",2026-01-31,"wk inc covid hosp","quantile",694,NA
@@ -13544,7 +13544,7 @@
 "54",2026-01-31,"wk inc covid prop ed visits","quantile",0.0197,NA
 "55",2026-01-31,"wk inc covid prop ed visits","quantile",0.0142,NA
 "56",2026-01-31,"wk inc covid prop ed visits","quantile",0.0083,NA
-"US",2026-01-31,"wk inc covid hosp","sample",6591,NA
+"US",2026-01-31,"wk inc covid hosp","sample",6589,NA
 "01",2026-01-31,"wk inc covid hosp","sample",110,NA
 "02",2026-01-31,"wk inc covid hosp","sample",8,NA
 "04",2026-01-31,"wk inc covid hosp","sample",49,NA
@@ -13580,7 +13580,7 @@
 "36",2026-01-31,"wk inc covid hosp","sample",345,NA
 "37",2026-01-31,"wk inc covid hosp","sample",168,NA
 "38",2026-01-31,"wk inc covid hosp","sample",32,NA
-"39",2026-01-31,"wk inc covid hosp","sample",481,NA
+"39",2026-01-31,"wk inc covid hosp","sample",479,NA
 "40",2026-01-31,"wk inc covid hosp","sample",155,NA
 "41",2026-01-31,"wk inc covid hosp","sample",26,NA
 "42",2026-01-31,"wk inc covid hosp","sample",694,NA
@@ -13649,7 +13649,7 @@
 "54",2026-01-31,"wk inc covid prop ed visits","sample",0.0197,NA
 "55",2026-01-31,"wk inc covid prop ed visits","sample",0.0142,NA
 "56",2026-01-31,"wk inc covid prop ed visits","sample",0.0083,NA
-"US",2026-02-07,"wk inc covid hosp","quantile",6398,NA
+"US",2026-02-07,"wk inc covid hosp","quantile",6396,NA
 "01",2026-02-07,"wk inc covid hosp","quantile",111,NA
 "02",2026-02-07,"wk inc covid hosp","quantile",4,NA
 "04",2026-02-07,"wk inc covid hosp","quantile",75,NA
@@ -13685,7 +13685,7 @@
 "36",2026-02-07,"wk inc covid hosp","quantile",337,NA
 "37",2026-02-07,"wk inc covid hosp","quantile",154,NA
 "38",2026-02-07,"wk inc covid hosp","quantile",30,NA
-"39",2026-02-07,"wk inc covid hosp","quantile",439,NA
+"39",2026-02-07,"wk inc covid hosp","quantile",437,NA
 "40",2026-02-07,"wk inc covid hosp","quantile",186,NA
 "41",2026-02-07,"wk inc covid hosp","quantile",17,NA
 "42",2026-02-07,"wk inc covid hosp","quantile",612,NA
@@ -13754,7 +13754,7 @@
 "54",2026-02-07,"wk inc covid prop ed visits","quantile",0.0132,NA
 "55",2026-02-07,"wk inc covid prop ed visits","quantile",0.0125,NA
 "56",2026-02-07,"wk inc covid prop ed visits","quantile",0.0108,NA
-"US",2026-02-07,"wk inc covid hosp","sample",6398,NA
+"US",2026-02-07,"wk inc covid hosp","sample",6396,NA
 "01",2026-02-07,"wk inc covid hosp","sample",111,NA
 "02",2026-02-07,"wk inc covid hosp","sample",4,NA
 "04",2026-02-07,"wk inc covid hosp","sample",75,NA
@@ -13790,7 +13790,7 @@
 "36",2026-02-07,"wk inc covid hosp","sample",337,NA
 "37",2026-02-07,"wk inc covid hosp","sample",154,NA
 "38",2026-02-07,"wk inc covid hosp","sample",30,NA
-"39",2026-02-07,"wk inc covid hosp","sample",439,NA
+"39",2026-02-07,"wk inc covid hosp","sample",437,NA
 "40",2026-02-07,"wk inc covid hosp","sample",186,NA
 "41",2026-02-07,"wk inc covid hosp","sample",17,NA
 "42",2026-02-07,"wk inc covid hosp","sample",612,NA
@@ -13859,7 +13859,7 @@
 "54",2026-02-07,"wk inc covid prop ed visits","sample",0.0132,NA
 "55",2026-02-07,"wk inc covid prop ed visits","sample",0.0125,NA
 "56",2026-02-07,"wk inc covid prop ed visits","sample",0.0108,NA
-"US",2026-02-14,"wk inc covid hosp","quantile",6483,NA
+"US",2026-02-14,"wk inc covid hosp","quantile",6482,NA
 "01",2026-02-14,"wk inc covid hosp","quantile",134,NA
 "02",2026-02-14,"wk inc covid hosp","quantile",5,NA
 "04",2026-02-14,"wk inc covid hosp","quantile",65,NA
@@ -13895,7 +13895,7 @@
 "36",2026-02-14,"wk inc covid hosp","quantile",327,NA
 "37",2026-02-14,"wk inc covid hosp","quantile",171,NA
 "38",2026-02-14,"wk inc covid hosp","quantile",41,NA
-"39",2026-02-14,"wk inc covid hosp","quantile",387,NA
+"39",2026-02-14,"wk inc covid hosp","quantile",386,NA
 "40",2026-02-14,"wk inc covid hosp","quantile",187,NA
 "41",2026-02-14,"wk inc covid hosp","quantile",29,NA
 "42",2026-02-14,"wk inc covid hosp","quantile",524,NA
@@ -13964,7 +13964,7 @@
 "54",2026-02-14,"wk inc covid prop ed visits","quantile",0.0114,NA
 "55",2026-02-14,"wk inc covid prop ed visits","quantile",0.0117,NA
 "56",2026-02-14,"wk inc covid prop ed visits","quantile",0.0111,NA
-"US",2026-02-14,"wk inc covid hosp","sample",6483,NA
+"US",2026-02-14,"wk inc covid hosp","sample",6482,NA
 "01",2026-02-14,"wk inc covid hosp","sample",134,NA
 "02",2026-02-14,"wk inc covid hosp","sample",5,NA
 "04",2026-02-14,"wk inc covid hosp","sample",65,NA
@@ -14000,7 +14000,7 @@
 "36",2026-02-14,"wk inc covid hosp","sample",327,NA
 "37",2026-02-14,"wk inc covid hosp","sample",171,NA
 "38",2026-02-14,"wk inc covid hosp","sample",41,NA
-"39",2026-02-14,"wk inc covid hosp","sample",387,NA
+"39",2026-02-14,"wk inc covid hosp","sample",386,NA
 "40",2026-02-14,"wk inc covid hosp","sample",187,NA
 "41",2026-02-14,"wk inc covid hosp","sample",29,NA
 "42",2026-02-14,"wk inc covid hosp","sample",524,NA
@@ -14279,7 +14279,7 @@
 "54",2026-02-21,"wk inc covid prop ed visits","sample",0.0108,NA
 "55",2026-02-21,"wk inc covid prop ed visits","sample",0.0114,NA
 "56",2026-02-21,"wk inc covid prop ed visits","sample",0.0092,NA
-"US",2026-02-28,"wk inc covid hosp","quantile",5700,NA
+"US",2026-02-28,"wk inc covid hosp","quantile",5699,NA
 "01",2026-02-28,"wk inc covid hosp","quantile",108,NA
 "02",2026-02-28,"wk inc covid hosp","quantile",8,NA
 "04",2026-02-28,"wk inc covid hosp","quantile",72,NA
@@ -14315,7 +14315,7 @@
 "36",2026-02-28,"wk inc covid hosp","quantile",401,NA
 "37",2026-02-28,"wk inc covid hosp","quantile",200,NA
 "38",2026-02-28,"wk inc covid hosp","quantile",24,NA
-"39",2026-02-28,"wk inc covid hosp","quantile",312,NA
+"39",2026-02-28,"wk inc covid hosp","quantile",311,NA
 "40",2026-02-28,"wk inc covid hosp","quantile",142,NA
 "41",2026-02-28,"wk inc covid hosp","quantile",8,NA
 "42",2026-02-28,"wk inc covid hosp","quantile",501,NA
@@ -14384,7 +14384,7 @@
 "54",2026-02-28,"wk inc covid prop ed visits","quantile",0.0085,NA
 "55",2026-02-28,"wk inc covid prop ed visits","quantile",0.0085,NA
 "56",2026-02-28,"wk inc covid prop ed visits","quantile",0.011,NA
-"US",2026-02-28,"wk inc covid hosp","sample",5700,NA
+"US",2026-02-28,"wk inc covid hosp","sample",5699,NA
 "01",2026-02-28,"wk inc covid hosp","sample",108,NA
 "02",2026-02-28,"wk inc covid hosp","sample",8,NA
 "04",2026-02-28,"wk inc covid hosp","sample",72,NA
@@ -14420,7 +14420,7 @@
 "36",2026-02-28,"wk inc covid hosp","sample",401,NA
 "37",2026-02-28,"wk inc covid hosp","sample",200,NA
 "38",2026-02-28,"wk inc covid hosp","sample",24,NA
-"39",2026-02-28,"wk inc covid hosp","sample",312,NA
+"39",2026-02-28,"wk inc covid hosp","sample",311,NA
 "40",2026-02-28,"wk inc covid hosp","sample",142,NA
 "41",2026-02-28,"wk inc covid hosp","sample",8,NA
 "42",2026-02-28,"wk inc covid hosp","sample",501,NA
@@ -14489,7 +14489,7 @@
 "54",2026-02-28,"wk inc covid prop ed visits","sample",0.0085,NA
 "55",2026-02-28,"wk inc covid prop ed visits","sample",0.0085,NA
 "56",2026-02-28,"wk inc covid prop ed visits","sample",0.011,NA
-"US",2026-03-07,"wk inc covid hosp","quantile",4997,NA
+"US",2026-03-07,"wk inc covid hosp","quantile",4995,NA
 "01",2026-03-07,"wk inc covid hosp","quantile",103,NA
 "02",2026-03-07,"wk inc covid hosp","quantile",6,NA
 "04",2026-03-07,"wk inc covid hosp","quantile",57,NA
@@ -14525,7 +14525,7 @@
 "36",2026-03-07,"wk inc covid hosp","quantile",325,NA
 "37",2026-03-07,"wk inc covid hosp","quantile",232,NA
 "38",2026-03-07,"wk inc covid hosp","quantile",32,NA
-"39",2026-03-07,"wk inc covid hosp","quantile",303,NA
+"39",2026-03-07,"wk inc covid hosp","quantile",301,NA
 "40",2026-03-07,"wk inc covid hosp","quantile",113,NA
 "41",2026-03-07,"wk inc covid hosp","quantile",17,NA
 "42",2026-03-07,"wk inc covid hosp","quantile",406,NA
@@ -14594,7 +14594,7 @@
 "54",2026-03-07,"wk inc covid prop ed visits","quantile",0.0097,NA
 "55",2026-03-07,"wk inc covid prop ed visits","quantile",0.0063,NA
 "56",2026-03-07,"wk inc covid prop ed visits","quantile",0.0064,NA
-"US",2026-03-07,"wk inc covid hosp","sample",4997,NA
+"US",2026-03-07,"wk inc covid hosp","sample",4995,NA
 "01",2026-03-07,"wk inc covid hosp","sample",103,NA
 "02",2026-03-07,"wk inc covid hosp","sample",6,NA
 "04",2026-03-07,"wk inc covid hosp","sample",57,NA
@@ -14630,7 +14630,7 @@
 "36",2026-03-07,"wk inc covid hosp","sample",325,NA
 "37",2026-03-07,"wk inc covid hosp","sample",232,NA
 "38",2026-03-07,"wk inc covid hosp","sample",32,NA
-"39",2026-03-07,"wk inc covid hosp","sample",303,NA
+"39",2026-03-07,"wk inc covid hosp","sample",301,NA
 "40",2026-03-07,"wk inc covid hosp","sample",113,NA
 "41",2026-03-07,"wk inc covid hosp","sample",17,NA
 "42",2026-03-07,"wk inc covid hosp","sample",406,NA
@@ -14699,7 +14699,7 @@
 "54",2026-03-07,"wk inc covid prop ed visits","sample",0.0097,NA
 "55",2026-03-07,"wk inc covid prop ed visits","sample",0.0063,NA
 "56",2026-03-07,"wk inc covid prop ed visits","sample",0.0064,NA
-"US",2026-03-14,"wk inc covid hosp","quantile",4323,NA
+"US",2026-03-14,"wk inc covid hosp","quantile",4322,NA
 "01",2026-03-14,"wk inc covid hosp","quantile",81,NA
 "02",2026-03-14,"wk inc covid hosp","quantile",2,NA
 "04",2026-03-14,"wk inc covid hosp","quantile",56,NA
@@ -14735,7 +14735,7 @@
 "36",2026-03-14,"wk inc covid hosp","quantile",303,NA
 "37",2026-03-14,"wk inc covid hosp","quantile",191,NA
 "38",2026-03-14,"wk inc covid hosp","quantile",17,NA
-"39",2026-03-14,"wk inc covid hosp","quantile",218,NA
+"39",2026-03-14,"wk inc covid hosp","quantile",217,NA
 "40",2026-03-14,"wk inc covid hosp","quantile",77,NA
 "41",2026-03-14,"wk inc covid hosp","quantile",18,NA
 "42",2026-03-14,"wk inc covid hosp","quantile",384,NA
@@ -14804,7 +14804,7 @@
 "54",2026-03-14,"wk inc covid prop ed visits","quantile",0.0071,NA
 "55",2026-03-14,"wk inc covid prop ed visits","quantile",0.0048,NA
 "56",2026-03-14,"wk inc covid prop ed visits","quantile",0.0075,NA
-"US",2026-03-14,"wk inc covid hosp","sample",4323,NA
+"US",2026-03-14,"wk inc covid hosp","sample",4322,NA
 "01",2026-03-14,"wk inc covid hosp","sample",81,NA
 "02",2026-03-14,"wk inc covid hosp","sample",2,NA
 "04",2026-03-14,"wk inc covid hosp","sample",56,NA
@@ -14840,7 +14840,7 @@
 "36",2026-03-14,"wk inc covid hosp","sample",303,NA
 "37",2026-03-14,"wk inc covid hosp","sample",191,NA
 "38",2026-03-14,"wk inc covid hosp","sample",17,NA
-"39",2026-03-14,"wk inc covid hosp","sample",218,NA
+"39",2026-03-14,"wk inc covid hosp","sample",217,NA
 "40",2026-03-14,"wk inc covid hosp","sample",77,NA
 "41",2026-03-14,"wk inc covid hosp","sample",18,NA
 "42",2026-03-14,"wk inc covid hosp","sample",384,NA
@@ -14909,7 +14909,7 @@
 "54",2026-03-14,"wk inc covid prop ed visits","sample",0.0071,NA
 "55",2026-03-14,"wk inc covid prop ed visits","sample",0.0048,NA
 "56",2026-03-14,"wk inc covid prop ed visits","sample",0.0075,NA
-"US",2026-03-21,"wk inc covid hosp","quantile",3970,NA
+"US",2026-03-21,"wk inc covid hosp","quantile",3969,NA
 "01",2026-03-21,"wk inc covid hosp","quantile",71,NA
 "02",2026-03-21,"wk inc covid hosp","quantile",11,NA
 "04",2026-03-21,"wk inc covid hosp","quantile",37,NA
@@ -14945,7 +14945,7 @@
 "36",2026-03-21,"wk inc covid hosp","quantile",301,NA
 "37",2026-03-21,"wk inc covid hosp","quantile",199,NA
 "38",2026-03-21,"wk inc covid hosp","quantile",27,NA
-"39",2026-03-21,"wk inc covid hosp","quantile",157,NA
+"39",2026-03-21,"wk inc covid hosp","quantile",156,NA
 "40",2026-03-21,"wk inc covid hosp","quantile",79,NA
 "41",2026-03-21,"wk inc covid hosp","quantile",17,NA
 "42",2026-03-21,"wk inc covid hosp","quantile",446,NA
@@ -15014,7 +15014,7 @@
 "54",2026-03-21,"wk inc covid prop ed visits","quantile",0.0061,NA
 "55",2026-03-21,"wk inc covid prop ed visits","quantile",0.0032,NA
 "56",2026-03-21,"wk inc covid prop ed visits","quantile",0.0059,NA
-"US",2026-03-21,"wk inc covid hosp","sample",3970,NA
+"US",2026-03-21,"wk inc covid hosp","sample",3969,NA
 "01",2026-03-21,"wk inc covid hosp","sample",71,NA
 "02",2026-03-21,"wk inc covid hosp","sample",11,NA
 "04",2026-03-21,"wk inc covid hosp","sample",37,NA
@@ -15050,7 +15050,7 @@
 "36",2026-03-21,"wk inc covid hosp","sample",301,NA
 "37",2026-03-21,"wk inc covid hosp","sample",199,NA
 "38",2026-03-21,"wk inc covid hosp","sample",27,NA
-"39",2026-03-21,"wk inc covid hosp","sample",157,NA
+"39",2026-03-21,"wk inc covid hosp","sample",156,NA
 "40",2026-03-21,"wk inc covid hosp","sample",79,NA
 "41",2026-03-21,"wk inc covid hosp","sample",17,NA
 "42",2026-03-21,"wk inc covid hosp","sample",446,NA
@@ -19109,10 +19109,10 @@
 "54",2026-08-01,"wk inc covid prop ed visits","sample",7e-04,NA
 "55",2026-08-01,"wk inc covid prop ed visits","sample",7e-04,NA
 "56",2026-08-01,"wk inc covid prop ed visits","sample",0.0036,NA
-"US",2026-08-08,"wk inc covid hosp","quantile",2106,NA
+"US",2026-08-08,"wk inc covid hosp","quantile",2107,NA
 "01",2026-08-08,"wk inc covid hosp","quantile",67,NA
 "02",2026-08-08,"wk inc covid hosp","quantile",5,NA
-"04",2026-08-08,"wk inc covid hosp","quantile",54,NA
+"04",2026-08-08,"wk inc covid hosp","quantile",55,NA
 "05",2026-08-08,"wk inc covid hosp","quantile",13,NA
 "06",2026-08-08,"wk inc covid hosp","quantile",404,NA
 "08",2026-08-08,"wk inc covid hosp","quantile",13,NA
@@ -19214,10 +19214,10 @@
 "54",2026-08-08,"wk inc covid prop ed visits","quantile",7e-04,NA
 "55",2026-08-08,"wk inc covid prop ed visits","quantile",6e-04,NA
 "56",2026-08-08,"wk inc covid prop ed visits","quantile",0.0044,NA
-"US",2026-08-08,"wk inc covid hosp","sample",2106,NA
+"US",2026-08-08,"wk inc covid hosp","sample",2107,NA
 "01",2026-08-08,"wk inc covid hosp","sample",67,NA
 "02",2026-08-08,"wk inc covid hosp","sample",5,NA
-"04",2026-08-08,"wk inc covid hosp","sample",54,NA
+"04",2026-08-08,"wk inc covid hosp","sample",55,NA
 "05",2026-08-08,"wk inc covid hosp","sample",13,NA
 "06",2026-08-08,"wk inc covid hosp","sample",404,NA
 "08",2026-08-08,"wk inc covid hosp","sample",13,NA
@@ -19319,10 +19319,10 @@
 "54",2026-08-08,"wk inc covid prop ed visits","sample",7e-04,NA
 "55",2026-08-08,"wk inc covid prop ed visits","sample",6e-04,NA
 "56",2026-08-08,"wk inc covid prop ed visits","sample",0.0044,NA
-"US",2026-08-15,"wk inc covid hosp","quantile",2414,NA
+"US",2026-08-15,"wk inc covid hosp","quantile",2415,NA
 "01",2026-08-15,"wk inc covid hosp","quantile",68,NA
 "02",2026-08-15,"wk inc covid hosp","quantile",3,NA
-"04",2026-08-15,"wk inc covid hosp","quantile",41,NA
+"04",2026-08-15,"wk inc covid hosp","quantile",42,NA
 "05",2026-08-15,"wk inc covid hosp","quantile",15,NA
 "06",2026-08-15,"wk inc covid hosp","quantile",420,NA
 "08",2026-08-15,"wk inc covid hosp","quantile",18,NA
@@ -19424,10 +19424,10 @@
 "54",2026-08-15,"wk inc covid prop ed visits","quantile",0.0013,NA
 "55",2026-08-15,"wk inc covid prop ed visits","quantile",6e-04,NA
 "56",2026-08-15,"wk inc covid prop ed visits","quantile",0.0047,NA
-"US",2026-08-15,"wk inc covid hosp","sample",2414,NA
+"US",2026-08-15,"wk inc covid hosp","sample",2415,NA
 "01",2026-08-15,"wk inc covid hosp","sample",68,NA
 "02",2026-08-15,"wk inc covid hosp","sample",3,NA
-"04",2026-08-15,"wk inc covid hosp","sample",41,NA
+"04",2026-08-15,"wk inc covid hosp","sample",42,NA
 "05",2026-08-15,"wk inc covid hosp","sample",15,NA
 "06",2026-08-15,"wk inc covid hosp","sample",420,NA
 "08",2026-08-15,"wk inc covid hosp","sample",18,NA
@@ -19739,10 +19739,10 @@
 "54",2026-08-22,"wk inc covid prop ed visits","sample",0.0011,NA
 "55",2026-08-22,"wk inc covid prop ed visits","sample",8e-04,NA
 "56",2026-08-22,"wk inc covid prop ed visits","sample",0.0051,NA
-"US",2026-08-29,"wk inc covid hosp","quantile",3695,NA
+"US",2026-08-29,"wk inc covid hosp","quantile",3696,NA
 "01",2026-08-29,"wk inc covid hosp","quantile",83,NA
 "02",2026-08-29,"wk inc covid hosp","quantile",4,NA
-"04",2026-08-29,"wk inc covid hosp","quantile",95,NA
+"04",2026-08-29,"wk inc covid hosp","quantile",96,NA
 "05",2026-08-29,"wk inc covid hosp","quantile",18,NA
 "06",2026-08-29,"wk inc covid hosp","quantile",759,NA
 "08",2026-08-29,"wk inc covid hosp","quantile",22,NA
@@ -19844,10 +19844,10 @@
 "54",2026-08-29,"wk inc covid prop ed visits","quantile",0.0023,NA
 "55",2026-08-29,"wk inc covid prop ed visits","quantile",0.0012,NA
 "56",2026-08-29,"wk inc covid prop ed visits","quantile",0.0052,NA
-"US",2026-08-29,"wk inc covid hosp","sample",3695,NA
+"US",2026-08-29,"wk inc covid hosp","sample",3696,NA
 "01",2026-08-29,"wk inc covid hosp","sample",83,NA
 "02",2026-08-29,"wk inc covid hosp","sample",4,NA
-"04",2026-08-29,"wk inc covid hosp","sample",95,NA
+"04",2026-08-29,"wk inc covid hosp","sample",96,NA
 "05",2026-08-29,"wk inc covid hosp","sample",18,NA
 "06",2026-08-29,"wk inc covid hosp","sample",759,NA
 "08",2026-08-29,"wk inc covid hosp","sample",22,NA
@@ -20159,7 +20159,7 @@
 "54",2026-09-05,"wk inc covid prop ed visits","sample",0.0029,NA
 "55",2026-09-05,"wk inc covid prop ed visits","sample",0.0013,NA
 "56",2026-09-05,"wk inc covid prop ed visits","sample",0.0059,NA
-"US",2026-09-12,"wk inc covid hosp","quantile",4392,NA
+"US",2026-09-12,"wk inc covid hosp","quantile",4391,NA
 "01",2026-09-12,"wk inc covid hosp","quantile",106,NA
 "02",2026-09-12,"wk inc covid hosp","quantile",6,NA
 "04",2026-09-12,"wk inc covid hosp","quantile",94,NA
@@ -20195,7 +20195,7 @@
 "36",2026-09-12,"wk inc covid hosp","quantile",236,NA
 "37",2026-09-12,"wk inc covid hosp","quantile",195,NA
 "38",2026-09-12,"wk inc covid hosp","quantile",0,NA
-"39",2026-09-12,"wk inc covid hosp","quantile",73,NA
+"39",2026-09-12,"wk inc covid hosp","quantile",72,NA
 "40",2026-09-12,"wk inc covid hosp","quantile",31,NA
 "41",2026-09-12,"wk inc covid hosp","quantile",30,NA
 "42",2026-09-12,"wk inc covid hosp","quantile",135,NA
@@ -20264,7 +20264,7 @@
 "54",2026-09-12,"wk inc covid prop ed visits","quantile",0.0031,NA
 "55",2026-09-12,"wk inc covid prop ed visits","quantile",0.0016,NA
 "56",2026-09-12,"wk inc covid prop ed visits","quantile",0.005,NA
-"US",2026-09-12,"wk inc covid hosp","sample",4392,NA
+"US",2026-09-12,"wk inc covid hosp","sample",4391,NA
 "01",2026-09-12,"wk inc covid hosp","sample",106,NA
 "02",2026-09-12,"wk inc covid hosp","sample",6,NA
 "04",2026-09-12,"wk inc covid hosp","sample",94,NA
@@ -20300,7 +20300,7 @@
 "36",2026-09-12,"wk inc covid hosp","sample",236,NA
 "37",2026-09-12,"wk inc covid hosp","sample",195,NA
 "38",2026-09-12,"wk inc covid hosp","sample",0,NA
-"39",2026-09-12,"wk inc covid hosp","sample",73,NA
+"39",2026-09-12,"wk inc covid hosp","sample",72,NA
 "40",2026-09-12,"wk inc covid hosp","sample",31,NA
 "41",2026-09-12,"wk inc covid hosp","sample",30,NA
 "42",2026-09-12,"wk inc covid hosp","sample",135,NA
@@ -20789,7 +20789,7 @@
 "54",2026-09-26,"wk inc covid prop ed visits","sample",0.004,NA
 "55",2026-09-26,"wk inc covid prop ed visits","sample",0.0018,NA
 "56",2026-09-26,"wk inc covid prop ed visits","sample",0.0051,NA
-"US",2026-10-03,"wk inc covid hosp","quantile",4497,NA
+"US",2026-10-03,"wk inc covid hosp","quantile",4496,NA
 "01",2026-10-03,"wk inc covid hosp","quantile",80,NA
 "02",2026-10-03,"wk inc covid hosp","quantile",7,NA
 "04",2026-10-03,"wk inc covid hosp","quantile",75,NA
@@ -20825,7 +20825,7 @@
 "36",2026-10-03,"wk inc covid hosp","quantile",350,NA
 "37",2026-10-03,"wk inc covid hosp","quantile",198,NA
 "38",2026-10-03,"wk inc covid hosp","quantile",1,NA
-"39",2026-10-03,"wk inc covid hosp","quantile",97,NA
+"39",2026-10-03,"wk inc covid hosp","quantile",96,NA
 "40",2026-10-03,"wk inc covid hosp","quantile",23,NA
 "41",2026-10-03,"wk inc covid hosp","quantile",78,NA
 "42",2026-10-03,"wk inc covid hosp","quantile",144,NA
@@ -20843,7 +20843,7 @@
 "56",2026-10-03,"wk inc covid hosp","quantile",2,NA
 "72",2026-10-03,"wk inc covid hosp","quantile",106,NA
 "US",2026-10-03,"wk inc covid prop ed visits","quantile",0.005,NA
-"01",2026-10-03,"wk inc covid prop ed visits","quantile",0.0049,NA
+"01",2026-10-03,"wk inc covid prop ed visits","quantile",0.005,NA
 "02",2026-10-03,"wk inc covid prop ed visits","quantile",0.0036,NA
 "04",2026-10-03,"wk inc covid prop ed visits","quantile",0.0044,NA
 "05",2026-10-03,"wk inc covid prop ed visits","quantile",0.0045,NA
@@ -20894,7 +20894,7 @@
 "54",2026-10-03,"wk inc covid prop ed visits","quantile",0.0038,NA
 "55",2026-10-03,"wk inc covid prop ed visits","quantile",0.0024,NA
 "56",2026-10-03,"wk inc covid prop ed visits","quantile",0.0065,NA
-"US",2026-10-03,"wk inc covid hosp","sample",4497,NA
+"US",2026-10-03,"wk inc covid hosp","sample",4496,NA
 "01",2026-10-03,"wk inc covid hosp","sample",80,NA
 "02",2026-10-03,"wk inc covid hosp","sample",7,NA
 "04",2026-10-03,"wk inc covid hosp","sample",75,NA
@@ -20930,7 +20930,7 @@
 "36",2026-10-03,"wk inc covid hosp","sample",350,NA
 "37",2026-10-03,"wk inc covid hosp","sample",198,NA
 "38",2026-10-03,"wk inc covid hosp","sample",1,NA
-"39",2026-10-03,"wk inc covid hosp","sample",97,NA
+"39",2026-10-03,"wk inc covid hosp","sample",96,NA
 "40",2026-10-03,"wk inc covid hosp","sample",23,NA
 "41",2026-10-03,"wk inc covid hosp","sample",78,NA
 "42",2026-10-03,"wk inc covid hosp","sample",144,NA
@@ -20948,7 +20948,7 @@
 "56",2026-10-03,"wk inc covid hosp","sample",2,NA
 "72",2026-10-03,"wk inc covid hosp","sample",106,NA
 "US",2026-10-03,"wk inc covid prop ed visits","sample",0.005,NA
-"01",2026-10-03,"wk inc covid prop ed visits","sample",0.0049,NA
+"01",2026-10-03,"wk inc covid prop ed visits","sample",0.005,NA
 "02",2026-10-03,"wk inc covid prop ed visits","sample",0.0036,NA
 "04",2026-10-03,"wk inc covid prop ed visits","sample",0.0044,NA
 "05",2026-10-03,"wk inc covid prop ed visits","sample",0.0045,NA
@@ -21209,7 +21209,7 @@
 "54",2026-10-10,"wk inc covid prop ed visits","sample",0.0041,NA
 "55",2026-10-10,"wk inc covid prop ed visits","sample",0.0016,NA
 "56",2026-10-10,"wk inc covid prop ed visits","sample",0.0058,NA
-"US",2026-10-17,"wk inc covid hosp","quantile",4154,NA
+"US",2026-10-17,"wk inc covid hosp","quantile",4157,NA
 "01",2026-10-17,"wk inc covid hosp","quantile",77,NA
 "02",2026-10-17,"wk inc covid hosp","quantile",3,NA
 "04",2026-10-17,"wk inc covid hosp","quantile",73,NA
@@ -21240,7 +21240,7 @@
 "31",2026-10-17,"wk inc covid hosp","quantile",10,NA
 "32",2026-10-17,"wk inc covid hosp","quantile",22,NA
 "33",2026-10-17,"wk inc covid hosp","quantile",15,NA
-"34",2026-10-17,"wk inc covid hosp","quantile",142,NA
+"34",2026-10-17,"wk inc covid hosp","quantile",145,NA
 "35",2026-10-17,"wk inc covid hosp","quantile",17,NA
 "36",2026-10-17,"wk inc covid hosp","quantile",340,NA
 "37",2026-10-17,"wk inc covid hosp","quantile",236,NA
@@ -21314,7 +21314,7 @@
 "54",2026-10-17,"wk inc covid prop ed visits","quantile",0.0046,NA
 "55",2026-10-17,"wk inc covid prop ed visits","quantile",0.0014,NA
 "56",2026-10-17,"wk inc covid prop ed visits","quantile",0.0081,NA
-"US",2026-10-17,"wk inc covid hosp","sample",4154,NA
+"US",2026-10-17,"wk inc covid hosp","sample",4157,NA
 "01",2026-10-17,"wk inc covid hosp","sample",77,NA
 "02",2026-10-17,"wk inc covid hosp","sample",3,NA
 "04",2026-10-17,"wk inc covid hosp","sample",73,NA
@@ -21345,7 +21345,7 @@
 "31",2026-10-17,"wk inc covid hosp","sample",10,NA
 "32",2026-10-17,"wk inc covid hosp","sample",22,NA
 "33",2026-10-17,"wk inc covid hosp","sample",15,NA
-"34",2026-10-17,"wk inc covid hosp","sample",142,NA
+"34",2026-10-17,"wk inc covid hosp","sample",145,NA
 "35",2026-10-17,"wk inc covid hosp","sample",17,NA
 "36",2026-10-17,"wk inc covid hosp","sample",340,NA
 "37",2026-10-17,"wk inc covid hosp","sample",236,NA
@@ -21419,7 +21419,7 @@
 "54",2026-10-17,"wk inc covid prop ed visits","sample",0.0046,NA
 "55",2026-10-17,"wk inc covid prop ed visits","sample",0.0014,NA
 "56",2026-10-17,"wk inc covid prop ed visits","sample",0.0081,NA
-"US",2026-10-24,"wk inc covid hosp","quantile",4241,NA
+"US",2026-10-24,"wk inc covid hosp","quantile",4240,NA
 "01",2026-10-24,"wk inc covid hosp","quantile",90,NA
 "02",2026-10-24,"wk inc covid hosp","quantile",0,NA
 "04",2026-10-24,"wk inc covid hosp","quantile",67,NA
@@ -21455,7 +21455,7 @@
 "36",2026-10-24,"wk inc covid hosp","quantile",292,NA
 "37",2026-10-24,"wk inc covid hosp","quantile",201,NA
 "38",2026-10-24,"wk inc covid hosp","quantile",0,NA
-"39",2026-10-24,"wk inc covid hosp","quantile",114,NA
+"39",2026-10-24,"wk inc covid hosp","quantile",113,NA
 "40",2026-10-24,"wk inc covid hosp","quantile",20,NA
 "41",2026-10-24,"wk inc covid hosp","quantile",87,NA
 "42",2026-10-24,"wk inc covid hosp","quantile",226,NA
@@ -21476,12 +21476,12 @@
 "01",2026-10-24,"wk inc covid prop ed visits","quantile",0.004,NA
 "02",2026-10-24,"wk inc covid prop ed visits","quantile",0.0031,NA
 "04",2026-10-24,"wk inc covid prop ed visits","quantile",0.0045,NA
-"05",2026-10-24,"wk inc covid prop ed visits","quantile",0.0055,NA
+"05",2026-10-24,"wk inc covid prop ed visits","quantile",0.0054,NA
 "06",2026-10-24,"wk inc covid prop ed visits","quantile",0.0052,NA
 "08",2026-10-24,"wk inc covid prop ed visits","quantile",0.0034,NA
 "09",2026-10-24,"wk inc covid prop ed visits","quantile",0.0043,NA
 "10",2026-10-24,"wk inc covid prop ed visits","quantile",0.0034,NA
-"11",2026-10-24,"wk inc covid prop ed visits","quantile",0.0043,NA
+"11",2026-10-24,"wk inc covid prop ed visits","quantile",0.0046,NA
 "12",2026-10-24,"wk inc covid prop ed visits","quantile",0.0066,NA
 "13",2026-10-24,"wk inc covid prop ed visits","quantile",0.0046,NA
 "15",2026-10-24,"wk inc covid prop ed visits","quantile",0.0085,NA
@@ -21490,7 +21490,7 @@
 "18",2026-10-24,"wk inc covid prop ed visits","quantile",0.0027,NA
 "19",2026-10-24,"wk inc covid prop ed visits","quantile",0.0018,NA
 "20",2026-10-24,"wk inc covid prop ed visits","quantile",0.0023,NA
-"21",2026-10-24,"wk inc covid prop ed visits","quantile",0.0048,NA
+"21",2026-10-24,"wk inc covid prop ed visits","quantile",0.0049,NA
 "22",2026-10-24,"wk inc covid prop ed visits","quantile",0.0057,NA
 "23",2026-10-24,"wk inc covid prop ed visits","quantile",0.0033,NA
 "24",2026-10-24,"wk inc covid prop ed visits","quantile",0.0038,NA
@@ -21504,7 +21504,7 @@
 "32",2026-10-24,"wk inc covid prop ed visits","quantile",0.0056,NA
 "33",2026-10-24,"wk inc covid prop ed visits","quantile",0.0033,NA
 "34",2026-10-24,"wk inc covid prop ed visits","quantile",0.0047,NA
-"35",2026-10-24,"wk inc covid prop ed visits","quantile",0.0041,NA
+"35",2026-10-24,"wk inc covid prop ed visits","quantile",0.0042,NA
 "36",2026-10-24,"wk inc covid prop ed visits","quantile",0.0035,NA
 "37",2026-10-24,"wk inc covid prop ed visits","quantile",0.0068,NA
 "38",2026-10-24,"wk inc covid prop ed visits","quantile",6e-04,NA
@@ -21520,11 +21520,11 @@
 "49",2026-10-24,"wk inc covid prop ed visits","quantile",0.0052,NA
 "50",2026-10-24,"wk inc covid prop ed visits","quantile",0.0031,NA
 "51",2026-10-24,"wk inc covid prop ed visits","quantile",0.0058,NA
-"53",2026-10-24,"wk inc covid prop ed visits","quantile",0.0084,NA
+"53",2026-10-24,"wk inc covid prop ed visits","quantile",0.0085,NA
 "54",2026-10-24,"wk inc covid prop ed visits","quantile",0.0047,NA
 "55",2026-10-24,"wk inc covid prop ed visits","quantile",0.0014,NA
 "56",2026-10-24,"wk inc covid prop ed visits","quantile",0.0078,NA
-"US",2026-10-24,"wk inc covid hosp","sample",4241,NA
+"US",2026-10-24,"wk inc covid hosp","sample",4240,NA
 "01",2026-10-24,"wk inc covid hosp","sample",90,NA
 "02",2026-10-24,"wk inc covid hosp","sample",0,NA
 "04",2026-10-24,"wk inc covid hosp","sample",67,NA
@@ -21560,7 +21560,7 @@
 "36",2026-10-24,"wk inc covid hosp","sample",292,NA
 "37",2026-10-24,"wk inc covid hosp","sample",201,NA
 "38",2026-10-24,"wk inc covid hosp","sample",0,NA
-"39",2026-10-24,"wk inc covid hosp","sample",114,NA
+"39",2026-10-24,"wk inc covid hosp","sample",113,NA
 "40",2026-10-24,"wk inc covid hosp","sample",20,NA
 "41",2026-10-24,"wk inc covid hosp","sample",87,NA
 "42",2026-10-24,"wk inc covid hosp","sample",226,NA
@@ -21581,12 +21581,12 @@
 "01",2026-10-24,"wk inc covid prop ed visits","sample",0.004,NA
 "02",2026-10-24,"wk inc covid prop ed visits","sample",0.0031,NA
 "04",2026-10-24,"wk inc covid prop ed visits","sample",0.0045,NA
-"05",2026-10-24,"wk inc covid prop ed visits","sample",0.0055,NA
+"05",2026-10-24,"wk inc covid prop ed visits","sample",0.0054,NA
 "06",2026-10-24,"wk inc covid prop ed visits","sample",0.0052,NA
 "08",2026-10-24,"wk inc covid prop ed visits","sample",0.0034,NA
 "09",2026-10-24,"wk inc covid prop ed visits","sample",0.0043,NA
 "10",2026-10-24,"wk inc covid prop ed visits","sample",0.0034,NA
-"11",2026-10-24,"wk inc covid prop ed visits","sample",0.0043,NA
+"11",2026-10-24,"wk inc covid prop ed visits","sample",0.0046,NA
 "12",2026-10-24,"wk inc covid prop ed visits","sample",0.0066,NA
 "13",2026-10-24,"wk inc covid prop ed visits","sample",0.0046,NA
 "15",2026-10-24,"wk inc covid prop ed visits","sample",0.0085,NA
@@ -21595,7 +21595,7 @@
 "18",2026-10-24,"wk inc covid prop ed visits","sample",0.0027,NA
 "19",2026-10-24,"wk inc covid prop ed visits","sample",0.0018,NA
 "20",2026-10-24,"wk inc covid prop ed visits","sample",0.0023,NA
-"21",2026-10-24,"wk inc covid prop ed visits","sample",0.0048,NA
+"21",2026-10-24,"wk inc covid prop ed visits","sample",0.0049,NA
 "22",2026-10-24,"wk inc covid prop ed visits","sample",0.0057,NA
 "23",2026-10-24,"wk inc covid prop ed visits","sample",0.0033,NA
 "24",2026-10-24,"wk inc covid prop ed visits","sample",0.0038,NA
@@ -21609,7 +21609,7 @@
 "32",2026-10-24,"wk inc covid prop ed visits","sample",0.0056,NA
 "33",2026-10-24,"wk inc covid prop ed visits","sample",0.0033,NA
 "34",2026-10-24,"wk inc covid prop ed visits","sample",0.0047,NA
-"35",2026-10-24,"wk inc covid prop ed visits","sample",0.0041,NA
+"35",2026-10-24,"wk inc covid prop ed visits","sample",0.0042,NA
 "36",2026-10-24,"wk inc covid prop ed visits","sample",0.0035,NA
 "37",2026-10-24,"wk inc covid prop ed visits","sample",0.0068,NA
 "38",2026-10-24,"wk inc covid prop ed visits","sample",6e-04,NA
@@ -21625,7 +21625,7 @@
 "49",2026-10-24,"wk inc covid prop ed visits","sample",0.0052,NA
 "50",2026-10-24,"wk inc covid prop ed visits","sample",0.0031,NA
 "51",2026-10-24,"wk inc covid prop ed visits","sample",0.0058,NA
-"53",2026-10-24,"wk inc covid prop ed visits","sample",0.0084,NA
+"53",2026-10-24,"wk inc covid prop ed visits","sample",0.0085,NA
 "54",2026-10-24,"wk inc covid prop ed visits","sample",0.0047,NA
 "55",2026-10-24,"wk inc covid prop ed visits","sample",0.0014,NA
 "56",2026-10-24,"wk inc covid prop ed visits","sample",0.0078,NA
@@ -21839,12 +21839,12 @@
 "54",2026-10-31,"wk inc covid prop ed visits","sample",0.007,NA
 "55",2026-10-31,"wk inc covid prop ed visits","sample",0.0016,NA
 "56",2026-10-31,"wk inc covid prop ed visits","sample",0.0071,NA
-"US",2026-11-07,"wk inc covid hosp","quantile",4743,NA
+"US",2026-11-07,"wk inc covid hosp","quantile",4748,NA
 "01",2026-11-07,"wk inc covid hosp","quantile",114,NA
 "02",2026-11-07,"wk inc covid hosp","quantile",3,NA
 "04",2026-11-07,"wk inc covid hosp","quantile",85,NA
 "05",2026-11-07,"wk inc covid hosp","quantile",42,NA
-"06",2026-11-07,"wk inc covid hosp","quantile",625,NA
+"06",2026-11-07,"wk inc covid hosp","quantile",627,NA
 "08",2026-11-07,"wk inc covid hosp","quantile",56,NA
 "09",2026-11-07,"wk inc covid hosp","quantile",59,NA
 "10",2026-11-07,"wk inc covid hosp","quantile",12,NA
@@ -21852,12 +21852,12 @@
 "12",2026-11-07,"wk inc covid hosp","quantile",455,NA
 "13",2026-11-07,"wk inc covid hosp","quantile",140,NA
 "15",2026-11-07,"wk inc covid hosp","quantile",17,NA
-"16",2026-11-07,"wk inc covid hosp","quantile",29,NA
+"16",2026-11-07,"wk inc covid hosp","quantile",30,NA
 "17",2026-11-07,"wk inc covid hosp","quantile",102,NA
 "18",2026-11-07,"wk inc covid hosp","quantile",63,NA
 "19",2026-11-07,"wk inc covid hosp","quantile",12,NA
 "20",2026-11-07,"wk inc covid hosp","quantile",16,NA
-"21",2026-11-07,"wk inc covid hosp","quantile",84,NA
+"21",2026-11-07,"wk inc covid hosp","quantile",85,NA
 "22",2026-11-07,"wk inc covid hosp","quantile",68,NA
 "23",2026-11-07,"wk inc covid hosp","quantile",11,NA
 "24",2026-11-07,"wk inc covid hosp","quantile",51,NA
@@ -21878,7 +21878,7 @@
 "39",2026-11-07,"wk inc covid hosp","quantile",150,NA
 "40",2026-11-07,"wk inc covid hosp","quantile",36,NA
 "41",2026-11-07,"wk inc covid hosp","quantile",70,NA
-"42",2026-11-07,"wk inc covid hosp","quantile",187,NA
+"42",2026-11-07,"wk inc covid hosp","quantile",188,NA
 "44",2026-11-07,"wk inc covid hosp","quantile",28,NA
 "45",2026-11-07,"wk inc covid hosp","quantile",127,NA
 "46",2026-11-07,"wk inc covid hosp","quantile",10,NA
@@ -21896,9 +21896,9 @@
 "01",2026-11-07,"wk inc covid prop ed visits","quantile",0.0059,NA
 "02",2026-11-07,"wk inc covid prop ed visits","quantile",0.0041,NA
 "04",2026-11-07,"wk inc covid prop ed visits","quantile",0.0054,NA
-"05",2026-11-07,"wk inc covid prop ed visits","quantile",0.0076,NA
+"05",2026-11-07,"wk inc covid prop ed visits","quantile",0.0078,NA
 "06",2026-11-07,"wk inc covid prop ed visits","quantile",0.0047,NA
-"08",2026-11-07,"wk inc covid prop ed visits","quantile",0.0046,NA
+"08",2026-11-07,"wk inc covid prop ed visits","quantile",0.0048,NA
 "09",2026-11-07,"wk inc covid prop ed visits","quantile",0.0065,NA
 "10",2026-11-07,"wk inc covid prop ed visits","quantile",0.0058,NA
 "11",2026-11-07,"wk inc covid prop ed visits","quantile",0.0055,NA
@@ -21919,7 +21919,7 @@
 "27",2026-11-07,"wk inc covid prop ed visits","quantile",0.0025,NA
 "28",2026-11-07,"wk inc covid prop ed visits","quantile",0.0075,NA
 "29",2026-11-07,"wk inc covid prop ed visits","quantile",0.0043,NA
-"30",2026-11-07,"wk inc covid prop ed visits","quantile",0.0035,NA
+"30",2026-11-07,"wk inc covid prop ed visits","quantile",0.0036,NA
 "31",2026-11-07,"wk inc covid prop ed visits","quantile",0.0025,NA
 "32",2026-11-07,"wk inc covid prop ed visits","quantile",0.0063,NA
 "33",2026-11-07,"wk inc covid prop ed visits","quantile",0.0055,NA
@@ -21933,23 +21933,23 @@
 "41",2026-11-07,"wk inc covid prop ed visits","quantile",0.0082,NA
 "42",2026-11-07,"wk inc covid prop ed visits","quantile",0.0037,NA
 "44",2026-11-07,"wk inc covid prop ed visits","quantile",0.0067,NA
-"45",2026-11-07,"wk inc covid prop ed visits","quantile",0.0091,NA
+"45",2026-11-07,"wk inc covid prop ed visits","quantile",0.0092,NA
 "46",2026-11-07,"wk inc covid prop ed visits","quantile",0.0034,NA
 "47",2026-11-07,"wk inc covid prop ed visits","quantile",0.0084,NA
 "48",2026-11-07,"wk inc covid prop ed visits","quantile",0.0056,NA
 "49",2026-11-07,"wk inc covid prop ed visits","quantile",0.0058,NA
 "50",2026-11-07,"wk inc covid prop ed visits","quantile",0.0029,NA
 "51",2026-11-07,"wk inc covid prop ed visits","quantile",0.0074,NA
-"53",2026-11-07,"wk inc covid prop ed visits","quantile",0.008,NA
+"53",2026-11-07,"wk inc covid prop ed visits","quantile",0.0081,NA
 "54",2026-11-07,"wk inc covid prop ed visits","quantile",0.0083,NA
 "55",2026-11-07,"wk inc covid prop ed visits","quantile",0.0021,NA
 "56",2026-11-07,"wk inc covid prop ed visits","quantile",0.0081,NA
-"US",2026-11-07,"wk inc covid hosp","sample",4743,NA
+"US",2026-11-07,"wk inc covid hosp","sample",4748,NA
 "01",2026-11-07,"wk inc covid hosp","sample",114,NA
 "02",2026-11-07,"wk inc covid hosp","sample",3,NA
 "04",2026-11-07,"wk inc covid hosp","sample",85,NA
 "05",2026-11-07,"wk inc covid hosp","sample",42,NA
-"06",2026-11-07,"wk inc covid hosp","sample",625,NA
+"06",2026-11-07,"wk inc covid hosp","sample",627,NA
 "08",2026-11-07,"wk inc covid hosp","sample",56,NA
 "09",2026-11-07,"wk inc covid hosp","sample",59,NA
 "10",2026-11-07,"wk inc covid hosp","sample",12,NA
@@ -21957,12 +21957,12 @@
 "12",2026-11-07,"wk inc covid hosp","sample",455,NA
 "13",2026-11-07,"wk inc covid hosp","sample",140,NA
 "15",2026-11-07,"wk inc covid hosp","sample",17,NA
-"16",2026-11-07,"wk inc covid hosp","sample",29,NA
+"16",2026-11-07,"wk inc covid hosp","sample",30,NA
 "17",2026-11-07,"wk inc covid hosp","sample",102,NA
 "18",2026-11-07,"wk inc covid hosp","sample",63,NA
 "19",2026-11-07,"wk inc covid hosp","sample",12,NA
 "20",2026-11-07,"wk inc covid hosp","sample",16,NA
-"21",2026-11-07,"wk inc covid hosp","sample",84,NA
+"21",2026-11-07,"wk inc covid hosp","sample",85,NA
 "22",2026-11-07,"wk inc covid hosp","sample",68,NA
 "23",2026-11-07,"wk inc covid hosp","sample",11,NA
 "24",2026-11-07,"wk inc covid hosp","sample",51,NA
@@ -21983,7 +21983,7 @@
 "39",2026-11-07,"wk inc covid hosp","sample",150,NA
 "40",2026-11-07,"wk inc covid hosp","sample",36,NA
 "41",2026-11-07,"wk inc covid hosp","sample",70,NA
-"42",2026-11-07,"wk inc covid hosp","sample",187,NA
+"42",2026-11-07,"wk inc covid hosp","sample",188,NA
 "44",2026-11-07,"wk inc covid hosp","sample",28,NA
 "45",2026-11-07,"wk inc covid hosp","sample",127,NA
 "46",2026-11-07,"wk inc covid hosp","sample",10,NA
@@ -22001,9 +22001,9 @@
 "01",2026-11-07,"wk inc covid prop ed visits","sample",0.0059,NA
 "02",2026-11-07,"wk inc covid prop ed visits","sample",0.0041,NA
 "04",2026-11-07,"wk inc covid prop ed visits","sample",0.0054,NA
-"05",2026-11-07,"wk inc covid prop ed visits","sample",0.0076,NA
+"05",2026-11-07,"wk inc covid prop ed visits","sample",0.0078,NA
 "06",2026-11-07,"wk inc covid prop ed visits","sample",0.0047,NA
-"08",2026-11-07,"wk inc covid prop ed visits","sample",0.0046,NA
+"08",2026-11-07,"wk inc covid prop ed visits","sample",0.0048,NA
 "09",2026-11-07,"wk inc covid prop ed visits","sample",0.0065,NA
 "10",2026-11-07,"wk inc covid prop ed visits","sample",0.0058,NA
 "11",2026-11-07,"wk inc covid prop ed visits","sample",0.0055,NA
@@ -22024,7 +22024,7 @@
 "27",2026-11-07,"wk inc covid prop ed visits","sample",0.0025,NA
 "28",2026-11-07,"wk inc covid prop ed visits","sample",0.0075,NA
 "29",2026-11-07,"wk inc covid prop ed visits","sample",0.0043,NA
-"30",2026-11-07,"wk inc covid prop ed visits","sample",0.0035,NA
+"30",2026-11-07,"wk inc covid prop ed visits","sample",0.0036,NA
 "31",2026-11-07,"wk inc covid prop ed visits","sample",0.0025,NA
 "32",2026-11-07,"wk inc covid prop ed visits","sample",0.0063,NA
 "33",2026-11-07,"wk inc covid prop ed visits","sample",0.0055,NA
@@ -22038,23 +22038,23 @@
 "41",2026-11-07,"wk inc covid prop ed visits","sample",0.0082,NA
 "42",2026-11-07,"wk inc covid prop ed visits","sample",0.0037,NA
 "44",2026-11-07,"wk inc covid prop ed visits","sample",0.0067,NA
-"45",2026-11-07,"wk inc covid prop ed visits","sample",0.0091,NA
+"45",2026-11-07,"wk inc covid prop ed visits","sample",0.0092,NA
 "46",2026-11-07,"wk inc covid prop ed visits","sample",0.0034,NA
 "47",2026-11-07,"wk inc covid prop ed visits","sample",0.0084,NA
 "48",2026-11-07,"wk inc covid prop ed visits","sample",0.0056,NA
 "49",2026-11-07,"wk inc covid prop ed visits","sample",0.0058,NA
 "50",2026-11-07,"wk inc covid prop ed visits","sample",0.0029,NA
 "51",2026-11-07,"wk inc covid prop ed visits","sample",0.0074,NA
-"53",2026-11-07,"wk inc covid prop ed visits","sample",0.008,NA
+"53",2026-11-07,"wk inc covid prop ed visits","sample",0.0081,NA
 "54",2026-11-07,"wk inc covid prop ed visits","sample",0.0083,NA
 "55",2026-11-07,"wk inc covid prop ed visits","sample",0.0021,NA
 "56",2026-11-07,"wk inc covid prop ed visits","sample",0.0081,NA
-"US",2026-11-14,"wk inc covid hosp","quantile",5186,NA
+"US",2026-11-14,"wk inc covid hosp","quantile",5197,NA
 "01",2026-11-14,"wk inc covid hosp","quantile",105,NA
 "02",2026-11-14,"wk inc covid hosp","quantile",9,NA
 "04",2026-11-14,"wk inc covid hosp","quantile",100,NA
 "05",2026-11-14,"wk inc covid hosp","quantile",51,NA
-"06",2026-11-14,"wk inc covid hosp","quantile",647,NA
+"06",2026-11-14,"wk inc covid hosp","quantile",648,NA
 "08",2026-11-14,"wk inc covid hosp","quantile",92,NA
 "09",2026-11-14,"wk inc covid hosp","quantile",54,NA
 "10",2026-11-14,"wk inc covid hosp","quantile",23,NA
@@ -22063,12 +22063,12 @@
 "13",2026-11-14,"wk inc covid hosp","quantile",152,NA
 "15",2026-11-14,"wk inc covid hosp","quantile",18,NA
 "16",2026-11-14,"wk inc covid hosp","quantile",27,NA
-"17",2026-11-14,"wk inc covid hosp","quantile",110,NA
+"17",2026-11-14,"wk inc covid hosp","quantile",111,NA
 "18",2026-11-14,"wk inc covid hosp","quantile",92,NA
 "19",2026-11-14,"wk inc covid hosp","quantile",14,NA
 "20",2026-11-14,"wk inc covid hosp","quantile",28,NA
-"21",2026-11-14,"wk inc covid hosp","quantile",89,NA
-"22",2026-11-14,"wk inc covid hosp","quantile",95,NA
+"21",2026-11-14,"wk inc covid hosp","quantile",95,NA
+"22",2026-11-14,"wk inc covid hosp","quantile",96,NA
 "23",2026-11-14,"wk inc covid hosp","quantile",13,NA
 "24",2026-11-14,"wk inc covid hosp","quantile",54,NA
 "25",2026-11-14,"wk inc covid hosp","quantile",75,NA
@@ -22093,7 +22093,7 @@
 "45",2026-11-14,"wk inc covid hosp","quantile",114,NA
 "46",2026-11-14,"wk inc covid hosp","quantile",12,NA
 "47",2026-11-14,"wk inc covid hosp","quantile",174,NA
-"48",2026-11-14,"wk inc covid hosp","quantile",372,NA
+"48",2026-11-14,"wk inc covid hosp","quantile",374,NA
 "49",2026-11-14,"wk inc covid hosp","quantile",23,NA
 "50",2026-11-14,"wk inc covid hosp","quantile",9,NA
 "51",2026-11-14,"wk inc covid hosp","quantile",73,NA
@@ -22105,13 +22105,13 @@
 "US",2026-11-14,"wk inc covid prop ed visits","quantile",0.0058,NA
 "01",2026-11-14,"wk inc covid prop ed visits","quantile",0.0059,NA
 "02",2026-11-14,"wk inc covid prop ed visits","quantile",0.004,NA
-"04",2026-11-14,"wk inc covid prop ed visits","quantile",0.0064,NA
-"05",2026-11-14,"wk inc covid prop ed visits","quantile",0.0093,NA
+"04",2026-11-14,"wk inc covid prop ed visits","quantile",0.0063,NA
+"05",2026-11-14,"wk inc covid prop ed visits","quantile",0.0094,NA
 "06",2026-11-14,"wk inc covid prop ed visits","quantile",0.0044,NA
 "08",2026-11-14,"wk inc covid prop ed visits","quantile",0.0066,NA
 "09",2026-11-14,"wk inc covid prop ed visits","quantile",0.006,NA
 "10",2026-11-14,"wk inc covid prop ed visits","quantile",0.0062,NA
-"11",2026-11-14,"wk inc covid prop ed visits","quantile",0.0049,NA
+"11",2026-11-14,"wk inc covid prop ed visits","quantile",0.005,NA
 "12",2026-11-14,"wk inc covid prop ed visits","quantile",0.0067,NA
 "13",2026-11-14,"wk inc covid prop ed visits","quantile",0.0057,NA
 "15",2026-11-14,"wk inc covid prop ed visits","quantile",0.0077,NA
@@ -22124,24 +22124,24 @@
 "22",2026-11-14,"wk inc covid prop ed visits","quantile",0.0069,NA
 "23",2026-11-14,"wk inc covid prop ed visits","quantile",0.0037,NA
 "24",2026-11-14,"wk inc covid prop ed visits","quantile",0.0054,NA
-"25",2026-11-14,"wk inc covid prop ed visits","quantile",0.0063,NA
+"25",2026-11-14,"wk inc covid prop ed visits","quantile",0.0064,NA
 "26",2026-11-14,"wk inc covid prop ed visits","quantile",0.0029,NA
 "27",2026-11-14,"wk inc covid prop ed visits","quantile",0.0039,NA
 "28",2026-11-14,"wk inc covid prop ed visits","quantile",0.0082,NA
 "29",2026-11-14,"wk inc covid prop ed visits","quantile",0.0056,NA
-"30",2026-11-14,"wk inc covid prop ed visits","quantile",0.007,NA
+"30",2026-11-14,"wk inc covid prop ed visits","quantile",0.0071,NA
 "31",2026-11-14,"wk inc covid prop ed visits","quantile",0.003,NA
 "32",2026-11-14,"wk inc covid prop ed visits","quantile",0.0065,NA
-"33",2026-11-14,"wk inc covid prop ed visits","quantile",0.0041,NA
-"34",2026-11-14,"wk inc covid prop ed visits","quantile",0.0053,NA
-"35",2026-11-14,"wk inc covid prop ed visits","quantile",0.0056,NA
+"33",2026-11-14,"wk inc covid prop ed visits","quantile",0.0042,NA
+"34",2026-11-14,"wk inc covid prop ed visits","quantile",0.0054,NA
+"35",2026-11-14,"wk inc covid prop ed visits","quantile",0.0055,NA
 "36",2026-11-14,"wk inc covid prop ed visits","quantile",0.0039,NA
 "37",2026-11-14,"wk inc covid prop ed visits","quantile",0.0089,NA
 "38",2026-11-14,"wk inc covid prop ed visits","quantile",0.0025,NA
 "39",2026-11-14,"wk inc covid prop ed visits","quantile",0.0042,NA
 "40",2026-11-14,"wk inc covid prop ed visits","quantile",0.0045,NA
 "41",2026-11-14,"wk inc covid prop ed visits","quantile",0.0087,NA
-"42",2026-11-14,"wk inc covid prop ed visits","quantile",0.0042,NA
+"42",2026-11-14,"wk inc covid prop ed visits","quantile",0.0041,NA
 "44",2026-11-14,"wk inc covid prop ed visits","quantile",0.0064,NA
 "45",2026-11-14,"wk inc covid prop ed visits","quantile",0.0092,NA
 "46",2026-11-14,"wk inc covid prop ed visits","quantile",0.0057,NA
@@ -22154,12 +22154,12 @@
 "54",2026-11-14,"wk inc covid prop ed visits","quantile",0.0123,NA
 "55",2026-11-14,"wk inc covid prop ed visits","quantile",0.0023,NA
 "56",2026-11-14,"wk inc covid prop ed visits","quantile",0.0073,NA
-"US",2026-11-14,"wk inc covid hosp","sample",5186,NA
+"US",2026-11-14,"wk inc covid hosp","sample",5197,NA
 "01",2026-11-14,"wk inc covid hosp","sample",105,NA
 "02",2026-11-14,"wk inc covid hosp","sample",9,NA
 "04",2026-11-14,"wk inc covid hosp","sample",100,NA
 "05",2026-11-14,"wk inc covid hosp","sample",51,NA
-"06",2026-11-14,"wk inc covid hosp","sample",647,NA
+"06",2026-11-14,"wk inc covid hosp","sample",648,NA
 "08",2026-11-14,"wk inc covid hosp","sample",92,NA
 "09",2026-11-14,"wk inc covid hosp","sample",54,NA
 "10",2026-11-14,"wk inc covid hosp","sample",23,NA
@@ -22168,12 +22168,12 @@
 "13",2026-11-14,"wk inc covid hosp","sample",152,NA
 "15",2026-11-14,"wk inc covid hosp","sample",18,NA
 "16",2026-11-14,"wk inc covid hosp","sample",27,NA
-"17",2026-11-14,"wk inc covid hosp","sample",110,NA
+"17",2026-11-14,"wk inc covid hosp","sample",111,NA
 "18",2026-11-14,"wk inc covid hosp","sample",92,NA
 "19",2026-11-14,"wk inc covid hosp","sample",14,NA
 "20",2026-11-14,"wk inc covid hosp","sample",28,NA
-"21",2026-11-14,"wk inc covid hosp","sample",89,NA
-"22",2026-11-14,"wk inc covid hosp","sample",95,NA
+"21",2026-11-14,"wk inc covid hosp","sample",95,NA
+"22",2026-11-14,"wk inc covid hosp","sample",96,NA
 "23",2026-11-14,"wk inc covid hosp","sample",13,NA
 "24",2026-11-14,"wk inc covid hosp","sample",54,NA
 "25",2026-11-14,"wk inc covid hosp","sample",75,NA
@@ -22198,7 +22198,7 @@
 "45",2026-11-14,"wk inc covid hosp","sample",114,NA
 "46",2026-11-14,"wk inc covid hosp","sample",12,NA
 "47",2026-11-14,"wk inc covid hosp","sample",174,NA
-"48",2026-11-14,"wk inc covid hosp","sample",372,NA
+"48",2026-11-14,"wk inc covid hosp","sample",374,NA
 "49",2026-11-14,"wk inc covid hosp","sample",23,NA
 "50",2026-11-14,"wk inc covid hosp","sample",9,NA
 "51",2026-11-14,"wk inc covid hosp","sample",73,NA
@@ -22210,13 +22210,13 @@
 "US",2026-11-14,"wk inc covid prop ed visits","sample",0.0058,NA
 "01",2026-11-14,"wk inc covid prop ed visits","sample",0.0059,NA
 "02",2026-11-14,"wk inc covid prop ed visits","sample",0.004,NA
-"04",2026-11-14,"wk inc covid prop ed visits","sample",0.0064,NA
-"05",2026-11-14,"wk inc covid prop ed visits","sample",0.0093,NA
+"04",2026-11-14,"wk inc covid prop ed visits","sample",0.0063,NA
+"05",2026-11-14,"wk inc covid prop ed visits","sample",0.0094,NA
 "06",2026-11-14,"wk inc covid prop ed visits","sample",0.0044,NA
 "08",2026-11-14,"wk inc covid prop ed visits","sample",0.0066,NA
 "09",2026-11-14,"wk inc covid prop ed visits","sample",0.006,NA
 "10",2026-11-14,"wk inc covid prop ed visits","sample",0.0062,NA
-"11",2026-11-14,"wk inc covid prop ed visits","sample",0.0049,NA
+"11",2026-11-14,"wk inc covid prop ed visits","sample",0.005,NA
 "12",2026-11-14,"wk inc covid prop ed visits","sample",0.0067,NA
 "13",2026-11-14,"wk inc covid prop ed visits","sample",0.0057,NA
 "15",2026-11-14,"wk inc covid prop ed visits","sample",0.0077,NA
@@ -22229,24 +22229,24 @@
 "22",2026-11-14,"wk inc covid prop ed visits","sample",0.0069,NA
 "23",2026-11-14,"wk inc covid prop ed visits","sample",0.0037,NA
 "24",2026-11-14,"wk inc covid prop ed visits","sample",0.0054,NA
-"25",2026-11-14,"wk inc covid prop ed visits","sample",0.0063,NA
+"25",2026-11-14,"wk inc covid prop ed visits","sample",0.0064,NA
 "26",2026-11-14,"wk inc covid prop ed visits","sample",0.0029,NA
 "27",2026-11-14,"wk inc covid prop ed visits","sample",0.0039,NA
 "28",2026-11-14,"wk inc covid prop ed visits","sample",0.0082,NA
 "29",2026-11-14,"wk inc covid prop ed visits","sample",0.0056,NA
-"30",2026-11-14,"wk inc covid prop ed visits","sample",0.007,NA
+"30",2026-11-14,"wk inc covid prop ed visits","sample",0.0071,NA
 "31",2026-11-14,"wk inc covid prop ed visits","sample",0.003,NA
 "32",2026-11-14,"wk inc covid prop ed visits","sample",0.0065,NA
-"33",2026-11-14,"wk inc covid prop ed visits","sample",0.0041,NA
-"34",2026-11-14,"wk inc covid prop ed visits","sample",0.0053,NA
-"35",2026-11-14,"wk inc covid prop ed visits","sample",0.0056,NA
+"33",2026-11-14,"wk inc covid prop ed visits","sample",0.0042,NA
+"34",2026-11-14,"wk inc covid prop ed visits","sample",0.0054,NA
+"35",2026-11-14,"wk inc covid prop ed visits","sample",0.0055,NA
 "36",2026-11-14,"wk inc covid prop ed visits","sample",0.0039,NA
 "37",2026-11-14,"wk inc covid prop ed visits","sample",0.0089,NA
 "38",2026-11-14,"wk inc covid prop ed visits","sample",0.0025,NA
 "39",2026-11-14,"wk inc covid prop ed visits","sample",0.0042,NA
 "40",2026-11-14,"wk inc covid prop ed visits","sample",0.0045,NA
 "41",2026-11-14,"wk inc covid prop ed visits","sample",0.0087,NA
-"42",2026-11-14,"wk inc covid prop ed visits","sample",0.0042,NA
+"42",2026-11-14,"wk inc covid prop ed visits","sample",0.0041,NA
 "44",2026-11-14,"wk inc covid prop ed visits","sample",0.0064,NA
 "45",2026-11-14,"wk inc covid prop ed visits","sample",0.0092,NA
 "46",2026-11-14,"wk inc covid prop ed visits","sample",0.0057,NA
@@ -22259,12 +22259,12 @@
 "54",2026-11-14,"wk inc covid prop ed visits","sample",0.0123,NA
 "55",2026-11-14,"wk inc covid prop ed visits","sample",0.0023,NA
 "56",2026-11-14,"wk inc covid prop ed visits","sample",0.0073,NA
-"US",2026-11-21,"wk inc covid hosp","quantile",5867,NA
+"US",2026-11-21,"wk inc covid hosp","quantile",5872,NA
 "01",2026-11-21,"wk inc covid hosp","quantile",139,NA
 "02",2026-11-21,"wk inc covid hosp","quantile",2,NA
 "04",2026-11-21,"wk inc covid hosp","quantile",117,NA
 "05",2026-11-21,"wk inc covid hosp","quantile",47,NA
-"06",2026-11-21,"wk inc covid hosp","quantile",625,NA
+"06",2026-11-21,"wk inc covid hosp","quantile",626,NA
 "08",2026-11-21,"wk inc covid hosp","quantile",119,NA
 "09",2026-11-21,"wk inc covid hosp","quantile",78,NA
 "10",2026-11-21,"wk inc covid hosp","quantile",27,NA
@@ -22292,7 +22292,7 @@
 "33",2026-11-21,"wk inc covid hosp","quantile",23,NA
 "34",2026-11-21,"wk inc covid hosp","quantile",187,NA
 "35",2026-11-21,"wk inc covid hosp","quantile",32,NA
-"36",2026-11-21,"wk inc covid hosp","quantile",306,NA
+"36",2026-11-21,"wk inc covid hosp","quantile",310,NA
 "37",2026-11-21,"wk inc covid hosp","quantile",326,NA
 "38",2026-11-21,"wk inc covid hosp","quantile",8,NA
 "39",2026-11-21,"wk inc covid hosp","quantile",183,NA
@@ -22328,48 +22328,48 @@
 "16",2026-11-21,"wk inc covid prop ed visits","quantile",0.012,NA
 "17",2026-11-21,"wk inc covid prop ed visits","quantile",0.0049,NA
 "18",2026-11-21,"wk inc covid prop ed visits","quantile",0.007,NA
-"19",2026-11-21,"wk inc covid prop ed visits","quantile",0.0042,NA
-"20",2026-11-21,"wk inc covid prop ed visits","quantile",0.0046,NA
+"19",2026-11-21,"wk inc covid prop ed visits","quantile",0.0043,NA
+"20",2026-11-21,"wk inc covid prop ed visits","quantile",0.0047,NA
 "21",2026-11-21,"wk inc covid prop ed visits","quantile",0.0124,NA
-"22",2026-11-21,"wk inc covid prop ed visits","quantile",0.0088,NA
+"22",2026-11-21,"wk inc covid prop ed visits","quantile",0.0089,NA
 "23",2026-11-21,"wk inc covid prop ed visits","quantile",0.0047,NA
 "24",2026-11-21,"wk inc covid prop ed visits","quantile",0.0069,NA
 "25",2026-11-21,"wk inc covid prop ed visits","quantile",0.0071,NA
 "26",2026-11-21,"wk inc covid prop ed visits","quantile",0.0043,NA
 "27",2026-11-21,"wk inc covid prop ed visits","quantile",0.006,NA
 "28",2026-11-21,"wk inc covid prop ed visits","quantile",0.0104,NA
-"29",2026-11-21,"wk inc covid prop ed visits","quantile",0.0072,NA
+"29",2026-11-21,"wk inc covid prop ed visits","quantile",0.0073,NA
 "30",2026-11-21,"wk inc covid prop ed visits","quantile",0.0091,NA
-"31",2026-11-21,"wk inc covid prop ed visits","quantile",0.0034,NA
-"32",2026-11-21,"wk inc covid prop ed visits","quantile",0.0066,NA
-"33",2026-11-21,"wk inc covid prop ed visits","quantile",0.0064,NA
+"31",2026-11-21,"wk inc covid prop ed visits","quantile",0.0035,NA
+"32",2026-11-21,"wk inc covid prop ed visits","quantile",0.0067,NA
+"33",2026-11-21,"wk inc covid prop ed visits","quantile",0.0065,NA
 "34",2026-11-21,"wk inc covid prop ed visits","quantile",0.0063,NA
 "35",2026-11-21,"wk inc covid prop ed visits","quantile",0.0055,NA
 "36",2026-11-21,"wk inc covid prop ed visits","quantile",0.0043,NA
 "37",2026-11-21,"wk inc covid prop ed visits","quantile",0.0111,NA
 "38",2026-11-21,"wk inc covid prop ed visits","quantile",0.0033,NA
-"39",2026-11-21,"wk inc covid prop ed visits","quantile",0.0059,NA
-"40",2026-11-21,"wk inc covid prop ed visits","quantile",0.0053,NA
+"39",2026-11-21,"wk inc covid prop ed visits","quantile",0.006,NA
+"40",2026-11-21,"wk inc covid prop ed visits","quantile",0.0052,NA
 "41",2026-11-21,"wk inc covid prop ed visits","quantile",0.0092,NA
 "42",2026-11-21,"wk inc covid prop ed visits","quantile",0.005,NA
 "44",2026-11-21,"wk inc covid prop ed visits","quantile",0.0057,NA
-"45",2026-11-21,"wk inc covid prop ed visits","quantile",0.0111,NA
+"45",2026-11-21,"wk inc covid prop ed visits","quantile",0.0112,NA
 "46",2026-11-21,"wk inc covid prop ed visits","quantile",0.0055,NA
 "47",2026-11-21,"wk inc covid prop ed visits","quantile",0.0126,NA
 "48",2026-11-21,"wk inc covid prop ed visits","quantile",0.0062,NA
-"49",2026-11-21,"wk inc covid prop ed visits","quantile",0.0088,NA
-"50",2026-11-21,"wk inc covid prop ed visits","quantile",0.0048,NA
+"49",2026-11-21,"wk inc covid prop ed visits","quantile",0.0087,NA
+"50",2026-11-21,"wk inc covid prop ed visits","quantile",0.005,NA
 "51",2026-11-21,"wk inc covid prop ed visits","quantile",0.0096,NA
 "53",2026-11-21,"wk inc covid prop ed visits","quantile",0.0081,NA
 "54",2026-11-21,"wk inc covid prop ed visits","quantile",0.016,NA
 "55",2026-11-21,"wk inc covid prop ed visits","quantile",0.0036,NA
 "56",2026-11-21,"wk inc covid prop ed visits","quantile",0.0113,NA
-"US",2026-11-21,"wk inc covid hosp","sample",5867,NA
+"US",2026-11-21,"wk inc covid hosp","sample",5872,NA
 "01",2026-11-21,"wk inc covid hosp","sample",139,NA
 "02",2026-11-21,"wk inc covid hosp","sample",2,NA
 "04",2026-11-21,"wk inc covid hosp","sample",117,NA
 "05",2026-11-21,"wk inc covid hosp","sample",47,NA
-"06",2026-11-21,"wk inc covid hosp","sample",625,NA
+"06",2026-11-21,"wk inc covid hosp","sample",626,NA
 "08",2026-11-21,"wk inc covid hosp","sample",119,NA
 "09",2026-11-21,"wk inc covid hosp","sample",78,NA
 "10",2026-11-21,"wk inc covid hosp","sample",27,NA
@@ -22397,7 +22397,7 @@
 "33",2026-11-21,"wk inc covid hosp","sample",23,NA
 "34",2026-11-21,"wk inc covid hosp","sample",187,NA
 "35",2026-11-21,"wk inc covid hosp","sample",32,NA
-"36",2026-11-21,"wk inc covid hosp","sample",306,NA
+"36",2026-11-21,"wk inc covid hosp","sample",310,NA
 "37",2026-11-21,"wk inc covid hosp","sample",326,NA
 "38",2026-11-21,"wk inc covid hosp","sample",8,NA
 "39",2026-11-21,"wk inc covid hosp","sample",183,NA
@@ -22433,66 +22433,66 @@
 "16",2026-11-21,"wk inc covid prop ed visits","sample",0.012,NA
 "17",2026-11-21,"wk inc covid prop ed visits","sample",0.0049,NA
 "18",2026-11-21,"wk inc covid prop ed visits","sample",0.007,NA
-"19",2026-11-21,"wk inc covid prop ed visits","sample",0.0042,NA
-"20",2026-11-21,"wk inc covid prop ed visits","sample",0.0046,NA
+"19",2026-11-21,"wk inc covid prop ed visits","sample",0.0043,NA
+"20",2026-11-21,"wk inc covid prop ed visits","sample",0.0047,NA
 "21",2026-11-21,"wk inc covid prop ed visits","sample",0.0124,NA
-"22",2026-11-21,"wk inc covid prop ed visits","sample",0.0088,NA
+"22",2026-11-21,"wk inc covid prop ed visits","sample",0.0089,NA
 "23",2026-11-21,"wk inc covid prop ed visits","sample",0.0047,NA
 "24",2026-11-21,"wk inc covid prop ed visits","sample",0.0069,NA
 "25",2026-11-21,"wk inc covid prop ed visits","sample",0.0071,NA
 "26",2026-11-21,"wk inc covid prop ed visits","sample",0.0043,NA
 "27",2026-11-21,"wk inc covid prop ed visits","sample",0.006,NA
 "28",2026-11-21,"wk inc covid prop ed visits","sample",0.0104,NA
-"29",2026-11-21,"wk inc covid prop ed visits","sample",0.0072,NA
+"29",2026-11-21,"wk inc covid prop ed visits","sample",0.0073,NA
 "30",2026-11-21,"wk inc covid prop ed visits","sample",0.0091,NA
-"31",2026-11-21,"wk inc covid prop ed visits","sample",0.0034,NA
-"32",2026-11-21,"wk inc covid prop ed visits","sample",0.0066,NA
-"33",2026-11-21,"wk inc covid prop ed visits","sample",0.0064,NA
+"31",2026-11-21,"wk inc covid prop ed visits","sample",0.0035,NA
+"32",2026-11-21,"wk inc covid prop ed visits","sample",0.0067,NA
+"33",2026-11-21,"wk inc covid prop ed visits","sample",0.0065,NA
 "34",2026-11-21,"wk inc covid prop ed visits","sample",0.0063,NA
 "35",2026-11-21,"wk inc covid prop ed visits","sample",0.0055,NA
 "36",2026-11-21,"wk inc covid prop ed visits","sample",0.0043,NA
 "37",2026-11-21,"wk inc covid prop ed visits","sample",0.0111,NA
 "38",2026-11-21,"wk inc covid prop ed visits","sample",0.0033,NA
-"39",2026-11-21,"wk inc covid prop ed visits","sample",0.0059,NA
-"40",2026-11-21,"wk inc covid prop ed visits","sample",0.0053,NA
+"39",2026-11-21,"wk inc covid prop ed visits","sample",0.006,NA
+"40",2026-11-21,"wk inc covid prop ed visits","sample",0.0052,NA
 "41",2026-11-21,"wk inc covid prop ed visits","sample",0.0092,NA
 "42",2026-11-21,"wk inc covid prop ed visits","sample",0.005,NA
 "44",2026-11-21,"wk inc covid prop ed visits","sample",0.0057,NA
-"45",2026-11-21,"wk inc covid prop ed visits","sample",0.0111,NA
+"45",2026-11-21,"wk inc covid prop ed visits","sample",0.0112,NA
 "46",2026-11-21,"wk inc covid prop ed visits","sample",0.0055,NA
 "47",2026-11-21,"wk inc covid prop ed visits","sample",0.0126,NA
 "48",2026-11-21,"wk inc covid prop ed visits","sample",0.0062,NA
-"49",2026-11-21,"wk inc covid prop ed visits","sample",0.0088,NA
-"50",2026-11-21,"wk inc covid prop ed visits","sample",0.0048,NA
+"49",2026-11-21,"wk inc covid prop ed visits","sample",0.0087,NA
+"50",2026-11-21,"wk inc covid prop ed visits","sample",0.005,NA
 "51",2026-11-21,"wk inc covid prop ed visits","sample",0.0096,NA
 "53",2026-11-21,"wk inc covid prop ed visits","sample",0.0081,NA
 "54",2026-11-21,"wk inc covid prop ed visits","sample",0.016,NA
 "55",2026-11-21,"wk inc covid prop ed visits","sample",0.0036,NA
 "56",2026-11-21,"wk inc covid prop ed visits","sample",0.0113,NA
-"US",2026-11-28,"wk inc covid hosp","quantile",6898,NA
+"US",2026-11-28,"wk inc covid hosp","quantile",6930,NA
 "01",2026-11-28,"wk inc covid hosp","quantile",158,NA
 "02",2026-11-28,"wk inc covid hosp","quantile",14,NA
-"04",2026-11-28,"wk inc covid hosp","quantile",124,NA
-"05",2026-11-28,"wk inc covid hosp","quantile",46,NA
-"06",2026-11-28,"wk inc covid hosp","quantile",605,NA
+"04",2026-11-28,"wk inc covid hosp","quantile",126,NA
+"05",2026-11-28,"wk inc covid hosp","quantile",48,NA
+"06",2026-11-28,"wk inc covid hosp","quantile",607,NA
 "08",2026-11-28,"wk inc covid hosp","quantile",133,NA
 "09",2026-11-28,"wk inc covid hosp","quantile",78,NA
 "10",2026-11-28,"wk inc covid hosp","quantile",28,NA
 "11",2026-11-28,"wk inc covid hosp","quantile",15,NA
 "12",2026-11-28,"wk inc covid hosp","quantile",566,NA
-"13",2026-11-28,"wk inc covid hosp","quantile",179,NA
+"13",2026-11-28,"wk inc covid hosp","quantile",180,NA
 "15",2026-11-28,"wk inc covid hosp","quantile",11,NA
 "16",2026-11-28,"wk inc covid hosp","quantile",26,NA
-"17",2026-11-28,"wk inc covid hosp","quantile",163,NA
+"17",2026-11-28,"wk inc covid hosp","quantile",165,NA
 "18",2026-11-28,"wk inc covid hosp","quantile",165,NA
 "19",2026-11-28,"wk inc covid hosp","quantile",27,NA
-"20",2026-11-28,"wk inc covid hosp","quantile",51,NA
-"21",2026-11-28,"wk inc covid hosp","quantile",179,NA
+"20",2026-11-28,"wk inc covid hosp","quantile",53,NA
+"21",2026-11-28,"wk inc covid hosp","quantile",192,NA
 "22",2026-11-28,"wk inc covid hosp","quantile",114,NA
 "23",2026-11-28,"wk inc covid hosp","quantile",16,NA
 "24",2026-11-28,"wk inc covid hosp","quantile",83,NA
 "25",2026-11-28,"wk inc covid hosp","quantile",140,NA
-"26",2026-11-28,"wk inc covid hosp","quantile",145,NA
+"26",2026-11-28,"wk inc covid hosp","quantile",151,NA
 "27",2026-11-28,"wk inc covid hosp","quantile",59,NA
 "28",2026-11-28,"wk inc covid hosp","quantile",92,NA
 "29",2026-11-28,"wk inc covid hosp","quantile",108,NA
@@ -22502,11 +22502,11 @@
 "33",2026-11-28,"wk inc covid hosp","quantile",24,NA
 "34",2026-11-28,"wk inc covid hosp","quantile",227,NA
 "35",2026-11-28,"wk inc covid hosp","quantile",21,NA
-"36",2026-11-28,"wk inc covid hosp","quantile",352,NA
+"36",2026-11-28,"wk inc covid hosp","quantile",353,NA
 "37",2026-11-28,"wk inc covid hosp","quantile",427,NA
 "38",2026-11-28,"wk inc covid hosp","quantile",15,NA
 "39",2026-11-28,"wk inc covid hosp","quantile",291,NA
-"40",2026-11-28,"wk inc covid hosp","quantile",61,NA
+"40",2026-11-28,"wk inc covid hosp","quantile",63,NA
 "41",2026-11-28,"wk inc covid hosp","quantile",84,NA
 "42",2026-11-28,"wk inc covid hosp","quantile",452,NA
 "44",2026-11-28,"wk inc covid hosp","quantile",37,NA
@@ -22517,44 +22517,44 @@
 "49",2026-11-28,"wk inc covid hosp","quantile",36,NA
 "50",2026-11-28,"wk inc covid hosp","quantile",9,NA
 "51",2026-11-28,"wk inc covid hosp","quantile",160,NA
-"53",2026-11-28,"wk inc covid hosp","quantile",180,NA
+"53",2026-11-28,"wk inc covid hosp","quantile",178,NA
 "54",2026-11-28,"wk inc covid hosp","quantile",80,NA
-"55",2026-11-28,"wk inc covid hosp","quantile",60,NA
+"55",2026-11-28,"wk inc covid hosp","quantile",61,NA
 "56",2026-11-28,"wk inc covid hosp","quantile",16,NA
 "72",2026-11-28,"wk inc covid hosp","quantile",51,NA
-"US",2026-11-28,"wk inc covid prop ed visits","quantile",0.0085,NA
+"US",2026-11-28,"wk inc covid prop ed visits","quantile",0.0086,NA
 "01",2026-11-28,"wk inc covid prop ed visits","quantile",0.0086,NA
 "02",2026-11-28,"wk inc covid prop ed visits","quantile",0.0055,NA
 "04",2026-11-28,"wk inc covid prop ed visits","quantile",0.008,NA
-"05",2026-11-28,"wk inc covid prop ed visits","quantile",0.015,NA
-"06",2026-11-28,"wk inc covid prop ed visits","quantile",0.0042,NA
+"05",2026-11-28,"wk inc covid prop ed visits","quantile",0.0152,NA
+"06",2026-11-28,"wk inc covid prop ed visits","quantile",0.0043,NA
 "08",2026-11-28,"wk inc covid prop ed visits","quantile",0.0107,NA
 "09",2026-11-28,"wk inc covid prop ed visits","quantile",0.0102,NA
 "10",2026-11-28,"wk inc covid prop ed visits","quantile",0.0127,NA
-"11",2026-11-28,"wk inc covid prop ed visits","quantile",0.0044,NA
-"12",2026-11-28,"wk inc covid prop ed visits","quantile",0.0073,NA
+"11",2026-11-28,"wk inc covid prop ed visits","quantile",0.0047,NA
+"12",2026-11-28,"wk inc covid prop ed visits","quantile",0.0075,NA
 "13",2026-11-28,"wk inc covid prop ed visits","quantile",0.0085,NA
 "15",2026-11-28,"wk inc covid prop ed visits","quantile",0.0056,NA
-"16",2026-11-28,"wk inc covid prop ed visits","quantile",0.0135,NA
-"17",2026-11-28,"wk inc covid prop ed visits","quantile",0.0067,NA
+"16",2026-11-28,"wk inc covid prop ed visits","quantile",0.0136,NA
+"17",2026-11-28,"wk inc covid prop ed visits","quantile",0.0068,NA
 "18",2026-11-28,"wk inc covid prop ed visits","quantile",0.0105,NA
 "19",2026-11-28,"wk inc covid prop ed visits","quantile",0.0054,NA
 "20",2026-11-28,"wk inc covid prop ed visits","quantile",0.0065,NA
-"21",2026-11-28,"wk inc covid prop ed visits","quantile",0.0161,NA
-"22",2026-11-28,"wk inc covid prop ed visits","quantile",0.0093,NA
-"23",2026-11-28,"wk inc covid prop ed visits","quantile",0.0095,NA
-"24",2026-11-28,"wk inc covid prop ed visits","quantile",0.0086,NA
+"21",2026-11-28,"wk inc covid prop ed visits","quantile",0.0162,NA
+"22",2026-11-28,"wk inc covid prop ed visits","quantile",0.0094,NA
+"23",2026-11-28,"wk inc covid prop ed visits","quantile",0.0098,NA
+"24",2026-11-28,"wk inc covid prop ed visits","quantile",0.0087,NA
 "25",2026-11-28,"wk inc covid prop ed visits","quantile",0.0087,NA
 "26",2026-11-28,"wk inc covid prop ed visits","quantile",0.0071,NA
-"27",2026-11-28,"wk inc covid prop ed visits","quantile",0.0068,NA
-"28",2026-11-28,"wk inc covid prop ed visits","quantile",0.0145,NA
-"29",2026-11-28,"wk inc covid prop ed visits","quantile",0.0091,NA
-"30",2026-11-28,"wk inc covid prop ed visits","quantile",0.0112,NA
+"27",2026-11-28,"wk inc covid prop ed visits","quantile",0.007,NA
+"28",2026-11-28,"wk inc covid prop ed visits","quantile",0.0146,NA
+"29",2026-11-28,"wk inc covid prop ed visits","quantile",0.0092,NA
+"30",2026-11-28,"wk inc covid prop ed visits","quantile",0.0113,NA
 "31",2026-11-28,"wk inc covid prop ed visits","quantile",0.005,NA
-"32",2026-11-28,"wk inc covid prop ed visits","quantile",0.0087,NA
+"32",2026-11-28,"wk inc covid prop ed visits","quantile",0.0088,NA
 "33",2026-11-28,"wk inc covid prop ed visits","quantile",0.008,NA
-"34",2026-11-28,"wk inc covid prop ed visits","quantile",0.0074,NA
-"35",2026-11-28,"wk inc covid prop ed visits","quantile",0.006,NA
+"34",2026-11-28,"wk inc covid prop ed visits","quantile",0.0075,NA
+"35",2026-11-28,"wk inc covid prop ed visits","quantile",0.0061,NA
 "36",2026-11-28,"wk inc covid prop ed visits","quantile",0.0057,NA
 "37",2026-11-28,"wk inc covid prop ed visits","quantile",0.0143,NA
 "38",2026-11-28,"wk inc covid prop ed visits","quantile",0.006,NA
@@ -22563,41 +22563,41 @@
 "41",2026-11-28,"wk inc covid prop ed visits","quantile",0.0092,NA
 "42",2026-11-28,"wk inc covid prop ed visits","quantile",0.0069,NA
 "44",2026-11-28,"wk inc covid prop ed visits","quantile",0.0084,NA
-"45",2026-11-28,"wk inc covid prop ed visits","quantile",0.0132,NA
-"46",2026-11-28,"wk inc covid prop ed visits","quantile",0.0075,NA
+"45",2026-11-28,"wk inc covid prop ed visits","quantile",0.0133,NA
+"46",2026-11-28,"wk inc covid prop ed visits","quantile",0.0076,NA
 "47",2026-11-28,"wk inc covid prop ed visits","quantile",0.0163,NA
 "48",2026-11-28,"wk inc covid prop ed visits","quantile",0.0068,NA
 "49",2026-11-28,"wk inc covid prop ed visits","quantile",0.0092,NA
 "50",2026-11-28,"wk inc covid prop ed visits","quantile",0.0066,NA
-"51",2026-11-28,"wk inc covid prop ed visits","quantile",0.0134,NA
+"51",2026-11-28,"wk inc covid prop ed visits","quantile",0.0135,NA
 "53",2026-11-28,"wk inc covid prop ed visits","quantile",0.0102,NA
-"54",2026-11-28,"wk inc covid prop ed visits","quantile",0.0218,NA
+"54",2026-11-28,"wk inc covid prop ed visits","quantile",0.022,NA
 "55",2026-11-28,"wk inc covid prop ed visits","quantile",0.0051,NA
 "56",2026-11-28,"wk inc covid prop ed visits","quantile",0.0148,NA
-"US",2026-11-28,"wk inc covid hosp","sample",6898,NA
+"US",2026-11-28,"wk inc covid hosp","sample",6930,NA
 "01",2026-11-28,"wk inc covid hosp","sample",158,NA
 "02",2026-11-28,"wk inc covid hosp","sample",14,NA
-"04",2026-11-28,"wk inc covid hosp","sample",124,NA
-"05",2026-11-28,"wk inc covid hosp","sample",46,NA
-"06",2026-11-28,"wk inc covid hosp","sample",605,NA
+"04",2026-11-28,"wk inc covid hosp","sample",126,NA
+"05",2026-11-28,"wk inc covid hosp","sample",48,NA
+"06",2026-11-28,"wk inc covid hosp","sample",607,NA
 "08",2026-11-28,"wk inc covid hosp","sample",133,NA
 "09",2026-11-28,"wk inc covid hosp","sample",78,NA
 "10",2026-11-28,"wk inc covid hosp","sample",28,NA
 "11",2026-11-28,"wk inc covid hosp","sample",15,NA
 "12",2026-11-28,"wk inc covid hosp","sample",566,NA
-"13",2026-11-28,"wk inc covid hosp","sample",179,NA
+"13",2026-11-28,"wk inc covid hosp","sample",180,NA
 "15",2026-11-28,"wk inc covid hosp","sample",11,NA
 "16",2026-11-28,"wk inc covid hosp","sample",26,NA
-"17",2026-11-28,"wk inc covid hosp","sample",163,NA
+"17",2026-11-28,"wk inc covid hosp","sample",165,NA
 "18",2026-11-28,"wk inc covid hosp","sample",165,NA
 "19",2026-11-28,"wk inc covid hosp","sample",27,NA
-"20",2026-11-28,"wk inc covid hosp","sample",51,NA
-"21",2026-11-28,"wk inc covid hosp","sample",179,NA
+"20",2026-11-28,"wk inc covid hosp","sample",53,NA
+"21",2026-11-28,"wk inc covid hosp","sample",192,NA
 "22",2026-11-28,"wk inc covid hosp","sample",114,NA
 "23",2026-11-28,"wk inc covid hosp","sample",16,NA
 "24",2026-11-28,"wk inc covid hosp","sample",83,NA
 "25",2026-11-28,"wk inc covid hosp","sample",140,NA
-"26",2026-11-28,"wk inc covid hosp","sample",145,NA
+"26",2026-11-28,"wk inc covid hosp","sample",151,NA
 "27",2026-11-28,"wk inc covid hosp","sample",59,NA
 "28",2026-11-28,"wk inc covid hosp","sample",92,NA
 "29",2026-11-28,"wk inc covid hosp","sample",108,NA
@@ -22607,11 +22607,11 @@
 "33",2026-11-28,"wk inc covid hosp","sample",24,NA
 "34",2026-11-28,"wk inc covid hosp","sample",227,NA
 "35",2026-11-28,"wk inc covid hosp","sample",21,NA
-"36",2026-11-28,"wk inc covid hosp","sample",352,NA
+"36",2026-11-28,"wk inc covid hosp","sample",353,NA
 "37",2026-11-28,"wk inc covid hosp","sample",427,NA
 "38",2026-11-28,"wk inc covid hosp","sample",15,NA
 "39",2026-11-28,"wk inc covid hosp","sample",291,NA
-"40",2026-11-28,"wk inc covid hosp","sample",61,NA
+"40",2026-11-28,"wk inc covid hosp","sample",63,NA
 "41",2026-11-28,"wk inc covid hosp","sample",84,NA
 "42",2026-11-28,"wk inc covid hosp","sample",452,NA
 "44",2026-11-28,"wk inc covid hosp","sample",37,NA
@@ -22622,44 +22622,44 @@
 "49",2026-11-28,"wk inc covid hosp","sample",36,NA
 "50",2026-11-28,"wk inc covid hosp","sample",9,NA
 "51",2026-11-28,"wk inc covid hosp","sample",160,NA
-"53",2026-11-28,"wk inc covid hosp","sample",180,NA
+"53",2026-11-28,"wk inc covid hosp","sample",178,NA
 "54",2026-11-28,"wk inc covid hosp","sample",80,NA
-"55",2026-11-28,"wk inc covid hosp","sample",60,NA
+"55",2026-11-28,"wk inc covid hosp","sample",61,NA
 "56",2026-11-28,"wk inc covid hosp","sample",16,NA
 "72",2026-11-28,"wk inc covid hosp","sample",51,NA
-"US",2026-11-28,"wk inc covid prop ed visits","sample",0.0085,NA
+"US",2026-11-28,"wk inc covid prop ed visits","sample",0.0086,NA
 "01",2026-11-28,"wk inc covid prop ed visits","sample",0.0086,NA
 "02",2026-11-28,"wk inc covid prop ed visits","sample",0.0055,NA
 "04",2026-11-28,"wk inc covid prop ed visits","sample",0.008,NA
-"05",2026-11-28,"wk inc covid prop ed visits","sample",0.015,NA
-"06",2026-11-28,"wk inc covid prop ed visits","sample",0.0042,NA
+"05",2026-11-28,"wk inc covid prop ed visits","sample",0.0152,NA
+"06",2026-11-28,"wk inc covid prop ed visits","sample",0.0043,NA
 "08",2026-11-28,"wk inc covid prop ed visits","sample",0.0107,NA
 "09",2026-11-28,"wk inc covid prop ed visits","sample",0.0102,NA
 "10",2026-11-28,"wk inc covid prop ed visits","sample",0.0127,NA
-"11",2026-11-28,"wk inc covid prop ed visits","sample",0.0044,NA
-"12",2026-11-28,"wk inc covid prop ed visits","sample",0.0073,NA
+"11",2026-11-28,"wk inc covid prop ed visits","sample",0.0047,NA
+"12",2026-11-28,"wk inc covid prop ed visits","sample",0.0075,NA
 "13",2026-11-28,"wk inc covid prop ed visits","sample",0.0085,NA
 "15",2026-11-28,"wk inc covid prop ed visits","sample",0.0056,NA
-"16",2026-11-28,"wk inc covid prop ed visits","sample",0.0135,NA
-"17",2026-11-28,"wk inc covid prop ed visits","sample",0.0067,NA
+"16",2026-11-28,"wk inc covid prop ed visits","sample",0.0136,NA
+"17",2026-11-28,"wk inc covid prop ed visits","sample",0.0068,NA
 "18",2026-11-28,"wk inc covid prop ed visits","sample",0.0105,NA
 "19",2026-11-28,"wk inc covid prop ed visits","sample",0.0054,NA
 "20",2026-11-28,"wk inc covid prop ed visits","sample",0.0065,NA
-"21",2026-11-28,"wk inc covid prop ed visits","sample",0.0161,NA
-"22",2026-11-28,"wk inc covid prop ed visits","sample",0.0093,NA
-"23",2026-11-28,"wk inc covid prop ed visits","sample",0.0095,NA
-"24",2026-11-28,"wk inc covid prop ed visits","sample",0.0086,NA
+"21",2026-11-28,"wk inc covid prop ed visits","sample",0.0162,NA
+"22",2026-11-28,"wk inc covid prop ed visits","sample",0.0094,NA
+"23",2026-11-28,"wk inc covid prop ed visits","sample",0.0098,NA
+"24",2026-11-28,"wk inc covid prop ed visits","sample",0.0087,NA
 "25",2026-11-28,"wk inc covid prop ed visits","sample",0.0087,NA
 "26",2026-11-28,"wk inc covid prop ed visits","sample",0.0071,NA
-"27",2026-11-28,"wk inc covid prop ed visits","sample",0.0068,NA
-"28",2026-11-28,"wk inc covid prop ed visits","sample",0.0145,NA
-"29",2026-11-28,"wk inc covid prop ed visits","sample",0.0091,NA
-"30",2026-11-28,"wk inc covid prop ed visits","sample",0.0112,NA
+"27",2026-11-28,"wk inc covid prop ed visits","sample",0.007,NA
+"28",2026-11-28,"wk inc covid prop ed visits","sample",0.0146,NA
+"29",2026-11-28,"wk inc covid prop ed visits","sample",0.0092,NA
+"30",2026-11-28,"wk inc covid prop ed visits","sample",0.0113,NA
 "31",2026-11-28,"wk inc covid prop ed visits","sample",0.005,NA
-"32",2026-11-28,"wk inc covid prop ed visits","sample",0.0087,NA
+"32",2026-11-28,"wk inc covid prop ed visits","sample",0.0088,NA
 "33",2026-11-28,"wk inc covid prop ed visits","sample",0.008,NA
-"34",2026-11-28,"wk inc covid prop ed visits","sample",0.0074,NA
-"35",2026-11-28,"wk inc covid prop ed visits","sample",0.006,NA
+"34",2026-11-28,"wk inc covid prop ed visits","sample",0.0075,NA
+"35",2026-11-28,"wk inc covid prop ed visits","sample",0.0061,NA
 "36",2026-11-28,"wk inc covid prop ed visits","sample",0.0057,NA
 "37",2026-11-28,"wk inc covid prop ed visits","sample",0.0143,NA
 "38",2026-11-28,"wk inc covid prop ed visits","sample",0.006,NA
@@ -22668,434 +22668,644 @@
 "41",2026-11-28,"wk inc covid prop ed visits","sample",0.0092,NA
 "42",2026-11-28,"wk inc covid prop ed visits","sample",0.0069,NA
 "44",2026-11-28,"wk inc covid prop ed visits","sample",0.0084,NA
-"45",2026-11-28,"wk inc covid prop ed visits","sample",0.0132,NA
-"46",2026-11-28,"wk inc covid prop ed visits","sample",0.0075,NA
+"45",2026-11-28,"wk inc covid prop ed visits","sample",0.0133,NA
+"46",2026-11-28,"wk inc covid prop ed visits","sample",0.0076,NA
 "47",2026-11-28,"wk inc covid prop ed visits","sample",0.0163,NA
 "48",2026-11-28,"wk inc covid prop ed visits","sample",0.0068,NA
 "49",2026-11-28,"wk inc covid prop ed visits","sample",0.0092,NA
 "50",2026-11-28,"wk inc covid prop ed visits","sample",0.0066,NA
-"51",2026-11-28,"wk inc covid prop ed visits","sample",0.0134,NA
+"51",2026-11-28,"wk inc covid prop ed visits","sample",0.0135,NA
 "53",2026-11-28,"wk inc covid prop ed visits","sample",0.0102,NA
-"54",2026-11-28,"wk inc covid prop ed visits","sample",0.0218,NA
+"54",2026-11-28,"wk inc covid prop ed visits","sample",0.022,NA
 "55",2026-11-28,"wk inc covid prop ed visits","sample",0.0051,NA
 "56",2026-11-28,"wk inc covid prop ed visits","sample",0.0148,NA
-"US",2026-12-05,"wk inc covid hosp","quantile",9026,NA
+"US",2026-12-05,"wk inc covid hosp","quantile",9142,NA
 "01",2026-12-05,"wk inc covid hosp","quantile",232,NA
 "02",2026-12-05,"wk inc covid hosp","quantile",10,NA
-"04",2026-12-05,"wk inc covid hosp","quantile",179,NA
-"05",2026-12-05,"wk inc covid hosp","quantile",93,NA
-"06",2026-12-05,"wk inc covid hosp","quantile",658,NA
+"04",2026-12-05,"wk inc covid hosp","quantile",184,NA
+"05",2026-12-05,"wk inc covid hosp","quantile",94,NA
+"06",2026-12-05,"wk inc covid hosp","quantile",660,NA
 "08",2026-12-05,"wk inc covid hosp","quantile",201,NA
 "09",2026-12-05,"wk inc covid hosp","quantile",117,NA
 "10",2026-12-05,"wk inc covid hosp","quantile",37,NA
 "11",2026-12-05,"wk inc covid hosp","quantile",19,NA
-"12",2026-12-05,"wk inc covid hosp","quantile",612,NA
-"13",2026-12-05,"wk inc covid hosp","quantile",201,NA
+"12",2026-12-05,"wk inc covid hosp","quantile",613,NA
+"13",2026-12-05,"wk inc covid hosp","quantile",206,NA
 "15",2026-12-05,"wk inc covid hosp","quantile",10,NA
-"16",2026-12-05,"wk inc covid hosp","quantile",47,NA
-"17",2026-12-05,"wk inc covid hosp","quantile",280,NA
-"18",2026-12-05,"wk inc covid hosp","quantile",234,NA
+"16",2026-12-05,"wk inc covid hosp","quantile",49,NA
+"17",2026-12-05,"wk inc covid hosp","quantile",286,NA
+"18",2026-12-05,"wk inc covid hosp","quantile",237,NA
 "19",2026-12-05,"wk inc covid hosp","quantile",51,NA
-"20",2026-12-05,"wk inc covid hosp","quantile",91,NA
-"21",2026-12-05,"wk inc covid hosp","quantile",228,NA
+"20",2026-12-05,"wk inc covid hosp","quantile",92,NA
+"21",2026-12-05,"wk inc covid hosp","quantile",245,NA
 "22",2026-12-05,"wk inc covid hosp","quantile",148,NA
 "23",2026-12-05,"wk inc covid hosp","quantile",33,NA
 "24",2026-12-05,"wk inc covid hosp","quantile",107,NA
 "25",2026-12-05,"wk inc covid hosp","quantile",155,NA
-"26",2026-12-05,"wk inc covid hosp","quantile",201,NA
+"26",2026-12-05,"wk inc covid hosp","quantile",215,NA
 "27",2026-12-05,"wk inc covid hosp","quantile",109,NA
 "28",2026-12-05,"wk inc covid hosp","quantile",112,NA
-"29",2026-12-05,"wk inc covid hosp","quantile",205,NA
+"29",2026-12-05,"wk inc covid hosp","quantile",210,NA
 "30",2026-12-05,"wk inc covid hosp","quantile",48,NA
-"31",2026-12-05,"wk inc covid hosp","quantile",32,NA
+"31",2026-12-05,"wk inc covid hosp","quantile",34,NA
 "32",2026-12-05,"wk inc covid hosp","quantile",39,NA
 "33",2026-12-05,"wk inc covid hosp","quantile",42,NA
 "34",2026-12-05,"wk inc covid hosp","quantile",277,NA
 "35",2026-12-05,"wk inc covid hosp","quantile",32,NA
-"36",2026-12-05,"wk inc covid hosp","quantile",436,NA
-"37",2026-12-05,"wk inc covid hosp","quantile",522,NA
+"36",2026-12-05,"wk inc covid hosp","quantile",451,NA
+"37",2026-12-05,"wk inc covid hosp","quantile",523,NA
 "38",2026-12-05,"wk inc covid hosp","quantile",10,NA
 "39",2026-12-05,"wk inc covid hosp","quantile",434,NA
-"40",2026-12-05,"wk inc covid hosp","quantile",86,NA
-"41",2026-12-05,"wk inc covid hosp","quantile",91,NA
-"42",2026-12-05,"wk inc covid hosp","quantile",610,NA
+"40",2026-12-05,"wk inc covid hosp","quantile",87,NA
+"41",2026-12-05,"wk inc covid hosp","quantile",96,NA
+"42",2026-12-05,"wk inc covid hosp","quantile",624,NA
 "44",2026-12-05,"wk inc covid hosp","quantile",50,NA
 "45",2026-12-05,"wk inc covid hosp","quantile",208,NA
 "46",2026-12-05,"wk inc covid hosp","quantile",22,NA
-"47",2026-12-05,"wk inc covid hosp","quantile",416,NA
-"48",2026-12-05,"wk inc covid hosp","quantile",543,NA
+"47",2026-12-05,"wk inc covid hosp","quantile",417,NA
+"48",2026-12-05,"wk inc covid hosp","quantile",547,NA
 "49",2026-12-05,"wk inc covid hosp","quantile",69,NA
 "50",2026-12-05,"wk inc covid hosp","quantile",14,NA
-"51",2026-12-05,"wk inc covid hosp","quantile",216,NA
+"51",2026-12-05,"wk inc covid hosp","quantile",226,NA
 "53",2026-12-05,"wk inc covid hosp","quantile",129,NA
 "54",2026-12-05,"wk inc covid hosp","quantile",124,NA
-"55",2026-12-05,"wk inc covid hosp","quantile",116,NA
+"55",2026-12-05,"wk inc covid hosp","quantile",117,NA
 "56",2026-12-05,"wk inc covid hosp","quantile",13,NA
 "72",2026-12-05,"wk inc covid hosp","quantile",77,NA
 "US",2026-12-05,"wk inc covid prop ed visits","quantile",0.0101,NA
-"01",2026-12-05,"wk inc covid prop ed visits","quantile",0.0092,NA
-"02",2026-12-05,"wk inc covid prop ed visits","quantile",0.0063,NA
-"04",2026-12-05,"wk inc covid prop ed visits","quantile",0.0092,NA
-"05",2026-12-05,"wk inc covid prop ed visits","quantile",0.0149,NA
+"01",2026-12-05,"wk inc covid prop ed visits","quantile",0.0097,NA
+"02",2026-12-05,"wk inc covid prop ed visits","quantile",0.0066,NA
+"04",2026-12-05,"wk inc covid prop ed visits","quantile",0.0093,NA
+"05",2026-12-05,"wk inc covid prop ed visits","quantile",0.0154,NA
 "06",2026-12-05,"wk inc covid prop ed visits","quantile",0.0045,NA
 "08",2026-12-05,"wk inc covid prop ed visits","quantile",0.0136,NA
-"09",2026-12-05,"wk inc covid prop ed visits","quantile",0.0124,NA
+"09",2026-12-05,"wk inc covid prop ed visits","quantile",0.0125,NA
 "10",2026-12-05,"wk inc covid prop ed visits","quantile",0.009,NA
-"11",2026-12-05,"wk inc covid prop ed visits","quantile",0.0075,NA
+"11",2026-12-05,"wk inc covid prop ed visits","quantile",0.0078,NA
 "12",2026-12-05,"wk inc covid prop ed visits","quantile",NA,NA
 "13",2026-12-05,"wk inc covid prop ed visits","quantile",0.0092,NA
 "15",2026-12-05,"wk inc covid prop ed visits","quantile",0.0062,NA
-"16",2026-12-05,"wk inc covid prop ed visits","quantile",0.0134,NA
-"17",2026-12-05,"wk inc covid prop ed visits","quantile",0.0089,NA
-"18",2026-12-05,"wk inc covid prop ed visits","quantile",0.0129,NA
-"19",2026-12-05,"wk inc covid prop ed visits","quantile",0.007,NA
-"20",2026-12-05,"wk inc covid prop ed visits","quantile",0.0087,NA
-"21",2026-12-05,"wk inc covid prop ed visits","quantile",0.0171,NA
-"22",2026-12-05,"wk inc covid prop ed visits","quantile",0.011,NA
-"23",2026-12-05,"wk inc covid prop ed visits","quantile",0.0085,NA
+"16",2026-12-05,"wk inc covid prop ed visits","quantile",0.0135,NA
+"17",2026-12-05,"wk inc covid prop ed visits","quantile",0.0091,NA
+"18",2026-12-05,"wk inc covid prop ed visits","quantile",0.0128,NA
+"19",2026-12-05,"wk inc covid prop ed visits","quantile",0.0071,NA
+"20",2026-12-05,"wk inc covid prop ed visits","quantile",0.0088,NA
+"21",2026-12-05,"wk inc covid prop ed visits","quantile",0.0176,NA
+"22",2026-12-05,"wk inc covid prop ed visits","quantile",0.0111,NA
+"23",2026-12-05,"wk inc covid prop ed visits","quantile",0.0087,NA
 "24",2026-12-05,"wk inc covid prop ed visits","quantile",0.0109,NA
-"25",2026-12-05,"wk inc covid prop ed visits","quantile",0.011,NA
-"26",2026-12-05,"wk inc covid prop ed visits","quantile",0.0096,NA
+"25",2026-12-05,"wk inc covid prop ed visits","quantile",0.0112,NA
+"26",2026-12-05,"wk inc covid prop ed visits","quantile",0.0097,NA
 "27",2026-12-05,"wk inc covid prop ed visits","quantile",0.0102,NA
-"28",2026-12-05,"wk inc covid prop ed visits","quantile",0.0149,NA
-"29",2026-12-05,"wk inc covid prop ed visits","quantile",0.0127,NA
-"30",2026-12-05,"wk inc covid prop ed visits","quantile",0.0142,NA
-"31",2026-12-05,"wk inc covid prop ed visits","quantile",0.0065,NA
-"32",2026-12-05,"wk inc covid prop ed visits","quantile",0.0073,NA
-"33",2026-12-05,"wk inc covid prop ed visits","quantile",0.0108,NA
-"34",2026-12-05,"wk inc covid prop ed visits","quantile",0.0096,NA
+"28",2026-12-05,"wk inc covid prop ed visits","quantile",0.015,NA
+"29",2026-12-05,"wk inc covid prop ed visits","quantile",0.0129,NA
+"30",2026-12-05,"wk inc covid prop ed visits","quantile",0.0145,NA
+"31",2026-12-05,"wk inc covid prop ed visits","quantile",0.0066,NA
+"32",2026-12-05,"wk inc covid prop ed visits","quantile",0.0074,NA
+"33",2026-12-05,"wk inc covid prop ed visits","quantile",0.0109,NA
+"34",2026-12-05,"wk inc covid prop ed visits","quantile",0.0098,NA
 "35",2026-12-05,"wk inc covid prop ed visits","quantile",0.0107,NA
-"36",2026-12-05,"wk inc covid prop ed visits","quantile",0.0061,NA
-"37",2026-12-05,"wk inc covid prop ed visits","quantile",0.0152,NA
+"36",2026-12-05,"wk inc covid prop ed visits","quantile",0.0062,NA
+"37",2026-12-05,"wk inc covid prop ed visits","quantile",0.0155,NA
 "38",2026-12-05,"wk inc covid prop ed visits","quantile",0.0067,NA
-"39",2026-12-05,"wk inc covid prop ed visits","quantile",0.0119,NA
+"39",2026-12-05,"wk inc covid prop ed visits","quantile",0.012,NA
 "40",2026-12-05,"wk inc covid prop ed visits","quantile",0.0083,NA
 "41",2026-12-05,"wk inc covid prop ed visits","quantile",0.0099,NA
 "42",2026-12-05,"wk inc covid prop ed visits","quantile",0.009,NA
 "44",2026-12-05,"wk inc covid prop ed visits","quantile",0.0108,NA
 "45",2026-12-05,"wk inc covid prop ed visits","quantile",NA,NA
-"46",2026-12-05,"wk inc covid prop ed visits","quantile",0.0119,NA
-"47",2026-12-05,"wk inc covid prop ed visits","quantile",0.0188,NA
+"46",2026-12-05,"wk inc covid prop ed visits","quantile",0.0124,NA
+"47",2026-12-05,"wk inc covid prop ed visits","quantile",0.019,NA
 "48",2026-12-05,"wk inc covid prop ed visits","quantile",0.0075,NA
 "49",2026-12-05,"wk inc covid prop ed visits","quantile",0.0116,NA
 "50",2026-12-05,"wk inc covid prop ed visits","quantile",0.0065,NA
-"51",2026-12-05,"wk inc covid prop ed visits","quantile",0.0141,NA
-"53",2026-12-05,"wk inc covid prop ed visits","quantile",0.01,NA
-"54",2026-12-05,"wk inc covid prop ed visits","quantile",0.0248,NA
+"51",2026-12-05,"wk inc covid prop ed visits","quantile",0.0142,NA
+"53",2026-12-05,"wk inc covid prop ed visits","quantile",0.0102,NA
+"54",2026-12-05,"wk inc covid prop ed visits","quantile",0.0258,NA
 "55",2026-12-05,"wk inc covid prop ed visits","quantile",0.007,NA
-"56",2026-12-05,"wk inc covid prop ed visits","quantile",0.0179,NA
-"US",2026-12-05,"wk inc covid hosp","sample",9026,NA
+"56",2026-12-05,"wk inc covid prop ed visits","quantile",0.0184,NA
+"US",2026-12-05,"wk inc covid hosp","sample",9142,NA
 "01",2026-12-05,"wk inc covid hosp","sample",232,NA
 "02",2026-12-05,"wk inc covid hosp","sample",10,NA
-"04",2026-12-05,"wk inc covid hosp","sample",179,NA
-"05",2026-12-05,"wk inc covid hosp","sample",93,NA
-"06",2026-12-05,"wk inc covid hosp","sample",658,NA
+"04",2026-12-05,"wk inc covid hosp","sample",184,NA
+"05",2026-12-05,"wk inc covid hosp","sample",94,NA
+"06",2026-12-05,"wk inc covid hosp","sample",660,NA
 "08",2026-12-05,"wk inc covid hosp","sample",201,NA
 "09",2026-12-05,"wk inc covid hosp","sample",117,NA
 "10",2026-12-05,"wk inc covid hosp","sample",37,NA
 "11",2026-12-05,"wk inc covid hosp","sample",19,NA
-"12",2026-12-05,"wk inc covid hosp","sample",612,NA
-"13",2026-12-05,"wk inc covid hosp","sample",201,NA
+"12",2026-12-05,"wk inc covid hosp","sample",613,NA
+"13",2026-12-05,"wk inc covid hosp","sample",206,NA
 "15",2026-12-05,"wk inc covid hosp","sample",10,NA
-"16",2026-12-05,"wk inc covid hosp","sample",47,NA
-"17",2026-12-05,"wk inc covid hosp","sample",280,NA
-"18",2026-12-05,"wk inc covid hosp","sample",234,NA
+"16",2026-12-05,"wk inc covid hosp","sample",49,NA
+"17",2026-12-05,"wk inc covid hosp","sample",286,NA
+"18",2026-12-05,"wk inc covid hosp","sample",237,NA
 "19",2026-12-05,"wk inc covid hosp","sample",51,NA
-"20",2026-12-05,"wk inc covid hosp","sample",91,NA
-"21",2026-12-05,"wk inc covid hosp","sample",228,NA
+"20",2026-12-05,"wk inc covid hosp","sample",92,NA
+"21",2026-12-05,"wk inc covid hosp","sample",245,NA
 "22",2026-12-05,"wk inc covid hosp","sample",148,NA
 "23",2026-12-05,"wk inc covid hosp","sample",33,NA
 "24",2026-12-05,"wk inc covid hosp","sample",107,NA
 "25",2026-12-05,"wk inc covid hosp","sample",155,NA
-"26",2026-12-05,"wk inc covid hosp","sample",201,NA
+"26",2026-12-05,"wk inc covid hosp","sample",215,NA
 "27",2026-12-05,"wk inc covid hosp","sample",109,NA
 "28",2026-12-05,"wk inc covid hosp","sample",112,NA
-"29",2026-12-05,"wk inc covid hosp","sample",205,NA
+"29",2026-12-05,"wk inc covid hosp","sample",210,NA
 "30",2026-12-05,"wk inc covid hosp","sample",48,NA
-"31",2026-12-05,"wk inc covid hosp","sample",32,NA
+"31",2026-12-05,"wk inc covid hosp","sample",34,NA
 "32",2026-12-05,"wk inc covid hosp","sample",39,NA
 "33",2026-12-05,"wk inc covid hosp","sample",42,NA
 "34",2026-12-05,"wk inc covid hosp","sample",277,NA
 "35",2026-12-05,"wk inc covid hosp","sample",32,NA
-"36",2026-12-05,"wk inc covid hosp","sample",436,NA
-"37",2026-12-05,"wk inc covid hosp","sample",522,NA
+"36",2026-12-05,"wk inc covid hosp","sample",451,NA
+"37",2026-12-05,"wk inc covid hosp","sample",523,NA
 "38",2026-12-05,"wk inc covid hosp","sample",10,NA
 "39",2026-12-05,"wk inc covid hosp","sample",434,NA
-"40",2026-12-05,"wk inc covid hosp","sample",86,NA
-"41",2026-12-05,"wk inc covid hosp","sample",91,NA
-"42",2026-12-05,"wk inc covid hosp","sample",610,NA
+"40",2026-12-05,"wk inc covid hosp","sample",87,NA
+"41",2026-12-05,"wk inc covid hosp","sample",96,NA
+"42",2026-12-05,"wk inc covid hosp","sample",624,NA
 "44",2026-12-05,"wk inc covid hosp","sample",50,NA
 "45",2026-12-05,"wk inc covid hosp","sample",208,NA
 "46",2026-12-05,"wk inc covid hosp","sample",22,NA
-"47",2026-12-05,"wk inc covid hosp","sample",416,NA
-"48",2026-12-05,"wk inc covid hosp","sample",543,NA
+"47",2026-12-05,"wk inc covid hosp","sample",417,NA
+"48",2026-12-05,"wk inc covid hosp","sample",547,NA
 "49",2026-12-05,"wk inc covid hosp","sample",69,NA
 "50",2026-12-05,"wk inc covid hosp","sample",14,NA
-"51",2026-12-05,"wk inc covid hosp","sample",216,NA
+"51",2026-12-05,"wk inc covid hosp","sample",226,NA
 "53",2026-12-05,"wk inc covid hosp","sample",129,NA
 "54",2026-12-05,"wk inc covid hosp","sample",124,NA
-"55",2026-12-05,"wk inc covid hosp","sample",116,NA
+"55",2026-12-05,"wk inc covid hosp","sample",117,NA
 "56",2026-12-05,"wk inc covid hosp","sample",13,NA
 "72",2026-12-05,"wk inc covid hosp","sample",77,NA
 "US",2026-12-05,"wk inc covid prop ed visits","sample",0.0101,NA
-"01",2026-12-05,"wk inc covid prop ed visits","sample",0.0092,NA
-"02",2026-12-05,"wk inc covid prop ed visits","sample",0.0063,NA
-"04",2026-12-05,"wk inc covid prop ed visits","sample",0.0092,NA
-"05",2026-12-05,"wk inc covid prop ed visits","sample",0.0149,NA
+"01",2026-12-05,"wk inc covid prop ed visits","sample",0.0097,NA
+"02",2026-12-05,"wk inc covid prop ed visits","sample",0.0066,NA
+"04",2026-12-05,"wk inc covid prop ed visits","sample",0.0093,NA
+"05",2026-12-05,"wk inc covid prop ed visits","sample",0.0154,NA
 "06",2026-12-05,"wk inc covid prop ed visits","sample",0.0045,NA
 "08",2026-12-05,"wk inc covid prop ed visits","sample",0.0136,NA
-"09",2026-12-05,"wk inc covid prop ed visits","sample",0.0124,NA
+"09",2026-12-05,"wk inc covid prop ed visits","sample",0.0125,NA
 "10",2026-12-05,"wk inc covid prop ed visits","sample",0.009,NA
-"11",2026-12-05,"wk inc covid prop ed visits","sample",0.0075,NA
+"11",2026-12-05,"wk inc covid prop ed visits","sample",0.0078,NA
 "12",2026-12-05,"wk inc covid prop ed visits","sample",NA,NA
 "13",2026-12-05,"wk inc covid prop ed visits","sample",0.0092,NA
 "15",2026-12-05,"wk inc covid prop ed visits","sample",0.0062,NA
-"16",2026-12-05,"wk inc covid prop ed visits","sample",0.0134,NA
-"17",2026-12-05,"wk inc covid prop ed visits","sample",0.0089,NA
-"18",2026-12-05,"wk inc covid prop ed visits","sample",0.0129,NA
-"19",2026-12-05,"wk inc covid prop ed visits","sample",0.007,NA
-"20",2026-12-05,"wk inc covid prop ed visits","sample",0.0087,NA
-"21",2026-12-05,"wk inc covid prop ed visits","sample",0.0171,NA
-"22",2026-12-05,"wk inc covid prop ed visits","sample",0.011,NA
-"23",2026-12-05,"wk inc covid prop ed visits","sample",0.0085,NA
+"16",2026-12-05,"wk inc covid prop ed visits","sample",0.0135,NA
+"17",2026-12-05,"wk inc covid prop ed visits","sample",0.0091,NA
+"18",2026-12-05,"wk inc covid prop ed visits","sample",0.0128,NA
+"19",2026-12-05,"wk inc covid prop ed visits","sample",0.0071,NA
+"20",2026-12-05,"wk inc covid prop ed visits","sample",0.0088,NA
+"21",2026-12-05,"wk inc covid prop ed visits","sample",0.0176,NA
+"22",2026-12-05,"wk inc covid prop ed visits","sample",0.0111,NA
+"23",2026-12-05,"wk inc covid prop ed visits","sample",0.0087,NA
 "24",2026-12-05,"wk inc covid prop ed visits","sample",0.0109,NA
-"25",2026-12-05,"wk inc covid prop ed visits","sample",0.011,NA
-"26",2026-12-05,"wk inc covid prop ed visits","sample",0.0096,NA
+"25",2026-12-05,"wk inc covid prop ed visits","sample",0.0112,NA
+"26",2026-12-05,"wk inc covid prop ed visits","sample",0.0097,NA
 "27",2026-12-05,"wk inc covid prop ed visits","sample",0.0102,NA
-"28",2026-12-05,"wk inc covid prop ed visits","sample",0.0149,NA
-"29",2026-12-05,"wk inc covid prop ed visits","sample",0.0127,NA
-"30",2026-12-05,"wk inc covid prop ed visits","sample",0.0142,NA
-"31",2026-12-05,"wk inc covid prop ed visits","sample",0.0065,NA
-"32",2026-12-05,"wk inc covid prop ed visits","sample",0.0073,NA
-"33",2026-12-05,"wk inc covid prop ed visits","sample",0.0108,NA
-"34",2026-12-05,"wk inc covid prop ed visits","sample",0.0096,NA
+"28",2026-12-05,"wk inc covid prop ed visits","sample",0.015,NA
+"29",2026-12-05,"wk inc covid prop ed visits","sample",0.0129,NA
+"30",2026-12-05,"wk inc covid prop ed visits","sample",0.0145,NA
+"31",2026-12-05,"wk inc covid prop ed visits","sample",0.0066,NA
+"32",2026-12-05,"wk inc covid prop ed visits","sample",0.0074,NA
+"33",2026-12-05,"wk inc covid prop ed visits","sample",0.0109,NA
+"34",2026-12-05,"wk inc covid prop ed visits","sample",0.0098,NA
 "35",2026-12-05,"wk inc covid prop ed visits","sample",0.0107,NA
-"36",2026-12-05,"wk inc covid prop ed visits","sample",0.0061,NA
-"37",2026-12-05,"wk inc covid prop ed visits","sample",0.0152,NA
+"36",2026-12-05,"wk inc covid prop ed visits","sample",0.0062,NA
+"37",2026-12-05,"wk inc covid prop ed visits","sample",0.0155,NA
 "38",2026-12-05,"wk inc covid prop ed visits","sample",0.0067,NA
-"39",2026-12-05,"wk inc covid prop ed visits","sample",0.0119,NA
+"39",2026-12-05,"wk inc covid prop ed visits","sample",0.012,NA
 "40",2026-12-05,"wk inc covid prop ed visits","sample",0.0083,NA
 "41",2026-12-05,"wk inc covid prop ed visits","sample",0.0099,NA
 "42",2026-12-05,"wk inc covid prop ed visits","sample",0.009,NA
 "44",2026-12-05,"wk inc covid prop ed visits","sample",0.0108,NA
 "45",2026-12-05,"wk inc covid prop ed visits","sample",NA,NA
-"46",2026-12-05,"wk inc covid prop ed visits","sample",0.0119,NA
-"47",2026-12-05,"wk inc covid prop ed visits","sample",0.0188,NA
+"46",2026-12-05,"wk inc covid prop ed visits","sample",0.0124,NA
+"47",2026-12-05,"wk inc covid prop ed visits","sample",0.019,NA
 "48",2026-12-05,"wk inc covid prop ed visits","sample",0.0075,NA
 "49",2026-12-05,"wk inc covid prop ed visits","sample",0.0116,NA
 "50",2026-12-05,"wk inc covid prop ed visits","sample",0.0065,NA
-"51",2026-12-05,"wk inc covid prop ed visits","sample",0.0141,NA
-"53",2026-12-05,"wk inc covid prop ed visits","sample",0.01,NA
-"54",2026-12-05,"wk inc covid prop ed visits","sample",0.0248,NA
+"51",2026-12-05,"wk inc covid prop ed visits","sample",0.0142,NA
+"53",2026-12-05,"wk inc covid prop ed visits","sample",0.0102,NA
+"54",2026-12-05,"wk inc covid prop ed visits","sample",0.0258,NA
 "55",2026-12-05,"wk inc covid prop ed visits","sample",0.007,NA
-"56",2026-12-05,"wk inc covid prop ed visits","sample",0.0179,NA
-"US",2026-12-12,"wk inc covid hosp","quantile",8921,NA
-"01",2026-12-12,"wk inc covid hosp","quantile",208,NA
-"02",2026-12-12,"wk inc covid hosp","quantile",10,NA
-"04",2026-12-12,"wk inc covid hosp","quantile",176,NA
-"05",2026-12-12,"wk inc covid hosp","quantile",69,NA
-"06",2026-12-12,"wk inc covid hosp","quantile",601,NA
-"08",2026-12-12,"wk inc covid hosp","quantile",176,NA
-"09",2026-12-12,"wk inc covid hosp","quantile",95,NA
-"10",2026-12-12,"wk inc covid hosp","quantile",30,NA
-"11",2026-12-12,"wk inc covid hosp","quantile",39,NA
-"12",2026-12-12,"wk inc covid hosp","quantile",672,NA
-"13",2026-12-12,"wk inc covid hosp","quantile",174,NA
+"56",2026-12-05,"wk inc covid prop ed visits","sample",0.0184,NA
+"US",2026-12-12,"wk inc covid hosp","quantile",9508,NA
+"01",2026-12-12,"wk inc covid hosp","quantile",220,NA
+"02",2026-12-12,"wk inc covid hosp","quantile",13,NA
+"04",2026-12-12,"wk inc covid hosp","quantile",181,NA
+"05",2026-12-12,"wk inc covid hosp","quantile",77,NA
+"06",2026-12-12,"wk inc covid hosp","quantile",652,NA
+"08",2026-12-12,"wk inc covid hosp","quantile",181,NA
+"09",2026-12-12,"wk inc covid hosp","quantile",99,NA
+"10",2026-12-12,"wk inc covid hosp","quantile",34,NA
+"11",2026-12-12,"wk inc covid hosp","quantile",46,NA
+"12",2026-12-12,"wk inc covid hosp","quantile",691,NA
+"13",2026-12-12,"wk inc covid hosp","quantile",226,NA
 "15",2026-12-12,"wk inc covid hosp","quantile",10,NA
-"16",2026-12-12,"wk inc covid hosp","quantile",39,NA
-"17",2026-12-12,"wk inc covid hosp","quantile",291,NA
-"18",2026-12-12,"wk inc covid hosp","quantile",252,NA
-"19",2026-12-12,"wk inc covid hosp","quantile",60,NA
-"20",2026-12-12,"wk inc covid hosp","quantile",75,NA
-"21",2026-12-12,"wk inc covid hosp","quantile",206,NA
-"22",2026-12-12,"wk inc covid hosp","quantile",149,NA
-"23",2026-12-12,"wk inc covid hosp","quantile",16,NA
-"24",2026-12-12,"wk inc covid hosp","quantile",109,NA
-"25",2026-12-12,"wk inc covid hosp","quantile",129,NA
-"26",2026-12-12,"wk inc covid hosp","quantile",249,NA
-"27",2026-12-12,"wk inc covid hosp","quantile",117,NA
-"28",2026-12-12,"wk inc covid hosp","quantile",131,NA
-"29",2026-12-12,"wk inc covid hosp","quantile",155,NA
-"30",2026-12-12,"wk inc covid hosp","quantile",26,NA
-"31",2026-12-12,"wk inc covid hosp","quantile",44,NA
+"16",2026-12-12,"wk inc covid hosp","quantile",41,NA
+"17",2026-12-12,"wk inc covid hosp","quantile",303,NA
+"18",2026-12-12,"wk inc covid hosp","quantile",274,NA
+"19",2026-12-12,"wk inc covid hosp","quantile",62,NA
+"20",2026-12-12,"wk inc covid hosp","quantile",80,NA
+"21",2026-12-12,"wk inc covid hosp","quantile",223,NA
+"22",2026-12-12,"wk inc covid hosp","quantile",160,NA
+"23",2026-12-12,"wk inc covid hosp","quantile",24,NA
+"24",2026-12-12,"wk inc covid hosp","quantile",113,NA
+"25",2026-12-12,"wk inc covid hosp","quantile",174,NA
+"26",2026-12-12,"wk inc covid hosp","quantile",261,NA
+"27",2026-12-12,"wk inc covid hosp","quantile",118,NA
+"28",2026-12-12,"wk inc covid hosp","quantile",129,NA
+"29",2026-12-12,"wk inc covid hosp","quantile",181,NA
+"30",2026-12-12,"wk inc covid hosp","quantile",34,NA
+"31",2026-12-12,"wk inc covid hosp","quantile",46,NA
 "32",2026-12-12,"wk inc covid hosp","quantile",44,NA
 "33",2026-12-12,"wk inc covid hosp","quantile",38,NA
 "34",2026-12-12,"wk inc covid hosp","quantile",347,NA
 "35",2026-12-12,"wk inc covid hosp","quantile",45,NA
-"36",2026-12-12,"wk inc covid hosp","quantile",474,NA
-"37",2026-12-12,"wk inc covid hosp","quantile",556,NA
-"38",2026-12-12,"wk inc covid hosp","quantile",21,NA
-"39",2026-12-12,"wk inc covid hosp","quantile",478,NA
+"36",2026-12-12,"wk inc covid hosp","quantile",506,NA
+"37",2026-12-12,"wk inc covid hosp","quantile",579,NA
+"38",2026-12-12,"wk inc covid hosp","quantile",22,NA
+"39",2026-12-12,"wk inc covid hosp","quantile",508,NA
 "40",2026-12-12,"wk inc covid hosp","quantile",100,NA
-"41",2026-12-12,"wk inc covid hosp","quantile",66,NA
-"42",2026-12-12,"wk inc covid hosp","quantile",585,NA
-"44",2026-12-12,"wk inc covid hosp","quantile",50,NA
-"45",2026-12-12,"wk inc covid hosp","quantile",201,NA
-"46",2026-12-12,"wk inc covid hosp","quantile",29,NA
-"47",2026-12-12,"wk inc covid hosp","quantile",328,NA
-"48",2026-12-12,"wk inc covid hosp","quantile",483,NA
+"41",2026-12-12,"wk inc covid hosp","quantile",72,NA
+"42",2026-12-12,"wk inc covid hosp","quantile",635,NA
+"44",2026-12-12,"wk inc covid hosp","quantile",54,NA
+"45",2026-12-12,"wk inc covid hosp","quantile",226,NA
+"46",2026-12-12,"wk inc covid hosp","quantile",31,NA
+"47",2026-12-12,"wk inc covid hosp","quantile",357,NA
+"48",2026-12-12,"wk inc covid hosp","quantile",499,NA
 "49",2026-12-12,"wk inc covid hosp","quantile",51,NA
-"50",2026-12-12,"wk inc covid hosp","quantile",12,NA
-"51",2026-12-12,"wk inc covid hosp","quantile",203,NA
-"53",2026-12-12,"wk inc covid hosp","quantile",179,NA
-"54",2026-12-12,"wk inc covid hosp","quantile",128,NA
+"50",2026-12-12,"wk inc covid hosp","quantile",17,NA
+"51",2026-12-12,"wk inc covid hosp","quantile",220,NA
+"53",2026-12-12,"wk inc covid hosp","quantile",167,NA
+"54",2026-12-12,"wk inc covid hosp","quantile",137,NA
 "55",2026-12-12,"wk inc covid hosp","quantile",133,NA
-"56",2026-12-12,"wk inc covid hosp","quantile",6,NA
-"72",2026-12-12,"wk inc covid hosp","quantile",56,NA
-"US",2026-12-12,"wk inc covid prop ed visits","quantile",0.01,NA
-"01",2026-12-12,"wk inc covid prop ed visits","quantile",0.0083,NA
-"02",2026-12-12,"wk inc covid prop ed visits","quantile",0.0044,NA
-"04",2026-12-12,"wk inc covid prop ed visits","quantile",0.0084,NA
-"05",2026-12-12,"wk inc covid prop ed visits","quantile",0.0136,NA
-"06",2026-12-12,"wk inc covid prop ed visits","quantile",0.0041,NA
-"08",2026-12-12,"wk inc covid prop ed visits","quantile",0.0128,NA
-"09",2026-12-12,"wk inc covid prop ed visits","quantile",0.0132,NA
-"10",2026-12-12,"wk inc covid prop ed visits","quantile",0.0127,NA
-"11",2026-12-12,"wk inc covid prop ed visits","quantile",0.0077,NA
+"56",2026-12-12,"wk inc covid hosp","quantile",8,NA
+"72",2026-12-12,"wk inc covid hosp","quantile",59,NA
+"US",2026-12-12,"wk inc covid prop ed visits","quantile",0.0106,NA
+"01",2026-12-12,"wk inc covid prop ed visits","quantile",0.0101,NA
+"02",2026-12-12,"wk inc covid prop ed visits","quantile",0.0047,NA
+"04",2026-12-12,"wk inc covid prop ed visits","quantile",0.0088,NA
+"05",2026-12-12,"wk inc covid prop ed visits","quantile",0.0148,NA
+"06",2026-12-12,"wk inc covid prop ed visits","quantile",0.0043,NA
+"08",2026-12-12,"wk inc covid prop ed visits","quantile",0.013,NA
+"09",2026-12-12,"wk inc covid prop ed visits","quantile",0.0134,NA
+"10",2026-12-12,"wk inc covid prop ed visits","quantile",0.0131,NA
+"11",2026-12-12,"wk inc covid prop ed visits","quantile",0.0082,NA
 "12",2026-12-12,"wk inc covid prop ed visits","quantile",NA,NA
-"13",2026-12-12,"wk inc covid prop ed visits","quantile",0.0082,NA
+"13",2026-12-12,"wk inc covid prop ed visits","quantile",0.0083,NA
 "15",2026-12-12,"wk inc covid prop ed visits","quantile",0.0048,NA
-"16",2026-12-12,"wk inc covid prop ed visits","quantile",0.0135,NA
-"17",2026-12-12,"wk inc covid prop ed visits","quantile",0.009,NA
-"18",2026-12-12,"wk inc covid prop ed visits","quantile",0.0137,NA
-"19",2026-12-12,"wk inc covid prop ed visits","quantile",0.0077,NA
-"20",2026-12-12,"wk inc covid prop ed visits","quantile",0.0092,NA
-"21",2026-12-12,"wk inc covid prop ed visits","quantile",0.017,NA
-"22",2026-12-12,"wk inc covid prop ed visits","quantile",0.0104,NA
-"23",2026-12-12,"wk inc covid prop ed visits","quantile",0.0112,NA
-"24",2026-12-12,"wk inc covid prop ed visits","quantile",0.0125,NA
-"25",2026-12-12,"wk inc covid prop ed visits","quantile",0.0116,NA
-"26",2026-12-12,"wk inc covid prop ed visits","quantile",0.0119,NA
-"27",2026-12-12,"wk inc covid prop ed visits","quantile",0.0109,NA
-"28",2026-12-12,"wk inc covid prop ed visits","quantile",0.0131,NA
-"29",2026-12-12,"wk inc covid prop ed visits","quantile",0.0127,NA
-"30",2026-12-12,"wk inc covid prop ed visits","quantile",0.0142,NA
-"31",2026-12-12,"wk inc covid prop ed visits","quantile",0.0065,NA
-"32",2026-12-12,"wk inc covid prop ed visits","quantile",0.0071,NA
-"33",2026-12-12,"wk inc covid prop ed visits","quantile",0.0118,NA
-"34",2026-12-12,"wk inc covid prop ed visits","quantile",0.0105,NA
-"35",2026-12-12,"wk inc covid prop ed visits","quantile",0.0102,NA
-"36",2026-12-12,"wk inc covid prop ed visits","quantile",0.007,NA
-"37",2026-12-12,"wk inc covid prop ed visits","quantile",0.0146,NA
-"38",2026-12-12,"wk inc covid prop ed visits","quantile",0.0054,NA
-"39",2026-12-12,"wk inc covid prop ed visits","quantile",0.0129,NA
+"16",2026-12-12,"wk inc covid prop ed visits","quantile",0.0137,NA
+"17",2026-12-12,"wk inc covid prop ed visits","quantile",0.0101,NA
+"18",2026-12-12,"wk inc covid prop ed visits","quantile",0.0143,NA
+"19",2026-12-12,"wk inc covid prop ed visits","quantile",0.0078,NA
+"20",2026-12-12,"wk inc covid prop ed visits","quantile",0.0098,NA
+"21",2026-12-12,"wk inc covid prop ed visits","quantile",0.0193,NA
+"22",2026-12-12,"wk inc covid prop ed visits","quantile",0.0112,NA
+"23",2026-12-12,"wk inc covid prop ed visits","quantile",0.0144,NA
+"24",2026-12-12,"wk inc covid prop ed visits","quantile",0.0127,NA
+"25",2026-12-12,"wk inc covid prop ed visits","quantile",0.0126,NA
+"26",2026-12-12,"wk inc covid prop ed visits","quantile",0.0124,NA
+"27",2026-12-12,"wk inc covid prop ed visits","quantile",0.011,NA
+"28",2026-12-12,"wk inc covid prop ed visits","quantile",0.0141,NA
+"29",2026-12-12,"wk inc covid prop ed visits","quantile",0.0138,NA
+"30",2026-12-12,"wk inc covid prop ed visits","quantile",0.0165,NA
+"31",2026-12-12,"wk inc covid prop ed visits","quantile",0.0067,NA
+"32",2026-12-12,"wk inc covid prop ed visits","quantile",0.0081,NA
+"33",2026-12-12,"wk inc covid prop ed visits","quantile",0.012,NA
+"34",2026-12-12,"wk inc covid prop ed visits","quantile",0.0112,NA
+"35",2026-12-12,"wk inc covid prop ed visits","quantile",0.0106,NA
+"36",2026-12-12,"wk inc covid prop ed visits","quantile",0.0073,NA
+"37",2026-12-12,"wk inc covid prop ed visits","quantile",0.016,NA
+"38",2026-12-12,"wk inc covid prop ed visits","quantile",0.0058,NA
+"39",2026-12-12,"wk inc covid prop ed visits","quantile",0.0133,NA
 "40",2026-12-12,"wk inc covid prop ed visits","quantile",0.0094,NA
-"41",2026-12-12,"wk inc covid prop ed visits","quantile",0.0103,NA
-"42",2026-12-12,"wk inc covid prop ed visits","quantile",0.0095,NA
-"44",2026-12-12,"wk inc covid prop ed visits","quantile",0.0088,NA
+"41",2026-12-12,"wk inc covid prop ed visits","quantile",0.0104,NA
+"42",2026-12-12,"wk inc covid prop ed visits","quantile",0.0097,NA
+"44",2026-12-12,"wk inc covid prop ed visits","quantile",0.0096,NA
 "45",2026-12-12,"wk inc covid prop ed visits","quantile",NA,NA
-"46",2026-12-12,"wk inc covid prop ed visits","quantile",0.009,NA
-"47",2026-12-12,"wk inc covid prop ed visits","quantile",0.0149,NA
-"48",2026-12-12,"wk inc covid prop ed visits","quantile",0.0072,NA
-"49",2026-12-12,"wk inc covid prop ed visits","quantile",0.0107,NA
-"50",2026-12-12,"wk inc covid prop ed visits","quantile",0.0088,NA
-"51",2026-12-12,"wk inc covid prop ed visits","quantile",0.0145,NA
-"53",2026-12-12,"wk inc covid prop ed visits","quantile",0.0101,NA
-"54",2026-12-12,"wk inc covid prop ed visits","quantile",0.0249,NA
-"55",2026-12-12,"wk inc covid prop ed visits","quantile",0.0081,NA
-"56",2026-12-12,"wk inc covid prop ed visits","quantile",0.0164,NA
-"US",2026-12-12,"wk inc covid hosp","sample",8921,NA
-"01",2026-12-12,"wk inc covid hosp","sample",208,NA
-"02",2026-12-12,"wk inc covid hosp","sample",10,NA
-"04",2026-12-12,"wk inc covid hosp","sample",176,NA
-"05",2026-12-12,"wk inc covid hosp","sample",69,NA
-"06",2026-12-12,"wk inc covid hosp","sample",601,NA
-"08",2026-12-12,"wk inc covid hosp","sample",176,NA
-"09",2026-12-12,"wk inc covid hosp","sample",95,NA
-"10",2026-12-12,"wk inc covid hosp","sample",30,NA
-"11",2026-12-12,"wk inc covid hosp","sample",39,NA
-"12",2026-12-12,"wk inc covid hosp","sample",672,NA
-"13",2026-12-12,"wk inc covid hosp","sample",174,NA
+"46",2026-12-12,"wk inc covid prop ed visits","quantile",0.0095,NA
+"47",2026-12-12,"wk inc covid prop ed visits","quantile",0.0174,NA
+"48",2026-12-12,"wk inc covid prop ed visits","quantile",0.0073,NA
+"49",2026-12-12,"wk inc covid prop ed visits","quantile",0.0112,NA
+"50",2026-12-12,"wk inc covid prop ed visits","quantile",0.0101,NA
+"51",2026-12-12,"wk inc covid prop ed visits","quantile",0.015,NA
+"53",2026-12-12,"wk inc covid prop ed visits","quantile",0.0106,NA
+"54",2026-12-12,"wk inc covid prop ed visits","quantile",0.0266,NA
+"55",2026-12-12,"wk inc covid prop ed visits","quantile",0.0082,NA
+"56",2026-12-12,"wk inc covid prop ed visits","quantile",0.0172,NA
+"US",2026-12-12,"wk inc covid hosp","sample",9508,NA
+"01",2026-12-12,"wk inc covid hosp","sample",220,NA
+"02",2026-12-12,"wk inc covid hosp","sample",13,NA
+"04",2026-12-12,"wk inc covid hosp","sample",181,NA
+"05",2026-12-12,"wk inc covid hosp","sample",77,NA
+"06",2026-12-12,"wk inc covid hosp","sample",652,NA
+"08",2026-12-12,"wk inc covid hosp","sample",181,NA
+"09",2026-12-12,"wk inc covid hosp","sample",99,NA
+"10",2026-12-12,"wk inc covid hosp","sample",34,NA
+"11",2026-12-12,"wk inc covid hosp","sample",46,NA
+"12",2026-12-12,"wk inc covid hosp","sample",691,NA
+"13",2026-12-12,"wk inc covid hosp","sample",226,NA
 "15",2026-12-12,"wk inc covid hosp","sample",10,NA
-"16",2026-12-12,"wk inc covid hosp","sample",39,NA
-"17",2026-12-12,"wk inc covid hosp","sample",291,NA
-"18",2026-12-12,"wk inc covid hosp","sample",252,NA
-"19",2026-12-12,"wk inc covid hosp","sample",60,NA
-"20",2026-12-12,"wk inc covid hosp","sample",75,NA
-"21",2026-12-12,"wk inc covid hosp","sample",206,NA
-"22",2026-12-12,"wk inc covid hosp","sample",149,NA
-"23",2026-12-12,"wk inc covid hosp","sample",16,NA
-"24",2026-12-12,"wk inc covid hosp","sample",109,NA
-"25",2026-12-12,"wk inc covid hosp","sample",129,NA
-"26",2026-12-12,"wk inc covid hosp","sample",249,NA
-"27",2026-12-12,"wk inc covid hosp","sample",117,NA
-"28",2026-12-12,"wk inc covid hosp","sample",131,NA
-"29",2026-12-12,"wk inc covid hosp","sample",155,NA
-"30",2026-12-12,"wk inc covid hosp","sample",26,NA
-"31",2026-12-12,"wk inc covid hosp","sample",44,NA
+"16",2026-12-12,"wk inc covid hosp","sample",41,NA
+"17",2026-12-12,"wk inc covid hosp","sample",303,NA
+"18",2026-12-12,"wk inc covid hosp","sample",274,NA
+"19",2026-12-12,"wk inc covid hosp","sample",62,NA
+"20",2026-12-12,"wk inc covid hosp","sample",80,NA
+"21",2026-12-12,"wk inc covid hosp","sample",223,NA
+"22",2026-12-12,"wk inc covid hosp","sample",160,NA
+"23",2026-12-12,"wk inc covid hosp","sample",24,NA
+"24",2026-12-12,"wk inc covid hosp","sample",113,NA
+"25",2026-12-12,"wk inc covid hosp","sample",174,NA
+"26",2026-12-12,"wk inc covid hosp","sample",261,NA
+"27",2026-12-12,"wk inc covid hosp","sample",118,NA
+"28",2026-12-12,"wk inc covid hosp","sample",129,NA
+"29",2026-12-12,"wk inc covid hosp","sample",181,NA
+"30",2026-12-12,"wk inc covid hosp","sample",34,NA
+"31",2026-12-12,"wk inc covid hosp","sample",46,NA
 "32",2026-12-12,"wk inc covid hosp","sample",44,NA
 "33",2026-12-12,"wk inc covid hosp","sample",38,NA
 "34",2026-12-12,"wk inc covid hosp","sample",347,NA
 "35",2026-12-12,"wk inc covid hosp","sample",45,NA
-"36",2026-12-12,"wk inc covid hosp","sample",474,NA
-"37",2026-12-12,"wk inc covid hosp","sample",556,NA
-"38",2026-12-12,"wk inc covid hosp","sample",21,NA
-"39",2026-12-12,"wk inc covid hosp","sample",478,NA
+"36",2026-12-12,"wk inc covid hosp","sample",506,NA
+"37",2026-12-12,"wk inc covid hosp","sample",579,NA
+"38",2026-12-12,"wk inc covid hosp","sample",22,NA
+"39",2026-12-12,"wk inc covid hosp","sample",508,NA
 "40",2026-12-12,"wk inc covid hosp","sample",100,NA
-"41",2026-12-12,"wk inc covid hosp","sample",66,NA
-"42",2026-12-12,"wk inc covid hosp","sample",585,NA
-"44",2026-12-12,"wk inc covid hosp","sample",50,NA
-"45",2026-12-12,"wk inc covid hosp","sample",201,NA
-"46",2026-12-12,"wk inc covid hosp","sample",29,NA
-"47",2026-12-12,"wk inc covid hosp","sample",328,NA
-"48",2026-12-12,"wk inc covid hosp","sample",483,NA
+"41",2026-12-12,"wk inc covid hosp","sample",72,NA
+"42",2026-12-12,"wk inc covid hosp","sample",635,NA
+"44",2026-12-12,"wk inc covid hosp","sample",54,NA
+"45",2026-12-12,"wk inc covid hosp","sample",226,NA
+"46",2026-12-12,"wk inc covid hosp","sample",31,NA
+"47",2026-12-12,"wk inc covid hosp","sample",357,NA
+"48",2026-12-12,"wk inc covid hosp","sample",499,NA
 "49",2026-12-12,"wk inc covid hosp","sample",51,NA
-"50",2026-12-12,"wk inc covid hosp","sample",12,NA
-"51",2026-12-12,"wk inc covid hosp","sample",203,NA
-"53",2026-12-12,"wk inc covid hosp","sample",179,NA
-"54",2026-12-12,"wk inc covid hosp","sample",128,NA
+"50",2026-12-12,"wk inc covid hosp","sample",17,NA
+"51",2026-12-12,"wk inc covid hosp","sample",220,NA
+"53",2026-12-12,"wk inc covid hosp","sample",167,NA
+"54",2026-12-12,"wk inc covid hosp","sample",137,NA
 "55",2026-12-12,"wk inc covid hosp","sample",133,NA
-"56",2026-12-12,"wk inc covid hosp","sample",6,NA
-"72",2026-12-12,"wk inc covid hosp","sample",56,NA
-"US",2026-12-12,"wk inc covid prop ed visits","sample",0.01,NA
-"01",2026-12-12,"wk inc covid prop ed visits","sample",0.0083,NA
-"02",2026-12-12,"wk inc covid prop ed visits","sample",0.0044,NA
-"04",2026-12-12,"wk inc covid prop ed visits","sample",0.0084,NA
-"05",2026-12-12,"wk inc covid prop ed visits","sample",0.0136,NA
-"06",2026-12-12,"wk inc covid prop ed visits","sample",0.0041,NA
-"08",2026-12-12,"wk inc covid prop ed visits","sample",0.0128,NA
-"09",2026-12-12,"wk inc covid prop ed visits","sample",0.0132,NA
-"10",2026-12-12,"wk inc covid prop ed visits","sample",0.0127,NA
-"11",2026-12-12,"wk inc covid prop ed visits","sample",0.0077,NA
+"56",2026-12-12,"wk inc covid hosp","sample",8,NA
+"72",2026-12-12,"wk inc covid hosp","sample",59,NA
+"US",2026-12-12,"wk inc covid prop ed visits","sample",0.0106,NA
+"01",2026-12-12,"wk inc covid prop ed visits","sample",0.0101,NA
+"02",2026-12-12,"wk inc covid prop ed visits","sample",0.0047,NA
+"04",2026-12-12,"wk inc covid prop ed visits","sample",0.0088,NA
+"05",2026-12-12,"wk inc covid prop ed visits","sample",0.0148,NA
+"06",2026-12-12,"wk inc covid prop ed visits","sample",0.0043,NA
+"08",2026-12-12,"wk inc covid prop ed visits","sample",0.013,NA
+"09",2026-12-12,"wk inc covid prop ed visits","sample",0.0134,NA
+"10",2026-12-12,"wk inc covid prop ed visits","sample",0.0131,NA
+"11",2026-12-12,"wk inc covid prop ed visits","sample",0.0082,NA
 "12",2026-12-12,"wk inc covid prop ed visits","sample",NA,NA
-"13",2026-12-12,"wk inc covid prop ed visits","sample",0.0082,NA
+"13",2026-12-12,"wk inc covid prop ed visits","sample",0.0083,NA
 "15",2026-12-12,"wk inc covid prop ed visits","sample",0.0048,NA
-"16",2026-12-12,"wk inc covid prop ed visits","sample",0.0135,NA
-"17",2026-12-12,"wk inc covid prop ed visits","sample",0.009,NA
-"18",2026-12-12,"wk inc covid prop ed visits","sample",0.0137,NA
-"19",2026-12-12,"wk inc covid prop ed visits","sample",0.0077,NA
-"20",2026-12-12,"wk inc covid prop ed visits","sample",0.0092,NA
-"21",2026-12-12,"wk inc covid prop ed visits","sample",0.017,NA
-"22",2026-12-12,"wk inc covid prop ed visits","sample",0.0104,NA
-"23",2026-12-12,"wk inc covid prop ed visits","sample",0.0112,NA
-"24",2026-12-12,"wk inc covid prop ed visits","sample",0.0125,NA
-"25",2026-12-12,"wk inc covid prop ed visits","sample",0.0116,NA
-"26",2026-12-12,"wk inc covid prop ed visits","sample",0.0119,NA
-"27",2026-12-12,"wk inc covid prop ed visits","sample",0.0109,NA
-"28",2026-12-12,"wk inc covid prop ed visits","sample",0.0131,NA
-"29",2026-12-12,"wk inc covid prop ed visits","sample",0.0127,NA
-"30",2026-12-12,"wk inc covid prop ed visits","sample",0.0142,NA
-"31",2026-12-12,"wk inc covid prop ed visits","sample",0.0065,NA
-"32",2026-12-12,"wk inc covid prop ed visits","sample",0.0071,NA
-"33",2026-12-12,"wk inc covid prop ed visits","sample",0.0118,NA
-"34",2026-12-12,"wk inc covid prop ed visits","sample",0.0105,NA
-"35",2026-12-12,"wk inc covid prop ed visits","sample",0.0102,NA
-"36",2026-12-12,"wk inc covid prop ed visits","sample",0.007,NA
-"37",2026-12-12,"wk inc covid prop ed visits","sample",0.0146,NA
-"38",2026-12-12,"wk inc covid prop ed visits","sample",0.0054,NA
-"39",2026-12-12,"wk inc covid prop ed visits","sample",0.0129,NA
+"16",2026-12-12,"wk inc covid prop ed visits","sample",0.0137,NA
+"17",2026-12-12,"wk inc covid prop ed visits","sample",0.0101,NA
+"18",2026-12-12,"wk inc covid prop ed visits","sample",0.0143,NA
+"19",2026-12-12,"wk inc covid prop ed visits","sample",0.0078,NA
+"20",2026-12-12,"wk inc covid prop ed visits","sample",0.0098,NA
+"21",2026-12-12,"wk inc covid prop ed visits","sample",0.0193,NA
+"22",2026-12-12,"wk inc covid prop ed visits","sample",0.0112,NA
+"23",2026-12-12,"wk inc covid prop ed visits","sample",0.0144,NA
+"24",2026-12-12,"wk inc covid prop ed visits","sample",0.0127,NA
+"25",2026-12-12,"wk inc covid prop ed visits","sample",0.0126,NA
+"26",2026-12-12,"wk inc covid prop ed visits","sample",0.0124,NA
+"27",2026-12-12,"wk inc covid prop ed visits","sample",0.011,NA
+"28",2026-12-12,"wk inc covid prop ed visits","sample",0.0141,NA
+"29",2026-12-12,"wk inc covid prop ed visits","sample",0.0138,NA
+"30",2026-12-12,"wk inc covid prop ed visits","sample",0.0165,NA
+"31",2026-12-12,"wk inc covid prop ed visits","sample",0.0067,NA
+"32",2026-12-12,"wk inc covid prop ed visits","sample",0.0081,NA
+"33",2026-12-12,"wk inc covid prop ed visits","sample",0.012,NA
+"34",2026-12-12,"wk inc covid prop ed visits","sample",0.0112,NA
+"35",2026-12-12,"wk inc covid prop ed visits","sample",0.0106,NA
+"36",2026-12-12,"wk inc covid prop ed visits","sample",0.0073,NA
+"37",2026-12-12,"wk inc covid prop ed visits","sample",0.016,NA
+"38",2026-12-12,"wk inc covid prop ed visits","sample",0.0058,NA
+"39",2026-12-12,"wk inc covid prop ed visits","sample",0.0133,NA
 "40",2026-12-12,"wk inc covid prop ed visits","sample",0.0094,NA
-"41",2026-12-12,"wk inc covid prop ed visits","sample",0.0103,NA
-"42",2026-12-12,"wk inc covid prop ed visits","sample",0.0095,NA
-"44",2026-12-12,"wk inc covid prop ed visits","sample",0.0088,NA
+"41",2026-12-12,"wk inc covid prop ed visits","sample",0.0104,NA
+"42",2026-12-12,"wk inc covid prop ed visits","sample",0.0097,NA
+"44",2026-12-12,"wk inc covid prop ed visits","sample",0.0096,NA
 "45",2026-12-12,"wk inc covid prop ed visits","sample",NA,NA
-"46",2026-12-12,"wk inc covid prop ed visits","sample",0.009,NA
-"47",2026-12-12,"wk inc covid prop ed visits","sample",0.0149,NA
-"48",2026-12-12,"wk inc covid prop ed visits","sample",0.0072,NA
-"49",2026-12-12,"wk inc covid prop ed visits","sample",0.0107,NA
-"50",2026-12-12,"wk inc covid prop ed visits","sample",0.0088,NA
-"51",2026-12-12,"wk inc covid prop ed visits","sample",0.0145,NA
-"53",2026-12-12,"wk inc covid prop ed visits","sample",0.0101,NA
-"54",2026-12-12,"wk inc covid prop ed visits","sample",0.0249,NA
-"55",2026-12-12,"wk inc covid prop ed visits","sample",0.0081,NA
-"56",2026-12-12,"wk inc covid prop ed visits","sample",0.0164,NA
+"46",2026-12-12,"wk inc covid prop ed visits","sample",0.0095,NA
+"47",2026-12-12,"wk inc covid prop ed visits","sample",0.0174,NA
+"48",2026-12-12,"wk inc covid prop ed visits","sample",0.0073,NA
+"49",2026-12-12,"wk inc covid prop ed visits","sample",0.0112,NA
+"50",2026-12-12,"wk inc covid prop ed visits","sample",0.0101,NA
+"51",2026-12-12,"wk inc covid prop ed visits","sample",0.015,NA
+"53",2026-12-12,"wk inc covid prop ed visits","sample",0.0106,NA
+"54",2026-12-12,"wk inc covid prop ed visits","sample",0.0266,NA
+"55",2026-12-12,"wk inc covid prop ed visits","sample",0.0082,NA
+"56",2026-12-12,"wk inc covid prop ed visits","sample",0.0172,NA
+"US",2026-12-19,"wk inc covid hosp","quantile",10179,NA
+"01",2026-12-19,"wk inc covid hosp","quantile",211,NA
+"02",2026-12-19,"wk inc covid hosp","quantile",9,NA
+"04",2026-12-19,"wk inc covid hosp","quantile",171,NA
+"05",2026-12-19,"wk inc covid hosp","quantile",122,NA
+"06",2026-12-19,"wk inc covid hosp","quantile",695,NA
+"08",2026-12-19,"wk inc covid hosp","quantile",168,NA
+"09",2026-12-19,"wk inc covid hosp","quantile",127,NA
+"10",2026-12-19,"wk inc covid hosp","quantile",44,NA
+"11",2026-12-19,"wk inc covid hosp","quantile",18,NA
+"12",2026-12-19,"wk inc covid hosp","quantile",657,NA
+"13",2026-12-19,"wk inc covid hosp","quantile",214,NA
+"15",2026-12-19,"wk inc covid hosp","quantile",5,NA
+"16",2026-12-19,"wk inc covid hosp","quantile",34,NA
+"17",2026-12-19,"wk inc covid hosp","quantile",312,NA
+"18",2026-12-19,"wk inc covid hosp","quantile",289,NA
+"19",2026-12-19,"wk inc covid hosp","quantile",68,NA
+"20",2026-12-19,"wk inc covid hosp","quantile",106,NA
+"21",2026-12-19,"wk inc covid hosp","quantile",228,NA
+"22",2026-12-19,"wk inc covid hosp","quantile",165,NA
+"23",2026-12-19,"wk inc covid hosp","quantile",22,NA
+"24",2026-12-19,"wk inc covid hosp","quantile",134,NA
+"25",2026-12-19,"wk inc covid hosp","quantile",154,NA
+"26",2026-12-19,"wk inc covid hosp","quantile",399,NA
+"27",2026-12-19,"wk inc covid hosp","quantile",106,NA
+"28",2026-12-19,"wk inc covid hosp","quantile",129,NA
+"29",2026-12-19,"wk inc covid hosp","quantile",186,NA
+"30",2026-12-19,"wk inc covid hosp","quantile",57,NA
+"31",2026-12-19,"wk inc covid hosp","quantile",41,NA
+"32",2026-12-19,"wk inc covid hosp","quantile",49,NA
+"33",2026-12-19,"wk inc covid hosp","quantile",54,NA
+"34",2026-12-19,"wk inc covid hosp","quantile",408,NA
+"35",2026-12-19,"wk inc covid hosp","quantile",68,NA
+"36",2026-12-19,"wk inc covid hosp","quantile",618,NA
+"37",2026-12-19,"wk inc covid hosp","quantile",460,NA
+"38",2026-12-19,"wk inc covid hosp","quantile",23,NA
+"39",2026-12-19,"wk inc covid hosp","quantile",545,NA
+"40",2026-12-19,"wk inc covid hosp","quantile",95,NA
+"41",2026-12-19,"wk inc covid hosp","quantile",58,NA
+"42",2026-12-19,"wk inc covid hosp","quantile",692,NA
+"44",2026-12-19,"wk inc covid hosp","quantile",52,NA
+"45",2026-12-19,"wk inc covid hosp","quantile",248,NA
+"46",2026-12-19,"wk inc covid hosp","quantile",31,NA
+"47",2026-12-19,"wk inc covid hosp","quantile",356,NA
+"48",2026-12-19,"wk inc covid hosp","quantile",645,NA
+"49",2026-12-19,"wk inc covid hosp","quantile",68,NA
+"50",2026-12-19,"wk inc covid hosp","quantile",15,NA
+"51",2026-12-19,"wk inc covid hosp","quantile",238,NA
+"53",2026-12-19,"wk inc covid hosp","quantile",165,NA
+"54",2026-12-19,"wk inc covid hosp","quantile",156,NA
+"55",2026-12-19,"wk inc covid hosp","quantile",165,NA
+"56",2026-12-19,"wk inc covid hosp","quantile",15,NA
+"72",2026-12-19,"wk inc covid hosp","quantile",82,NA
+"US",2026-12-19,"wk inc covid prop ed visits","quantile",0.0125,NA
+"01",2026-12-19,"wk inc covid prop ed visits","quantile",0.0091,NA
+"02",2026-12-19,"wk inc covid prop ed visits","quantile",0.0081,NA
+"04",2026-12-19,"wk inc covid prop ed visits","quantile",0.0105,NA
+"05",2026-12-19,"wk inc covid prop ed visits","quantile",0.017,NA
+"06",2026-12-19,"wk inc covid prop ed visits","quantile",0.0054,NA
+"08",2026-12-19,"wk inc covid prop ed visits","quantile",0.0165,NA
+"09",2026-12-19,"wk inc covid prop ed visits","quantile",0.0151,NA
+"10",2026-12-19,"wk inc covid prop ed visits","quantile",0.0125,NA
+"11",2026-12-19,"wk inc covid prop ed visits","quantile",0.0062,NA
+"12",2026-12-19,"wk inc covid prop ed visits","quantile",NA,NA
+"13",2026-12-19,"wk inc covid prop ed visits","quantile",0.0103,NA
+"15",2026-12-19,"wk inc covid prop ed visits","quantile",0.0046,NA
+"16",2026-12-19,"wk inc covid prop ed visits","quantile",0.0128,NA
+"17",2026-12-19,"wk inc covid prop ed visits","quantile",0.012,NA
+"18",2026-12-19,"wk inc covid prop ed visits","quantile",0.0159,NA
+"19",2026-12-19,"wk inc covid prop ed visits","quantile",0.0104,NA
+"20",2026-12-19,"wk inc covid prop ed visits","quantile",0.0127,NA
+"21",2026-12-19,"wk inc covid prop ed visits","quantile",0.0212,NA
+"22",2026-12-19,"wk inc covid prop ed visits","quantile",0.0122,NA
+"23",2026-12-19,"wk inc covid prop ed visits","quantile",0.0129,NA
+"24",2026-12-19,"wk inc covid prop ed visits","quantile",0.0158,NA
+"25",2026-12-19,"wk inc covid prop ed visits","quantile",0.0136,NA
+"26",2026-12-19,"wk inc covid prop ed visits","quantile",0.0188,NA
+"27",2026-12-19,"wk inc covid prop ed visits","quantile",0.0138,NA
+"28",2026-12-19,"wk inc covid prop ed visits","quantile",0.0172,NA
+"29",2026-12-19,"wk inc covid prop ed visits","quantile",0.0164,NA
+"30",2026-12-19,"wk inc covid prop ed visits","quantile",0.0166,NA
+"31",2026-12-19,"wk inc covid prop ed visits","quantile",0.0102,NA
+"32",2026-12-19,"wk inc covid prop ed visits","quantile",0.0097,NA
+"33",2026-12-19,"wk inc covid prop ed visits","quantile",0.017,NA
+"34",2026-12-19,"wk inc covid prop ed visits","quantile",0.0131,NA
+"35",2026-12-19,"wk inc covid prop ed visits","quantile",0.0117,NA
+"36",2026-12-19,"wk inc covid prop ed visits","quantile",0.0087,NA
+"37",2026-12-19,"wk inc covid prop ed visits","quantile",0.016,NA
+"38",2026-12-19,"wk inc covid prop ed visits","quantile",0.0144,NA
+"39",2026-12-19,"wk inc covid prop ed visits","quantile",0.0163,NA
+"40",2026-12-19,"wk inc covid prop ed visits","quantile",0.0126,NA
+"41",2026-12-19,"wk inc covid prop ed visits","quantile",0.0096,NA
+"42",2026-12-19,"wk inc covid prop ed visits","quantile",0.0123,NA
+"44",2026-12-19,"wk inc covid prop ed visits","quantile",0.012,NA
+"45",2026-12-19,"wk inc covid prop ed visits","quantile",NA,NA
+"46",2026-12-19,"wk inc covid prop ed visits","quantile",0.0144,NA
+"47",2026-12-19,"wk inc covid prop ed visits","quantile",0.0178,NA
+"48",2026-12-19,"wk inc covid prop ed visits","quantile",0.0094,NA
+"49",2026-12-19,"wk inc covid prop ed visits","quantile",0.0137,NA
+"50",2026-12-19,"wk inc covid prop ed visits","quantile",0.0093,NA
+"51",2026-12-19,"wk inc covid prop ed visits","quantile",0.0178,NA
+"53",2026-12-19,"wk inc covid prop ed visits","quantile",0.0098,NA
+"54",2026-12-19,"wk inc covid prop ed visits","quantile",0.0295,NA
+"55",2026-12-19,"wk inc covid prop ed visits","quantile",0.0119,NA
+"56",2026-12-19,"wk inc covid prop ed visits","quantile",0.02,NA
+"US",2026-12-19,"wk inc covid hosp","sample",10179,NA
+"01",2026-12-19,"wk inc covid hosp","sample",211,NA
+"02",2026-12-19,"wk inc covid hosp","sample",9,NA
+"04",2026-12-19,"wk inc covid hosp","sample",171,NA
+"05",2026-12-19,"wk inc covid hosp","sample",122,NA
+"06",2026-12-19,"wk inc covid hosp","sample",695,NA
+"08",2026-12-19,"wk inc covid hosp","sample",168,NA
+"09",2026-12-19,"wk inc covid hosp","sample",127,NA
+"10",2026-12-19,"wk inc covid hosp","sample",44,NA
+"11",2026-12-19,"wk inc covid hosp","sample",18,NA
+"12",2026-12-19,"wk inc covid hosp","sample",657,NA
+"13",2026-12-19,"wk inc covid hosp","sample",214,NA
+"15",2026-12-19,"wk inc covid hosp","sample",5,NA
+"16",2026-12-19,"wk inc covid hosp","sample",34,NA
+"17",2026-12-19,"wk inc covid hosp","sample",312,NA
+"18",2026-12-19,"wk inc covid hosp","sample",289,NA
+"19",2026-12-19,"wk inc covid hosp","sample",68,NA
+"20",2026-12-19,"wk inc covid hosp","sample",106,NA
+"21",2026-12-19,"wk inc covid hosp","sample",228,NA
+"22",2026-12-19,"wk inc covid hosp","sample",165,NA
+"23",2026-12-19,"wk inc covid hosp","sample",22,NA
+"24",2026-12-19,"wk inc covid hosp","sample",134,NA
+"25",2026-12-19,"wk inc covid hosp","sample",154,NA
+"26",2026-12-19,"wk inc covid hosp","sample",399,NA
+"27",2026-12-19,"wk inc covid hosp","sample",106,NA
+"28",2026-12-19,"wk inc covid hosp","sample",129,NA
+"29",2026-12-19,"wk inc covid hosp","sample",186,NA
+"30",2026-12-19,"wk inc covid hosp","sample",57,NA
+"31",2026-12-19,"wk inc covid hosp","sample",41,NA
+"32",2026-12-19,"wk inc covid hosp","sample",49,NA
+"33",2026-12-19,"wk inc covid hosp","sample",54,NA
+"34",2026-12-19,"wk inc covid hosp","sample",408,NA
+"35",2026-12-19,"wk inc covid hosp","sample",68,NA
+"36",2026-12-19,"wk inc covid hosp","sample",618,NA
+"37",2026-12-19,"wk inc covid hosp","sample",460,NA
+"38",2026-12-19,"wk inc covid hosp","sample",23,NA
+"39",2026-12-19,"wk inc covid hosp","sample",545,NA
+"40",2026-12-19,"wk inc covid hosp","sample",95,NA
+"41",2026-12-19,"wk inc covid hosp","sample",58,NA
+"42",2026-12-19,"wk inc covid hosp","sample",692,NA
+"44",2026-12-19,"wk inc covid hosp","sample",52,NA
+"45",2026-12-19,"wk inc covid hosp","sample",248,NA
+"46",2026-12-19,"wk inc covid hosp","sample",31,NA
+"47",2026-12-19,"wk inc covid hosp","sample",356,NA
+"48",2026-12-19,"wk inc covid hosp","sample",645,NA
+"49",2026-12-19,"wk inc covid hosp","sample",68,NA
+"50",2026-12-19,"wk inc covid hosp","sample",15,NA
+"51",2026-12-19,"wk inc covid hosp","sample",238,NA
+"53",2026-12-19,"wk inc covid hosp","sample",165,NA
+"54",2026-12-19,"wk inc covid hosp","sample",156,NA
+"55",2026-12-19,"wk inc covid hosp","sample",165,NA
+"56",2026-12-19,"wk inc covid hosp","sample",15,NA
+"72",2026-12-19,"wk inc covid hosp","sample",82,NA
+"US",2026-12-19,"wk inc covid prop ed visits","sample",0.0125,NA
+"01",2026-12-19,"wk inc covid prop ed visits","sample",0.0091,NA
+"02",2026-12-19,"wk inc covid prop ed visits","sample",0.0081,NA
+"04",2026-12-19,"wk inc covid prop ed visits","sample",0.0105,NA
+"05",2026-12-19,"wk inc covid prop ed visits","sample",0.017,NA
+"06",2026-12-19,"wk inc covid prop ed visits","sample",0.0054,NA
+"08",2026-12-19,"wk inc covid prop ed visits","sample",0.0165,NA
+"09",2026-12-19,"wk inc covid prop ed visits","sample",0.0151,NA
+"10",2026-12-19,"wk inc covid prop ed visits","sample",0.0125,NA
+"11",2026-12-19,"wk inc covid prop ed visits","sample",0.0062,NA
+"12",2026-12-19,"wk inc covid prop ed visits","sample",NA,NA
+"13",2026-12-19,"wk inc covid prop ed visits","sample",0.0103,NA
+"15",2026-12-19,"wk inc covid prop ed visits","sample",0.0046,NA
+"16",2026-12-19,"wk inc covid prop ed visits","sample",0.0128,NA
+"17",2026-12-19,"wk inc covid prop ed visits","sample",0.012,NA
+"18",2026-12-19,"wk inc covid prop ed visits","sample",0.0159,NA
+"19",2026-12-19,"wk inc covid prop ed visits","sample",0.0104,NA
+"20",2026-12-19,"wk inc covid prop ed visits","sample",0.0127,NA
+"21",2026-12-19,"wk inc covid prop ed visits","sample",0.0212,NA
+"22",2026-12-19,"wk inc covid prop ed visits","sample",0.0122,NA
+"23",2026-12-19,"wk inc covid prop ed visits","sample",0.0129,NA
+"24",2026-12-19,"wk inc covid prop ed visits","sample",0.0158,NA
+"25",2026-12-19,"wk inc covid prop ed visits","sample",0.0136,NA
+"26",2026-12-19,"wk inc covid prop ed visits","sample",0.0188,NA
+"27",2026-12-19,"wk inc covid prop ed visits","sample",0.0138,NA
+"28",2026-12-19,"wk inc covid prop ed visits","sample",0.0172,NA
+"29",2026-12-19,"wk inc covid prop ed visits","sample",0.0164,NA
+"30",2026-12-19,"wk inc covid prop ed visits","sample",0.0166,NA
+"31",2026-12-19,"wk inc covid prop ed visits","sample",0.0102,NA
+"32",2026-12-19,"wk inc covid prop ed visits","sample",0.0097,NA
+"33",2026-12-19,"wk inc covid prop ed visits","sample",0.017,NA
+"34",2026-12-19,"wk inc covid prop ed visits","sample",0.0131,NA
+"35",2026-12-19,"wk inc covid prop ed visits","sample",0.0117,NA
+"36",2026-12-19,"wk inc covid prop ed visits","sample",0.0087,NA
+"37",2026-12-19,"wk inc covid prop ed visits","sample",0.016,NA
+"38",2026-12-19,"wk inc covid prop ed visits","sample",0.0144,NA
+"39",2026-12-19,"wk inc covid prop ed visits","sample",0.0163,NA
+"40",2026-12-19,"wk inc covid prop ed visits","sample",0.0126,NA
+"41",2026-12-19,"wk inc covid prop ed visits","sample",0.0096,NA
+"42",2026-12-19,"wk inc covid prop ed visits","sample",0.0123,NA
+"44",2026-12-19,"wk inc covid prop ed visits","sample",0.012,NA
+"45",2026-12-19,"wk inc covid prop ed visits","sample",NA,NA
+"46",2026-12-19,"wk inc covid prop ed visits","sample",0.0144,NA
+"47",2026-12-19,"wk inc covid prop ed visits","sample",0.0178,NA
+"48",2026-12-19,"wk inc covid prop ed visits","sample",0.0094,NA
+"49",2026-12-19,"wk inc covid prop ed visits","sample",0.0137,NA
+"50",2026-12-19,"wk inc covid prop ed visits","sample",0.0093,NA
+"51",2026-12-19,"wk inc covid prop ed visits","sample",0.0178,NA
+"53",2026-12-19,"wk inc covid prop ed visits","sample",0.0098,NA
+"54",2026-12-19,"wk inc covid prop ed visits","sample",0.0295,NA
+"55",2026-12-19,"wk inc covid prop ed visits","sample",0.0119,NA
+"56",2026-12-19,"wk inc covid prop ed visits","sample",0.02,NA
